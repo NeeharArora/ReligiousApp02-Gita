@@ -1,0 +1,2702 @@
+[
+ {
+  "id": "BG-2-52",
+  "ref": "Gita 2:52",
+  "topic": "karma",
+  "texts": {
+   "one": "“Sample verse for Gita 2:52, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 2:52, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-17-24",
+  "ref": "Gita 17:24",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 17:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 17:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-2-18",
+  "ref": "Gita 2:18",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 2:18, which runs on into the next one…",
+   "two": "Second sample verse for Gita 2:18, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-1-10",
+  "ref": "Gita 1:10",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 1:10, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 1:10, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-12-1",
+  "ref": "Gita 12:1",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 12:1. The real words will stand here.",
+   "two": "Second sample verse for Gita 12:1. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-18-70",
+  "ref": "Gita 18:70",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 18:70. The real words will stand here.",
+   "two": "Second sample verse for Gita 18:70. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-2-40",
+  "ref": "Gita 2:40",
+  "topic": "detachment",
+  "texts": {
+   "one": "“Sample verse for Gita 2:40, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 2:40, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-2-49",
+  "ref": "Gita 2:49",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 2:49, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 2:49, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-18-6",
+  "ref": "Gita 18:6",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 18:6, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 18:6, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-1-17",
+  "ref": "Gita 1:17",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 1:17, which runs on into the next one…",
+   "two": "Second sample verse for Gita 1:17, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-14-2",
+  "ref": "Gita 14:2",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 14:2, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 14:2, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-5-24",
+  "ref": "Gita 5:24",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 5:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 5:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-6-4",
+  "ref": "Gita 6:4",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 6:4, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 6:4, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-10-9",
+  "ref": "Gita 10:9",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 10:9, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 10:9, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-11-17",
+  "ref": "Gita 11:17",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 11:17, which runs on into the next one…",
+   "two": "Second sample verse for Gita 11:17, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-6-14",
+  "ref": "Gita 6:14",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 6:14.",
+   "two": "Second sample verse for Gita 6:14."
+  }
+ },
+ {
+  "id": "BG-17-7",
+  "ref": "Gita 17:7",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 17:7.",
+   "two": "Second sample verse for Gita 17:7."
+  }
+ },
+ {
+  "id": "BG-5-2",
+  "ref": "Gita 5:2",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 5:2. The real words will stand here.",
+   "two": "Second sample verse for Gita 5:2. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-9-7",
+  "ref": "Gita 9:7",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 9:7, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 9:7, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-2-35",
+  "ref": "Gita 2:35",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 2:35, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 2:35, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-16-5",
+  "ref": "Gita 16:5",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 16:5, which runs on into the next one…",
+   "two": "Second sample verse for Gita 16:5, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-4-37",
+  "ref": "Gita 4:37",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 4:37.",
+   "two": "Second sample verse for Gita 4:37."
+  }
+ },
+ {
+  "id": "BG-7-8",
+  "ref": "Gita 7:8",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 7:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 7:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-4-16",
+  "ref": "Gita 4:16",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 4:16, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 4:16, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-4-42",
+  "ref": "Gita 4:42",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 4:42, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 4:42, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-11-36",
+  "ref": "Gita 11:36",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 11:36, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 11:36, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-7-1",
+  "ref": "Gita 7:1",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 7:1, which runs on into the next one…",
+   "two": "Second sample verse for Gita 7:1, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-4-35",
+  "ref": "Gita 4:35",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 4:35, which runs on into the next one…",
+   "two": "Second sample verse for Gita 4:35, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-13-19",
+  "ref": "Gita 13:19",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 13:19, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 13:19, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-17-22",
+  "ref": "Gita 17:22",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 17:22, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 17:22, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-18-73",
+  "ref": "Gita 18:73",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 18:73, which runs on into the next one…",
+   "two": "Second sample verse for Gita 18:73, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-10-21",
+  "ref": "Gita 10:21",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 10:21, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 10:21, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-13-16",
+  "ref": "Gita 13:16",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 13:16.",
+   "two": "Second sample verse for Gita 13:16."
+  }
+ },
+ {
+  "id": "BG-4-6",
+  "ref": "Gita 4:6",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 4:6, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 4:6, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-3-8",
+  "ref": "Gita 3:8",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 3:8.",
+   "two": "Second sample verse for Gita 3:8."
+  }
+ },
+ {
+  "id": "BG-17-19",
+  "ref": "Gita 17:19",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 17:19.",
+   "two": "Second sample verse for Gita 17:19."
+  }
+ },
+ {
+  "id": "BG-9-5",
+  "ref": "Gita 9:5",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 9:5.",
+   "two": "Second sample verse for Gita 9:5."
+  }
+ },
+ {
+  "id": "BG-7-5",
+  "ref": "Gita 7:5",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 7:5, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 7:5, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-3-20",
+  "ref": "Gita 3:20",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 3:20.",
+   "two": "Second sample verse for Gita 3:20."
+  }
+ },
+ {
+  "id": "BG-11-29",
+  "ref": "Gita 11:29",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 11:29, which runs on into the next one…",
+   "two": "Second sample verse for Gita 11:29, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-13-7",
+  "ref": "Gita 13:7",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 13:7, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 13:7, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-17-12",
+  "ref": "Gita 17:12",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 17:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 17:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-3-37",
+  "ref": "Gita 3:37",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 3:37, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 3:37, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-3-11",
+  "ref": "Gita 3:11",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 3:11, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 3:11, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-4-18",
+  "ref": "Gita 4:18",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 4:18, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 4:18, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-7-29",
+  "ref": "Gita 7:29",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 7:29, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 7:29, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-3-18",
+  "ref": "Gita 3:18",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 3:18, which runs on into the next one…",
+   "two": "Second sample verse for Gita 3:18, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-16-17",
+  "ref": "Gita 16:17",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 16:17, which runs on into the next one…",
+   "two": "Second sample verse for Gita 16:17, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-11-46",
+  "ref": "Gita 11:46",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 11:46, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 11:46, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-13-2",
+  "ref": "Gita 13:2",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 13:2, which runs on into the next one…",
+   "two": "Second sample verse for Gita 13:2, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-3-1",
+  "ref": "Gita 3:1",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 3:1, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 3:1, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-18-10",
+  "ref": "Gita 18:10",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 18:10. The real words will stand here.",
+   "two": "Second sample verse for Gita 18:10. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-9-10",
+  "ref": "Gita 9:10",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 9:10, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 9:10, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-10-14",
+  "ref": "Gita 10:14",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 10:14. The real words will stand here.",
+   "two": "Second sample verse for Gita 10:14. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-2-6",
+  "ref": "Gita 2:6",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 2:6, which runs on into the next one…",
+   "two": "Second sample verse for Gita 2:6, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-18-41",
+  "ref": "Gita 18:41",
+  "topic": "faith",
+  "texts": {
+   "one": "“Sample verse for Gita 18:41, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 18:41, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-11-8",
+  "ref": "Gita 11:8",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 11:8. The real words will stand here.",
+   "two": "Second sample verse for Gita 11:8. The real words will stand here."
+  }
+ },
+ {
+  "id": "ISHA-1-4",
+  "ref": "Isha Upanishad 1:4",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Isha Upanishad 1:4. The real words will stand here.",
+   "two": "Second sample verse for Isha Upanishad 1:4. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-10-7",
+  "ref": "Gita 10:7",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 10:7.",
+   "two": "Second sample verse for Gita 10:7."
+  }
+ },
+ {
+  "id": "BG-3-4",
+  "ref": "Gita 3:4",
+  "topic": "karma",
+  "texts": {
+   "one": "“Sample verse for Gita 3:4, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 3:4, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-2-66",
+  "ref": "Gita 2:66",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 2:66, which runs on into the next one…",
+   "two": "Second sample verse for Gita 2:66, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-18-37",
+  "ref": "Gita 18:37",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 18:37, which runs on into the next one…",
+   "two": "Second sample verse for Gita 18:37, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-18-13",
+  "ref": "Gita 18:13",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 18:13, which runs on into the next one…",
+   "two": "Second sample verse for Gita 18:13, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-15-3",
+  "ref": "Gita 15:3",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 15:3.",
+   "two": "Second sample verse for Gita 15:3."
+  }
+ },
+ {
+  "id": "ISHA-1-9",
+  "ref": "Isha Upanishad 1:9",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Isha Upanishad 1:9.",
+   "two": "Second sample verse for Isha Upanishad 1:9."
+  }
+ },
+ {
+  "id": "BG-10-31",
+  "ref": "Gita 10:31",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 10:31.",
+   "two": "Second sample verse for Gita 10:31."
+  }
+ },
+ {
+  "id": "BG-10-33",
+  "ref": "Gita 10:33",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 10:33, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 10:33, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-3-35",
+  "ref": "Gita 3:35",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 3:35, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 3:35, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-2-21",
+  "ref": "Gita 2:21",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 2:21. The real words will stand here.",
+   "two": "Second sample verse for Gita 2:21. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-9-31",
+  "ref": "Gita 9:31",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 9:31, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 9:31, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-15-8",
+  "ref": "Gita 15:8",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 15:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 15:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-18-25",
+  "ref": "Gita 18:25",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 18:25, which runs on into the next one…",
+   "two": "Second sample verse for Gita 18:25, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-4-40",
+  "ref": "Gita 4:40",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 4:40, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 4:40, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-13-21",
+  "ref": "Gita 13:21",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 13:21, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 13:21, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-1-27",
+  "ref": "Gita 1:27",
+  "topic": "karma",
+  "texts": {
+   "one": "“Sample verse for Gita 1:27, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 1:27, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-9-29",
+  "ref": "Gita 9:29",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 9:29.",
+   "two": "Second sample verse for Gita 9:29."
+  }
+ },
+ {
+  "id": "BG-6-16",
+  "ref": "Gita 6:16",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 6:16, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 6:16, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-10-19",
+  "ref": "Gita 10:19",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 10:19.",
+   "two": "Second sample verse for Gita 10:19."
+  }
+ },
+ {
+  "id": "BG-16-24",
+  "ref": "Gita 16:24",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 16:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 16:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-11-39",
+  "ref": "Gita 11:39",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 11:39, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 11:39, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-8-6",
+  "ref": "Gita 8:6",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 8:6, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 8:6, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-14-21",
+  "ref": "Gita 14:21",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 14:21, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 14:21, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-6-26",
+  "ref": "Gita 6:26",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 6:26.",
+   "two": "Second sample verse for Gita 6:26."
+  }
+ },
+ {
+  "id": "BG-1-5",
+  "ref": "Gita 1:5",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 1:5, which runs on into the next one…",
+   "two": "Second sample verse for Gita 1:5, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-3-39",
+  "ref": "Gita 3:39",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 3:39. The real words will stand here.",
+   "two": "Second sample verse for Gita 3:39. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-8-2",
+  "ref": "Gita 8:2",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 8:2, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 8:2, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-5-19",
+  "ref": "Gita 5:19",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 5:19.",
+   "two": "Second sample verse for Gita 5:19."
+  }
+ },
+ {
+  "id": "BG-11-5",
+  "ref": "Gita 11:5",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 11:5, which runs on into the next one…",
+   "two": "Second sample verse for Gita 11:5, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-13-28",
+  "ref": "Gita 13:28",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 13:28.",
+   "two": "Second sample verse for Gita 13:28."
+  }
+ },
+ {
+  "id": "BG-11-27",
+  "ref": "Gita 11:27",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 11:27, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 11:27, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-15-6",
+  "ref": "Gita 15:6",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 15:6, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 15:6, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-18-63",
+  "ref": "Gita 18:63",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 18:63.",
+   "two": "Second sample verse for Gita 18:63."
+  }
+ },
+ {
+  "id": "BG-2-47",
+  "ref": "Gita 2:47",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 2:47, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 2:47, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-8-28",
+  "ref": "Gita 8:28",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 8:28. The real words will stand here.",
+   "two": "Second sample verse for Gita 8:28. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-3-27",
+  "ref": "Gita 3:27",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 3:27. The real words will stand here.",
+   "two": "Second sample verse for Gita 3:27. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-9-24",
+  "ref": "Gita 9:24",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 9:24. The real words will stand here.",
+   "two": "Second sample verse for Gita 9:24. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-16-14",
+  "ref": "Gita 16:14",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 16:14. The real words will stand here.",
+   "two": "Second sample verse for Gita 16:14. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-7-12",
+  "ref": "Gita 7:12",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 7:12, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 7:12, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-7-27",
+  "ref": "Gita 7:27",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 7:27.",
+   "two": "Second sample verse for Gita 7:27."
+  }
+ },
+ {
+  "id": "BG-18-20",
+  "ref": "Gita 18:20",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 18:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 18:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-6-36",
+  "ref": "Gita 6:36",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 6:36, which runs on into the next one…",
+   "two": "Second sample verse for Gita 6:36, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "ISHA-1-14",
+  "ref": "Isha Upanishad 1:14",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Isha Upanishad 1:14, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Isha Upanishad 1:14, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-18-65",
+  "ref": "Gita 18:65",
+  "topic": "faith",
+  "texts": {
+   "one": "“Sample verse for Gita 18:65, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 18:65, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-8-23",
+  "ref": "Gita 8:23",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 8:23, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 8:23, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-10-16",
+  "ref": "Gita 10:16",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 10:16, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 10:16, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-6-43",
+  "ref": "Gita 6:43",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 6:43, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 6:43, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-12-3",
+  "ref": "Gita 12:3",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 12:3, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 12:3, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-6-33",
+  "ref": "Gita 6:33",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 6:33. The real words will stand here.",
+   "two": "Second sample verse for Gita 6:33. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-17-17",
+  "ref": "Gita 17:17",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 17:17, which runs on into the next one…",
+   "two": "Second sample verse for Gita 17:17, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-1-22",
+  "ref": "Gita 1:22",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 1:22, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 1:22, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-9-22",
+  "ref": "Gita 9:22",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 9:22, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 9:22, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-4-25",
+  "ref": "Gita 4:25",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 4:25.",
+   "two": "Second sample verse for Gita 4:25."
+  }
+ },
+ {
+  "id": "BG-13-9",
+  "ref": "Gita 13:9",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 13:9, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 13:9, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-1-29",
+  "ref": "Gita 1:29",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 1:29, which runs on into the next one…",
+   "two": "Second sample verse for Gita 1:29, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-18-29",
+  "ref": "Gita 18:29",
+  "topic": "devotion",
+  "texts": {
+   "one": "“Sample verse for Gita 18:29, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 18:29, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-14-4",
+  "ref": "Gita 14:4",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 14:4, which runs on into the next one…",
+   "two": "Second sample verse for Gita 14:4, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-18-51",
+  "ref": "Gita 18:51",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 18:51.",
+   "two": "Second sample verse for Gita 18:51."
+  }
+ },
+ {
+  "id": "BG-1-1",
+  "ref": "Gita 1:1",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 1:1.",
+   "two": "Second sample verse for Gita 1:1."
+  }
+ },
+ {
+  "id": "BG-8-18",
+  "ref": "Gita 8:18",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 8:18, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 8:18, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-1-15",
+  "ref": "Gita 1:15",
+  "topic": "detachment",
+  "texts": {
+   "one": "“Sample verse for Gita 1:15, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 1:15, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-16-7",
+  "ref": "Gita 16:7",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 16:7.",
+   "two": "Second sample verse for Gita 16:7."
+  }
+ },
+ {
+  "id": "BG-11-22",
+  "ref": "Gita 11:22",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 11:22, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 11:22, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-1-34",
+  "ref": "Gita 1:34",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 1:34, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 1:34, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-12-10",
+  "ref": "Gita 12:10",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 12:10, which runs on into the next one…",
+   "two": "Second sample verse for Gita 12:10, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-3-16",
+  "ref": "Gita 3:16",
+  "topic": "detachment",
+  "texts": {
+   "one": "“Sample verse for Gita 3:16, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 3:16, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-8-21",
+  "ref": "Gita 8:21",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 8:21.",
+   "two": "Second sample verse for Gita 8:21."
+  }
+ },
+ {
+  "id": "BG-1-20",
+  "ref": "Gita 1:20",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 1:20. The real words will stand here.",
+   "two": "Second sample verse for Gita 1:20. The real words will stand here."
+  }
+ },
+ {
+  "id": "ISHA-1-2",
+  "ref": "Isha Upanishad 1:2",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Isha Upanishad 1:2, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Isha Upanishad 1:2, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-12-13",
+  "ref": "Gita 12:13",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 12:13. The real words will stand here.",
+   "two": "Second sample verse for Gita 12:13. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-8-9",
+  "ref": "Gita 8:9",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 8:9.",
+   "two": "Second sample verse for Gita 8:9."
+  }
+ },
+ {
+  "id": "BG-18-56",
+  "ref": "Gita 18:56",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 18:56, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 18:56, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-2-16",
+  "ref": "Gita 2:16",
+  "topic": "detachment",
+  "texts": {
+   "one": "“Sample verse for Gita 2:16, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 2:16, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-8-14",
+  "ref": "Gita 8:14",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 8:14, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 8:14, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-10-28",
+  "ref": "Gita 10:28",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 10:28, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 10:28, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-11-1",
+  "ref": "Gita 11:1",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 11:1.",
+   "two": "Second sample verse for Gita 11:1."
+  }
+ },
+ {
+  "id": "BG-10-40",
+  "ref": "Gita 10:40",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 10:40, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 10:40, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-13-5",
+  "ref": "Gita 13:5",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 13:5. The real words will stand here.",
+   "two": "Second sample verse for Gita 13:5. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-1-32",
+  "ref": "Gita 1:32",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 1:32. The real words will stand here.",
+   "two": "Second sample verse for Gita 1:32. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-15-1",
+  "ref": "Gita 15:1",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 15:1, which runs on into the next one…",
+   "two": "Second sample verse for Gita 15:1, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-18-3",
+  "ref": "Gita 18:3",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 18:3.",
+   "two": "Second sample verse for Gita 18:3."
+  }
+ },
+ {
+  "id": "BG-4-32",
+  "ref": "Gita 4:32",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 4:32. The real words will stand here.",
+   "two": "Second sample verse for Gita 4:32. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-5-21",
+  "ref": "Gita 5:21",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 5:21, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 5:21, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-8-16",
+  "ref": "Gita 8:16",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 8:16. The real words will stand here.",
+   "two": "Second sample verse for Gita 8:16. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-14-11",
+  "ref": "Gita 14:11",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 14:11, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 14:11, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "ISHA-1-7",
+  "ref": "Isha Upanishad 1:7",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Isha Upanishad 1:7, which runs on into the next one…",
+   "two": "Second sample verse for Isha Upanishad 1:7, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-1-3",
+  "ref": "Gita 1:3",
+  "topic": "karma",
+  "texts": {
+   "one": "“Sample verse for Gita 1:3, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 1:3, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-18-8",
+  "ref": "Gita 18:8",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 18:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 18:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-3-42",
+  "ref": "Gita 3:42",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 3:42, which runs on into the next one…",
+   "two": "Second sample verse for Gita 3:42, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-16-22",
+  "ref": "Gita 16:22",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 16:22, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 16:22, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-7-17",
+  "ref": "Gita 7:17",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 7:17, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 7:17, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-1-8",
+  "ref": "Gita 1:8",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 1:8. The real words will stand here.",
+   "two": "Second sample verse for Gita 1:8. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-13-14",
+  "ref": "Gita 13:14",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 13:14, which runs on into the next one…",
+   "two": "Second sample verse for Gita 13:14, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-18-18",
+  "ref": "Gita 18:18",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 18:18, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 18:18, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-11-20",
+  "ref": "Gita 11:20",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 11:20. The real words will stand here.",
+   "two": "Second sample verse for Gita 11:20. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-2-61",
+  "ref": "Gita 2:61",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 2:61, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 2:61, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-2-4",
+  "ref": "Gita 2:4",
+  "topic": "karma",
+  "texts": {
+   "one": "“Sample verse for Gita 2:4, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 2:4, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-14-16",
+  "ref": "Gita 14:16",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 14:16, which runs on into the next one…",
+   "two": "Second sample verse for Gita 14:16, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-3-23",
+  "ref": "Gita 3:23",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 3:23, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 3:23, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-5-29",
+  "ref": "Gita 5:29",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 5:29, which runs on into the next one…",
+   "two": "Second sample verse for Gita 5:29, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-5-14",
+  "ref": "Gita 5:14",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 5:14. The real words will stand here.",
+   "two": "Second sample verse for Gita 5:14. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-6-21",
+  "ref": "Gita 6:21",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 6:21. The real words will stand here.",
+   "two": "Second sample verse for Gita 6:21. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-11-51",
+  "ref": "Gita 11:51",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 11:51, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 11:51, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-10-26",
+  "ref": "Gita 10:26",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 10:26. The real words will stand here.",
+   "two": "Second sample verse for Gita 10:26. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-6-31",
+  "ref": "Gita 6:31",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 6:31, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 6:31, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-18-58",
+  "ref": "Gita 18:58",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 18:58. The real words will stand here.",
+   "two": "Second sample verse for Gita 18:58. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-4-8",
+  "ref": "Gita 4:8",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 4:8. The real words will stand here.",
+   "two": "Second sample verse for Gita 4:8. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-8-26",
+  "ref": "Gita 8:26",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 8:26, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 8:26, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-6-12",
+  "ref": "Gita 6:12",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 6:12, which runs on into the next one…",
+   "two": "Second sample verse for Gita 6:12, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-11-44",
+  "ref": "Gita 11:44",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 11:44. The real words will stand here.",
+   "two": "Second sample verse for Gita 11:44. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-14-23",
+  "ref": "Gita 14:23",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 14:23, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 14:23, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-16-12",
+  "ref": "Gita 16:12",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 16:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 16:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-13-26",
+  "ref": "Gita 13:26",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 13:26, which runs on into the next one…",
+   "two": "Second sample verse for Gita 13:26, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-6-7",
+  "ref": "Gita 6:7",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 6:7, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 6:7, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-6-9",
+  "ref": "Gita 6:9",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 6:9. The real words will stand here.",
+   "two": "Second sample verse for Gita 6:9. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-17-2",
+  "ref": "Gita 17:2",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 17:2. The real words will stand here.",
+   "two": "Second sample verse for Gita 17:2. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-2-32",
+  "ref": "Gita 2:32",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 2:32.",
+   "two": "Second sample verse for Gita 2:32."
+  }
+ },
+ {
+  "id": "BG-15-11",
+  "ref": "Gita 15:11",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 15:11, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 15:11, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-3-13",
+  "ref": "Gita 3:13",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 3:13, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 3:13, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-12-5",
+  "ref": "Gita 12:5",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 12:5, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 12:5, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-16-3",
+  "ref": "Gita 16:3",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 16:3, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 16:3, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-18-75",
+  "ref": "Gita 18:75",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 18:75.",
+   "two": "Second sample verse for Gita 18:75."
+  }
+ },
+ {
+  "id": "BG-10-2",
+  "ref": "Gita 10:2",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 10:2. The real words will stand here.",
+   "two": "Second sample verse for Gita 10:2. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-2-56",
+  "ref": "Gita 2:56",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 2:56.",
+   "two": "Second sample verse for Gita 2:56."
+  }
+ },
+ {
+  "id": "BG-5-12",
+  "ref": "Gita 5:12",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 5:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 5:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-7-3",
+  "ref": "Gita 7:3",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 7:3.",
+   "two": "Second sample verse for Gita 7:3."
+  }
+ },
+ {
+  "id": "BG-1-12",
+  "ref": "Gita 1:12",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 1:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 1:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-5-7",
+  "ref": "Gita 5:7",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 5:7.",
+   "two": "Second sample verse for Gita 5:7."
+  }
+ },
+ {
+  "id": "BG-14-6",
+  "ref": "Gita 14:6",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 14:6.",
+   "two": "Second sample verse for Gita 14:6."
+  }
+ },
+ {
+  "id": "BG-6-2",
+  "ref": "Gita 6:2",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 6:2.",
+   "two": "Second sample verse for Gita 6:2."
+  }
+ },
+ {
+  "id": "BG-11-24",
+  "ref": "Gita 11:24",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 11:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 11:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-4-11",
+  "ref": "Gita 4:11",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 4:11, which runs on into the next one…",
+   "two": "Second sample verse for Gita 4:11, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-15-13",
+  "ref": "Gita 15:13",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 15:13, which runs on into the next one…",
+   "two": "Second sample verse for Gita 15:13, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-11-3",
+  "ref": "Gita 11:3",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 11:3, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 11:3, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-16-10",
+  "ref": "Gita 16:10",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 16:10, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 16:10, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "ISHA-1-16",
+  "ref": "Isha Upanishad 1:16",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Isha Upanishad 1:16. The real words will stand here.",
+   "two": "Second sample verse for Isha Upanishad 1:16. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-4-28",
+  "ref": "Gita 4:28",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 4:28, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 4:28, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-11-15",
+  "ref": "Gita 11:15",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 11:15, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 11:15, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-18-77",
+  "ref": "Gita 18:77",
+  "topic": "devotion",
+  "texts": {
+   "one": "“Sample verse for Gita 18:77, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 18:77, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-1-36",
+  "ref": "Gita 1:36",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 1:36, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 1:36, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-1-39",
+  "ref": "Gita 1:39",
+  "topic": "detachment",
+  "texts": {
+   "one": "“Sample verse for Gita 1:39, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 1:39, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-10-35",
+  "ref": "Gita 10:35",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 10:35, which runs on into the next one…",
+   "two": "Second sample verse for Gita 10:35, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-16-19",
+  "ref": "Gita 16:19",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 16:19.",
+   "two": "Second sample verse for Gita 16:19."
+  }
+ },
+ {
+  "id": "BG-7-10",
+  "ref": "Gita 7:10",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 7:10. The real words will stand here.",
+   "two": "Second sample verse for Gita 7:10. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-4-4",
+  "ref": "Gita 4:4",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 4:4, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 4:4, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-18-32",
+  "ref": "Gita 18:32",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 18:32, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 18:32, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-1-41",
+  "ref": "Gita 1:41",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 1:41, which runs on into the next one…",
+   "two": "Second sample verse for Gita 1:41, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-17-10",
+  "ref": "Gita 17:10",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 17:10, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 17:10, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-12-20",
+  "ref": "Gita 12:20",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 12:20, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 12:20, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-18-27",
+  "ref": "Gita 18:27",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 18:27.",
+   "two": "Second sample verse for Gita 18:27."
+  }
+ },
+ {
+  "id": "BG-7-24",
+  "ref": "Gita 7:24",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 7:24, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 7:24, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-9-26",
+  "ref": "Gita 9:26",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 9:26, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 9:26, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-5-10",
+  "ref": "Gita 5:10",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 5:10, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 5:10, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-11-10",
+  "ref": "Gita 11:10",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 11:10, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 11:10, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-14-18",
+  "ref": "Gita 14:18",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 14:18.",
+   "two": "Second sample verse for Gita 14:18."
+  }
+ },
+ {
+  "id": "BG-4-30",
+  "ref": "Gita 4:30",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 4:30, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 4:30, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-13-12",
+  "ref": "Gita 13:12",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 13:12, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 13:12, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "ISHA-1-11",
+  "ref": "Isha Upanishad 1:11",
+  "topic": "faith",
+  "texts": {
+   "one": "“Sample verse for Isha Upanishad 1:11, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Isha Upanishad 1:11, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-9-12",
+  "ref": "Gita 9:12",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 9:12. The real words will stand here.",
+   "two": "Second sample verse for Gita 9:12. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-9-2",
+  "ref": "Gita 9:2",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 9:2, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 9:2, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-11-53",
+  "ref": "Gita 11:53",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 11:53, which runs on into the next one…",
+   "two": "Second sample verse for Gita 11:53, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-18-68",
+  "ref": "Gita 18:68",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 18:68, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 18:68, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-10-38",
+  "ref": "Gita 10:38",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 10:38. The real words will stand here.",
+   "two": "Second sample verse for Gita 10:38. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-1-24",
+  "ref": "Gita 1:24",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 1:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 1:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-14-26",
+  "ref": "Gita 14:26",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 14:26, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 14:26, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-7-20",
+  "ref": "Gita 7:20",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 7:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 7:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-2-44",
+  "ref": "Gita 2:44",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 2:44.",
+   "two": "Second sample verse for Gita 2:44."
+  }
+ },
+ {
+  "id": "BG-15-18",
+  "ref": "Gita 15:18",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 15:18, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 15:18, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-11-48",
+  "ref": "Gita 11:48",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 11:48, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 11:48, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-2-54",
+  "ref": "Gita 2:54",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 2:54, which runs on into the next one…",
+   "two": "Second sample verse for Gita 2:54, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-6-24",
+  "ref": "Gita 6:24",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 6:24, which runs on into the next one…",
+   "two": "Second sample verse for Gita 6:24, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-8-4",
+  "ref": "Gita 8:4",
+  "topic": "karma",
+  "texts": {
+   "one": "Sample verse for Gita 8:4. The real words will stand here.",
+   "two": "Second sample verse for Gita 8:4. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-18-1",
+  "ref": "Gita 18:1",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 18:1, which runs on into the next one…",
+   "two": "Second sample verse for Gita 18:1, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-1-44",
+  "ref": "Gita 1:44",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 1:44. The real words will stand here.",
+   "two": "Second sample verse for Gita 1:44. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-9-33",
+  "ref": "Gita 9:33",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 9:33, which runs on into the next one…",
+   "two": "Second sample verse for Gita 9:33, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-18-22",
+  "ref": "Gita 18:22",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 18:22. The real words will stand here.",
+   "two": "Second sample verse for Gita 18:22. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-18-44",
+  "ref": "Gita 18:44",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 18:44, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 18:44, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-11-32",
+  "ref": "Gita 11:32",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 11:32. The real words will stand here.",
+   "two": "Second sample verse for Gita 11:32. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-5-5",
+  "ref": "Gita 5:5",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 5:5, which runs on into the next one…",
+   "two": "Second sample verse for Gita 5:5, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-14-14",
+  "ref": "Gita 14:14",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 14:14, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 14:14, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-7-22",
+  "ref": "Gita 7:22",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 7:22. The real words will stand here.",
+   "two": "Second sample verse for Gita 7:22. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-8-11",
+  "ref": "Gita 8:11",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 8:11, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 8:11, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-17-5",
+  "ref": "Gita 17:5",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 17:5, which runs on into the next one…",
+   "two": "Second sample verse for Gita 17:5, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-9-14",
+  "ref": "Gita 9:14",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 9:14, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 9:14, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-2-1",
+  "ref": "Gita 2:1",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 2:1, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 2:1, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-3-30",
+  "ref": "Gita 3:30",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 3:30, which runs on into the next one…",
+   "two": "Second sample verse for Gita 3:30, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-12-8",
+  "ref": "Gita 12:8",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 12:8, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 12:8, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-11-13",
+  "ref": "Gita 11:13",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 11:13.",
+   "two": "Second sample verse for Gita 11:13."
+  }
+ },
+ {
+  "id": "BG-18-53",
+  "ref": "Gita 18:53",
+  "topic": "devotion",
+  "texts": {
+   "one": "“Sample verse for Gita 18:53, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 18:53, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-18-39",
+  "ref": "Gita 18:39",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 18:39.",
+   "two": "Second sample verse for Gita 18:39."
+  }
+ },
+ {
+  "id": "BG-18-46",
+  "ref": "Gita 18:46",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 18:46. The real words will stand here.",
+   "two": "Second sample verse for Gita 18:46. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-4-20",
+  "ref": "Gita 4:20",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 4:20. The real words will stand here.",
+   "two": "Second sample verse for Gita 4:20. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-18-15",
+  "ref": "Gita 18:15",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 18:15.",
+   "two": "Second sample verse for Gita 18:15."
+  }
+ },
+ {
+  "id": "BG-6-45",
+  "ref": "Gita 6:45",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 6:45. The real words will stand here.",
+   "two": "Second sample verse for Gita 6:45. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-15-15",
+  "ref": "Gita 15:15",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 15:15.",
+   "two": "Second sample verse for Gita 15:15."
+  }
+ },
+ {
+  "id": "BG-9-19",
+  "ref": "Gita 9:19",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 9:19, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 9:19, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-15-20",
+  "ref": "Gita 15:20",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 15:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 15:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-10-11",
+  "ref": "Gita 10:11",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 10:11, which runs on into the next one…",
+   "two": "Second sample verse for Gita 10:11, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-13-33",
+  "ref": "Gita 13:33",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 13:33, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 13:33, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-17-14",
+  "ref": "Gita 17:14",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 17:14. The real words will stand here.",
+   "two": "Second sample verse for Gita 17:14. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-6-19",
+  "ref": "Gita 6:19",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 6:19, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 6:19, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-18-49",
+  "ref": "Gita 18:49",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 18:49, which runs on into the next one…",
+   "two": "Second sample verse for Gita 18:49, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-2-30",
+  "ref": "Gita 2:30",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 2:30, which runs on into the next one…",
+   "two": "Second sample verse for Gita 2:30, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-2-71",
+  "ref": "Gita 2:71",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 2:71, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 2:71, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-11-41",
+  "ref": "Gita 11:41",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 11:41, which runs on into the next one…",
+   "two": "Second sample verse for Gita 11:41, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-5-26",
+  "ref": "Gita 5:26",
+  "topic": "detachment",
+  "texts": {
+   "one": "Sample verse for Gita 5:26. The real words will stand here.",
+   "two": "Second sample verse for Gita 5:26. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-3-6",
+  "ref": "Gita 3:6",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 3:6, which runs on into the next one…",
+   "two": "Second sample verse for Gita 3:6, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-5-17",
+  "ref": "Gita 5:17",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 5:17, which runs on into the next one…",
+   "two": "Second sample verse for Gita 5:17, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-10-4",
+  "ref": "Gita 10:4",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 10:4, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 10:4, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-3-25",
+  "ref": "Gita 3:25",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 3:25, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 3:25, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-4-13",
+  "ref": "Gita 4:13",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 4:13.",
+   "two": "Second sample verse for Gita 4:13."
+  }
+ },
+ {
+  "id": "BG-18-61",
+  "ref": "Gita 18:61",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 18:61, which runs on into the next one…",
+   "two": "Second sample verse for Gita 18:61, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-9-17",
+  "ref": "Gita 9:17",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 9:17.",
+   "two": "Second sample verse for Gita 9:17."
+  }
+ },
+ {
+  "id": "BG-4-1",
+  "ref": "Gita 4:1",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 4:1.",
+   "two": "Second sample verse for Gita 4:1."
+  }
+ },
+ {
+  "id": "BG-2-9",
+  "ref": "Gita 2:9",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 2:9. The real words will stand here.",
+   "two": "Second sample verse for Gita 2:9. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-6-38",
+  "ref": "Gita 6:38",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 6:38.",
+   "two": "Second sample verse for Gita 6:38."
+  }
+ },
+ {
+  "id": "BG-2-13",
+  "ref": "Gita 2:13",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 2:13, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 2:13, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-12-17",
+  "ref": "Gita 12:17",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 12:17, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 12:17, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-2-28",
+  "ref": "Gita 2:28",
+  "topic": "karma",
+  "texts": {
+   "one": "“Sample verse for Gita 2:28, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 2:28, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-6-40",
+  "ref": "Gita 6:40",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 6:40, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 6:40, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-3-32",
+  "ref": "Gita 3:32",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 3:32.",
+   "two": "Second sample verse for Gita 3:32."
+  }
+ },
+ {
+  "id": "BG-2-25",
+  "ref": "Gita 2:25",
+  "topic": "dharma",
+  "texts": {
+   "one": "Sample verse for Gita 2:25, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 2:25, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-13-31",
+  "ref": "Gita 13:31",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 13:31, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 13:31, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-2-64",
+  "ref": "Gita 2:64",
+  "topic": "detachment",
+  "texts": {
+   "one": "“Sample verse for Gita 2:64, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 2:64, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-7-15",
+  "ref": "Gita 7:15",
+  "topic": "knowledge",
+  "texts": {
+   "one": "Sample verse for Gita 7:15.",
+   "two": "Second sample verse for Gita 7:15."
+  }
+ },
+ {
+  "id": "BG-2-37",
+  "ref": "Gita 2:37",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 2:37, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
+   "two": "Second sample verse for Gita 2:37, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
+  }
+ },
+ {
+  "id": "BG-13-24",
+  "ref": "Gita 13:24",
+  "topic": "soul",
+  "texts": {
+   "one": "“Sample verse for Gita 13:24, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 13:24, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-14-9",
+  "ref": "Gita 14:9",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 14:9, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 14:9, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-2-59",
+  "ref": "Gita 2:59",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 2:59, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 2:59, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-1-46",
+  "ref": "Gita 1:46",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 1:46, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 1:46, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-6-28",
+  "ref": "Gita 6:28",
+  "topic": "courage",
+  "texts": {
+   "one": "“Sample verse for Gita 6:28, set as speech. The real words will stand here.”",
+   "two": "“Second sample verse for Gita 6:28, set as speech. The real words will stand here.”"
+  }
+ },
+ {
+  "id": "BG-17-26",
+  "ref": "Gita 17:26",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 17:26. The real words will stand here.",
+   "two": "Second sample verse for Gita 17:26. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-2-23",
+  "ref": "Gita 2:23",
+  "topic": "courage",
+  "texts": {
+   "one": "Sample verse for Gita 2:23, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 2:23, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-11-34",
+  "ref": "Gita 11:34",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 11:34, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 11:34, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-2-68",
+  "ref": "Gita 2:68",
+  "topic": "service",
+  "texts": {
+   "one": "Sample verse for Gita 2:68.",
+   "two": "Second sample verse for Gita 2:68."
+  }
+ },
+ {
+  "id": "BG-18-34",
+  "ref": "Gita 18:34",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 18:34. The real words will stand here.",
+   "two": "Second sample verse for Gita 18:34. The real words will stand here."
+  }
+ },
+ {
+  "id": "BG-2-42",
+  "ref": "Gita 2:42",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 2:42, which runs on into the next one…",
+   "two": "Second sample verse for Gita 2:42, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-2-11",
+  "ref": "Gita 2:11",
+  "topic": "soul",
+  "texts": {
+   "one": "Sample verse for Gita 2:11, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 2:11, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-12-15",
+  "ref": "Gita 12:15",
+  "topic": "devotion",
+  "texts": {
+   "one": "Sample verse for Gita 12:15, of the usual length. The real words will stand here, in as many lines as they need.",
+   "two": "Second sample verse for Gita 12:15, of the usual length. The real words will stand here, in as many lines as they need."
+  }
+ },
+ {
+  "id": "BG-4-23",
+  "ref": "Gita 4:23",
+  "topic": "faith",
+  "texts": {
+   "one": "Sample verse for Gita 4:23, which runs on into the next one…",
+   "two": "Second sample verse for Gita 4:23, which runs on into the next one…"
+  }
+ },
+ {
+  "id": "BG-10-23",
+  "ref": "Gita 10:23",
+  "topic": "peace",
+  "texts": {
+   "one": "Sample verse for Gita 10:23, which runs on into the next one…",
+   "two": "Second sample verse for Gita 10:23, which runs on into the next one…"
+  }
+ }
+]

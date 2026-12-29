@@ -1,0 +1,121 @@
+name: Send to App Store Connect
+
+# Signs the app with the paid Apple account and uploads it. Started by hand only.
+# README.md explains the four secrets it needs.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version shown in the App Store, such as 1.0.0
+        required: true
+        default: 1.0.0
+
+permissions:
+  contents: read
+
+env:
+  FLUTTER_VERSION: 3.50.4
+
+  BUNDLE_ID: com.dailygita4u.app
+
+jobs:
+  # A wrong key or a missing page stops here, before any Mac minutes are used.
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that everything is filled in
+        env:
+          SECRETS_SET: ${{ secrets.APPLE_TEAM_ID != '' && secrets.ASC_KEY_ID != '' && secrets.ASC_ISSUER_ID != '' && secrets.ASC_KEY_P8 != '' }}
+        run: |
+          test "$SECRETS_SET" = true || { echo "::error::A secret is missing. See README.md."; exit 1; }
+          if grep -rq "com.example" ios lib; then
+            echo "::error::The app still has its placeholder id."; exit 1
+          fi
+          if grep -Eq "^const (supportEmail|websiteUrl) = '';" lib/src/contact.dart; then
+            echo "::error::Fill in the contact address and website in lib/src/contact.dart."; exit 1
+          fi
+          if grep -q "usesSampleText = true" lib/src/data/library.dart; then
+            echo "::error::Some verses are still sample text. See content/README.md."; exit 1
+          fi
+          site=$(sed -n "s/^const websiteUrl = '\(.*\)';/\1/p" lib/src/contact.dart)
+          curl -fsSL "$site" "${site}privacy.html" > /dev/null || { echo "::error::The support or privacy page is not online."; exit 1; }
+      - name: Check the Apple key
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: python3 tool/check_apple_key.py "$RUNNER_TEMP/key.p8"
+
+  upload:
+    needs: check
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Flutter
+        run: |
+          git clone --quiet --depth 1 --branch "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter"
+          echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+      - run: flutter pub get
+      - run: flutter test test/logic_test.dart
+      - name: Save the Apple key for this run
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: python3 tool/check_apple_key.py "$RUNNER_TEMP/key.p8"
+      - name: Prepare the app
+        env:
+          VERSION: ${{ inputs.version }}
+        run: flutter build ios --release --config-only --no-codesign --build-name "$VERSION" --build-number "$GITHUB_RUN_NUMBER"
+      # Xcode's own way of signing an archive needs an iPhone registered with Apple. So the
+      # archive is only marked with what the app may do, and the next step signs it for the store.
+      - name: Archive
+        run: |
+          xcodebuild archive -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release \
+            -destination generic/platform=iOS -archivePath "$RUNNER_TEMP/app.xcarchive" CODE_SIGNING_ALLOWED=NO
+          app="$RUNNER_TEMP/app.xcarchive/Products/Applications/Runner.app"
+          for code in "$app"/Frameworks/*; do codesign --force --sign - "$code"; done
+          codesign --force --sign - --entitlements ios/VerseWidget/VerseWidget.entitlements "$app/PlugIns/VerseWidgetExtension.appex"
+          codesign --force --sign - --entitlements ios/Runner/Runner.entitlements "$app"
+      - name: Sign for the App Store
+        env:
+          TEAM: ${{ secrets.APPLE_TEAM_ID }}
+          KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          cat > "$RUNNER_TEMP/export.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>export</string>
+            <key>teamID</key><string>${TEAM//[[:space:]]/}</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/app.xcarchive" -exportPath "$RUNNER_TEMP/export" \
+            -exportOptionsPlist "$RUNNER_TEMP/export.plist" -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/key.p8" -authenticationKeyID "${KEY_ID//[[:space:]]/}" -authenticationKeyIssuerID "${ISSUER//[[:space:]]/}"
+      # Apple accepts a build whose widget no iPhone would list, so look before uploading.
+      - name: Check the signed app
+        run: |
+          mkdir "$RUNNER_TEMP/signed" && ditto -xk "$RUNNER_TEMP"/export/*.ipa "$RUNNER_TEMP/signed"
+          app="$RUNNER_TEMP/signed/Payload/Runner.app"
+          codesign --verify --deep --strict "$app"
+          python3 tool/check_widget/inspect_app.py "$app" --signed
+      - name: Upload
+        env:
+          KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          KEY_ID="${KEY_ID//[[:space:]]/}"
+          mkdir -p "$RUNNER_TEMP/keys" && cp "$RUNNER_TEMP/key.p8" "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8"
+          API_PRIVATE_KEYS_DIR="$RUNNER_TEMP/keys" xcrun altool --upload-app --type ios --file "$RUNNER_TEMP"/export/*.ipa \
+            --apiKey "$KEY_ID" --apiIssuer "${ISSUER//[[:space:]]/}"
+      - name: Remove the Apple key
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/key.p8" "$RUNNER_TEMP/keys"
