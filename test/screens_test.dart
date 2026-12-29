@@ -6,11 +6,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:verse_app/src/app.dart';
 import 'package:verse_app/src/app_state.dart';
-import 'package:verse_app/src/data/books.dart';
 import 'package:verse_app/src/data/content.dart';
 import 'package:verse_app/src/data/library.dart';
 import 'package:verse_app/src/ui/reader_screen.dart';
 import 'package:verse_app/src/ui/card_theme.dart';
+import 'package:verse_app/src/ui/chapters_page.dart';
 import 'package:verse_app/src/ui/coffee_screen.dart';
 import 'package:verse_app/src/ui/colors_screen.dart';
 import 'package:verse_app/src/ui/help_screen.dart';
@@ -28,8 +28,6 @@ import 'support.dart';
 
 final other = translationCatalog.where((t) => t.isBuiltIn).last;
 
-/// A verse that has no page of its own.
-late final VersePlace plain;
 late final List<Verse> all;
 
 /// A test that runs as on an iPhone.
@@ -108,10 +106,6 @@ void main() {
   setUpAll(loadFonts);
   setUpAll(() async {
     all = await loadVerses(rootBundle);
-    final cards = {for (final v in all) v.id};
-    plain = [
-      for (var v = 1; v < 40; v++) VersePlace(bookNames.keys.first, 1, v),
-    ].firstWhere((p) => !cards.contains(p.id));
   });
   setUp(() => now = DateTime(2026, 12, 25, 9));
 
@@ -327,6 +321,8 @@ void main() {
   phoneTest('a swipe to the side changes the topic', (tester) async {
     final app = await open(tester);
     await swipe(tester, const Offset(-250, 0));
+    expect(find.byType(ChaptersPage).hitTestable(), findsOne);
+    await swipe(tester, const Offset(-250, 0));
     final peace = app.state.feed(topics.keys.first);
     expect(onScreen(tester), peace[0]);
     await swipe(tester, up);
@@ -339,6 +335,7 @@ void main() {
     await shot(tester, '03_last_topic');
     await goToTab(tester, topics.values.first);
     expect(onScreen(tester), peace[2]);
+    await swipe(tester, const Offset(250, 0));
     await swipe(tester, const Offset(250, 0));
     expect(onScreen(tester), app.state.feed(allTopics)[0]);
     await swipe(tester, const Offset(250, 0));
@@ -369,7 +366,7 @@ void main() {
   });
 
   phoneTest('the verses never run out', (tester) async {
-    final app = await open(tester);
+    final app = await open(tester, saved: {'verses': 'picked'});
     final feed = app.state.feed(allTopics);
     app.widgets.opened.add(feed.last.id);
     await tester.pumpAndSettle();
@@ -414,8 +411,108 @@ void main() {
     expect(onScreen(tester), feed[1]);
   });
 
-  phoneTest('tapping the widget opens that verse', (tester) async {
+  phoneTest('a verse from the widget comes first', (tester) async {
     final app = await open(tester);
+    final wanted = app.state.whole['BG-9-4']!;
+    app.widgets.opened.add(wanted.id);
+    await tester.pumpAndSettle();
+    expect(onScreen(tester), wanted);
+    await swipe(tester, up);
+    expect(onScreen(tester), app.state.dailyVerse);
+  });
+
+  phoneTest('For you goes on after the last verse seen', (tester) async {
+    final app = await open(tester);
+    final feed = app.state.feed(allTopics);
+    await swipe(tester, up);
+    await swipe(tester, up);
+    await swipe(tester, down);
+    // The next two can be swapped, so that no color comes twice in a row.
+    final next = app.state.feed(allTopics).sublist(1, 3);
+    expect(next, contains(feed[3]));
+    expect(next, isNot(contains(feed[2])));
+  });
+
+  phoneTest('the chapters are read verse by verse', (tester) async {
+    final app = await open(tester, saved: learned);
+    await goToTab(tester, 'Chapters');
+    expect(find.text('Go on reading'), findsNothing);
+    await shot(tester, '40_chapters');
+    await tester.tap(find.text('Gita 1'));
+    await tester.pumpAndSettle();
+    expect(onScreen(tester).id, 'BG-1-1');
+    await swipe(tester, up);
+    expect(onScreen(tester).id, 'BG-1-2');
+    await shot(tester, '41_chapter_verse');
+    await tester.tap(find.text('Gita 1').hitTestable());
+    await tester.pumpAndSettle();
+    await shot(tester, '42_chapter_choice');
+    await tester.tap(find.widgetWithText(TextButton, '12'));
+    await tester.pumpAndSettle();
+    expect(onScreen(tester).id, 'BG-12-1');
+    expect(find.text('Gita 12').hitTestable(), findsOne);
+    await swipe(tester, up);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('Gita 12:2').hitTestable(), findsOne);
+    await tester.tap(find.text('Go on reading'));
+    await tester.pumpAndSettle();
+    expect(onScreen(tester).id, 'BG-12-2');
+    expect(app.state.bookPlaces.single.id, 'BG-12-2');
+    // One chapter leads on to the next.
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Gita 2'));
+    await tester.pumpAndSettle();
+    expect(onScreen(tester).id, 'BG-2-1');
+    await swipe(tester, down);
+    expect(onScreen(tester).id, 'BG-1-47');
+    expect(find.text('Gita 1').hitTestable(), findsOne);
+  });
+
+  phoneTest('the book ends with its last verse', (tester) async {
+    await open(
+      tester,
+      saved: {
+        ...learned,
+        'book_places': ['BG-18-77'],
+      },
+    );
+    await goToTab(tester, 'Chapters');
+    await tester.tap(find.text('Go on reading'));
+    await tester.pumpAndSettle();
+    await swipe(tester, up);
+    expect(onScreen(tester).id, 'BG-18-78');
+    await swipe(tester, up);
+    expect(onScreen(tester).id, 'BG-18-78');
+  });
+
+  phoneTest('words without a number open their chapter', (tester) async {
+    final app = await open(tester, saved: {'reading': 'BG-13'});
+    await openFromMenu(tester, 'Gita');
+    expect(
+      find.text(app.state.openScripture.chapterOpening('BG', 13)!),
+      findsOne,
+    );
+    await shot(tester, '44_reader');
+  });
+
+  phoneTest('the menu chooses which verses are shown', (tester) async {
+    final app = await open(tester);
+    await openFromMenu(tester, 'Verses');
+    await shot(tester, '43_verses_choice');
+    await tester.tap(find.text('Picked verses').hitTestable());
+    await tester.pumpAndSettle();
+    expect(app.widgets.published.last.usesAllVerses, isFalse);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await goToTab(tester, 'For you');
+    expect(onScreen(tester), app.state.dailyVerse);
+    expect(onScreen(tester).topic, isNotEmpty);
+  });
+
+  phoneTest('tapping the widget opens that verse', (tester) async {
+    final app = await open(tester, saved: {'verses': 'picked'});
     await openFromMenu(tester, 'Colors');
     final feed = app.state.feed(allTopics);
     app.widgets.opened.add(feed[4].id);
@@ -530,7 +627,7 @@ void main() {
     expect(find.textContaining('Tap the bookmark'), findsOne);
     await shot(tester, '06_menu');
     for (final (label, screen) in [
-      ('Scriptures', ReaderScreen),
+      ('Gita', ReaderScreen),
       ('Widget', WidgetGuideScreen),
       ('Wallpapers', WallpaperScreen),
       ('Colors', ColorsScreen),
@@ -539,7 +636,7 @@ void main() {
       await tester.tap(find.text(label));
       await tester.pumpAndSettle();
       expect(find.byType(screen), findsOne, reason: label);
-      if (label == 'Scriptures') {
+      if (label == 'Gita') {
         // Where the person stopped reading.
         final reader = tester.widget<ReaderScreen>(find.byType(ReaderScreen));
         expect((reader.book, reader.chapter), ('BG', 5));
@@ -565,7 +662,7 @@ void main() {
     final app = await open(
       tester,
       saved: {
-        'saved': [first.id, plain.id, all[2].id, last.id],
+        'saved': [first.id, all[3].id, all[2].id, last.id],
       },
     );
     await goToTab(tester, 'Menu');
@@ -604,16 +701,12 @@ void main() {
     await tester.pump(const Duration(seconds: 5));
     await tester.pumpAndSettle();
     expect(find.text('Undo'), findsNothing);
-    // A verse without a page of its own, opens in its chapter.
-    await tester.tap(find.text(plain.reference));
-    await tester.pumpAndSettle();
-    expect(find.byType(ReaderScreen), findsOne);
   });
 
   phoneTest('a verse is saved from its chapter', (tester) async {
     final app = await open(tester, saved: {'reading': 'BG-1'});
-    await openFromMenu(tester, 'Scriptures');
-    await tester.tap(find.textContaining('1  ').first);
+    await openFromMenu(tester, 'Gita');
+    await tester.tap(find.textContaining('1  ').hitTestable().first);
     await tester.pumpAndSettle();
     await tester.tap(find.text('Save verse').hitTestable());
     await tester.pumpAndSettle();
@@ -701,8 +794,14 @@ void main() {
         final navigator = tester.state<NavigatorState>(
           find.byType(Navigator).first,
         );
-        for (var i = 0; i < app.state.verses.length; i += 12) {
-          final verse = app.state.verses[i];
+        final verses = [
+          for (var i = 0; i < app.state.verses.length; i += 20)
+            app.state.verses[i],
+          for (var i = 0; i < 15; i++) app.state.whole.mixed[i * 46],
+          // The longest one.
+          app.state.whole['BG-9-20']!,
+        ];
+        for (final verse in verses) {
           navigator.push(
             MaterialPageRoute<void>(builder: (_) => VerseScreen(verse: verse)),
           );
@@ -751,7 +850,7 @@ void main() {
       tester.getSemantics(find.widgetWithText(Tab, 'For you')),
       isSemantics(
         isSelected: true,
-        label: 'For you\nTab 2 of ${topics.length + 2}',
+        label: 'For you\nTab 2 of ${topics.length + 3}',
       ),
     );
     await expectLater(tester, meetsGuideline(iOSTapTargetGuideline));
@@ -783,10 +882,10 @@ void main() {
 
   phoneTest('a whole book can be read, chapter by chapter', (tester) async {
     final app = await open(tester);
-    await openFromMenu(tester, 'Scriptures');
+    await openFromMenu(tester, 'Gita');
     expect(find.text('Gita 1'), findsOne);
     await shot(tester, '10_chapter');
-    expect(find.textContaining('chapter 1'), findsOne);
+    expect(find.text('The Despondency of Arjuna'), findsOne);
     await tester.tap(find.text('Gita 2'));
     await tester.pumpAndSettle();
     expect(find.text('Gita 2'), findsOne);
@@ -794,23 +893,18 @@ void main() {
     await tester.tap(find.text('Gita 2'));
     await tester.pumpAndSettle();
     await shot(tester, '11_books');
-    final last = bookNames.entries.last;
-    await tester.tap(find.text(last.value.group));
-    await tester.pumpAndSettle();
-    await tester.tap(find.text(last.value.name));
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('1'));
-    await tester.pumpAndSettle();
-    expect(app.state.readingPlace, (book: last.key, chapter: 1));
-    // Back across the border between two books.
-    await tester.tap(find.text('Gita 18'));
+    await tester.tap(find.text('18'));
     await tester.pumpAndSettle();
     expect(app.state.readingPlace, (book: 'BG', chapter: 18));
+    // There is nothing after the last chapter.
+    await tester.tap(find.text('Gita 17'));
+    await tester.pumpAndSettle();
+    expect(app.state.readingPlace, (book: 'BG', chapter: 17));
   });
 
   phoneTest('verses are set in lines', (tester) async {
-    final app = await open(tester, saved: {'reading': 'BG-2'});
-    await openFromMenu(tester, 'Scriptures');
+    final app = await open(tester, saved: {'reading': 'BG-11'});
+    await openFromMenu(tester, 'Gita');
     await shot(tester, '12_lines');
     await tester.runAsync(() => app.state.setTranslation(other));
     await tester.pumpAndSettle();

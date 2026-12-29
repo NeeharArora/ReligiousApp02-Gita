@@ -32,13 +32,20 @@ TranslationInfo translationInfo(String id) =>
 typedef PrintedLine = ({String text, int indent, bool gapBefore});
 
 class Scripture {
-  Scripture._(this._books, this._titles, this._notes, this._layout);
+  Scripture._(
+    this._books,
+    this._titles,
+    this._openings,
+    this._notes,
+    this._layout,
+  );
 
   factory Scripture.parse(String source) {
     final json = jsonDecode(source) as Map<String, dynamic>;
     return Scripture._(
       json['books'] as Map<String, dynamic>,
       json['titles'] as Map<String, dynamic>? ?? const {},
+      json['openings'] as Map<String, dynamic>? ?? const {},
       json['notes'] as Map<String, dynamic>? ?? const {},
       json['layout'] as Map<String, dynamic>? ?? const {},
     );
@@ -46,6 +53,7 @@ class Scripture {
 
   final Map<String, dynamic> _books;
   final Map<String, dynamic> _titles;
+  final Map<String, dynamic> _openings;
   final Map<String, dynamic> _notes;
   final Map<String, dynamic> _layout;
 
@@ -58,6 +66,10 @@ class Scripture {
   /// The name of a chapter, when it has one.
   String? chapterTitle(String book, int chapter) =>
       _titles['$book $chapter'] as String?;
+
+  /// Words before the first verse that have no number of their own.
+  String? chapterOpening(String book, int chapter) =>
+      _openings['$book $chapter'] as String?;
 
   /// Why a verse is empty in this translation.
   String? note(String book, int chapter, int verse) =>

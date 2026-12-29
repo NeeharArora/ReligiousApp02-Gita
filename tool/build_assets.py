@@ -4,11 +4,12 @@ Usage: build_assets.py
 content/README.md explains the spreadsheets. Run this after changing them. It writes
   assets/texts/*.json      the translations that are inside the app
   downloads/*.json         the ones that can be downloaded
-  assets/verses.json       the cards
+  assets/verses.json       the picked verses, by topic
+  assets/cards.json        what the app needs for a card of every other verse
   ios/VerseWidget/         verses.json, and the choices in VerseWidget.swift
   lib/src/data/library.dart
 """
-import csv, hashlib, json, os, random, re, shutil, subprocess, sys
+import csv, hashlib, json, math, os, random, re, shutil, subprocess, sys
 
 from card_text import card_text
 
@@ -67,9 +68,10 @@ def ids(name, rows, pattern):
 books = read('books', ['id', 'name', 'short name', 'group'])
 topics = read('topics', ['id', 'name'])
 translations = read('translations', ['id', 'name', 'abbreviation', 'description', 'where'])
-chapters = read('chapters', ['book', 'chapter', 'title'])
+chapters = read('chapters', ['book', 'chapter', 'title', 'opening'])
+passages = read('passages', ['book', 'chapter', 'first', 'last', 'explanation'])
 credits = {r['key']: r['text'] for r in read('credits', ['key', 'text'])}
-verses = read('verses', ['book', 'chapter', 'verse', 'topic', 'explanation', *(t['id'] for t in translations)])
+verses = read('verses', ['book', 'chapter', 'verse', 'topic', 'explanation', 'speaker', 'widget', *(t['id'] for t in translations)])
 ids('books', books, '[A-Z0-9]{2,6}')
 ids('topics', topics, '[a-z][a-zA-Z]*')
 ids('translations', translations, '[a-z][a-zA-Z]*')
@@ -113,18 +115,46 @@ for r in verses:
             bad(f'{where} has a topic but no explanation')
     elif r['explanation']:
         bad(f'{where} has an explanation but no topic')
+    if not r['speaker']:
+        bad(f'{where} does not say who speaks')
+    if r['widget'] not in ('', 'yes'):
+        bad(f'{where} has "{r["widget"]}" in the column widget. Write yes, or nothing')
+    if r['topic'] and not r['widget']:
+        bad(f'{where} has a topic, so it needs yes in the column widget')
 for b in books:
     if not library[b['id']]:
         bad(f'verses.csv has nothing for {b["name"]}')
 for t in topics:
     if not any(r['topic'] == t['id'] for r in verses):
         bad(f'verses.csv has no verse for the topic {t["name"]}')
-titles = {}
+titles, openings = {}, {}
 for r in chapters:
     if r['book'] not in short or not r['chapter'].isdecimal():
         bad(f'chapters.csv: {r["book"]} {r["chapter"]} is not a chapter')
-    elif r['title']:
-        titles[f'{r["book"]} {int(r["chapter"])}'] = r['title']
+    else:
+        for key, to in (('title', titles), ('opening', openings)):
+            if r[key]:
+                to[f'{r["book"]} {int(r["chapter"])}'] = r[key]
+stop_if_bad()
+notes = {b: [] for b in library}
+explained = set()
+for r in passages:
+    where = f'passages.csv: {r["book"]} {r["chapter"]}:{r["first"]}-{r["last"]}'
+    if r['book'] not in short or not all(r[k].isdecimal() for k in ('chapter', 'first', 'last')) or not r['explanation']:
+        bad(f'{where} is not complete')
+        continue
+    chapter, first, last = int(r['chapter']), int(r['first']), int(r['last'])
+    if not 1 <= chapter <= len(library[r['book']]) or not 1 <= first <= last <= len(library[r['book']][chapter - 1]):
+        bad(f'{where} is not a passage of the book')
+        continue
+    for v in range(first, last + 1):
+        if (r['book'], chapter, v) in explained:
+            bad(f'{where} explains verse {v} a second time')
+        explained.add((r['book'], chapter, v))
+    notes[r['book']].append([chapter, first, last, r['explanation'].replace('\n', ' ')])
+for r in verses:
+    if not r['topic'] and (r['book'], int(r['chapter']), int(r['verse'])) not in explained:
+        bad(f'{r["book"]} {r["chapter"]}:{r["verse"]} has no explanation, in verses.csv or in passages.csv')
 cards = [r for r in verses if r['topic']]
 if len(cards) % 37 == 0:
     # The verse of the day is number 37 × day.
@@ -141,8 +171,9 @@ def layout(s):
     lines, out, at = s.split('\n'), [0], 0
     if len(lines) == 1:
         return None
+    # A poem has four lines or more. Fewer come from a line such as "Arjuna said:".
     for line in lines:
-        out += [at, 1, 0]
+        out += [at, int(len(lines) > 3), 0]
         at += len(line.encode('utf-16-le')) // 2 + 1
     return out
 
@@ -158,7 +189,7 @@ for folder in ('assets/texts', 'downloads'):
     shutil.rmtree(f'{R}/{folder}', ignore_errors=True)
 files = {}
 for t in translations:
-    data = {'name': t['name'], 'titles': titles, 'layout': {}, 'books': {}}
+    data = {'name': t['name'], 'titles': titles, 'openings': openings, 'layout': {}, 'books': {}}
     for b, all_ in library.items():
         data['books'][b] = [[flat(r[t['id']]) for r in c] for c in all_]
         for r in (r for c in all_ for r in c):
@@ -170,20 +201,42 @@ for t in translations:
 # Mixes the topics, so that neighboring cards differ. The fixed seed keeps the order.
 random.Random(7).shuffle(cards)
 inside = [t for t in translations if t['where'] == 'app']
+def place(r):
+    return r['book'], int(r['chapter']), int(r['verse'])
+
+
+# "For you" jumps through all verses in steps, see WholeText.mixed in content.dart.
+step = next(s for s in range(len(verses) * 5 // 8, len(verses) * 2) if math.gcd(s, len(verses)) == 1)
+mixed = {place(verses[i * step % len(verses)]): i for i in range(len(verses))}
+# The picked ones first in the order of the cards, then all are mixed again with the others.
+extra = [r for r in verses if r['widget'] and not r['topic']]
+shown = cards + extra
+order = list(range(len(shown)))
+random.Random(11).shuffle(order)
 out, widget = [], []
-for r in cards:
+for r in shown:
     chapter, verse = int(r['chapter']), int(r['verse'])
     id, ref = f'{r["book"]}-{chapter}-{verse}', f'{short[r["book"]]} {chapter}:{verse}'
-    out.append(dict(id=id, book=r['book'], chapter=chapter, verse=verse, ref=ref, topic=r['topic'],
+    if r['topic']:
+        out.append(dict(id=id, book=r['book'], chapter=chapter, verse=verse, ref=ref, topic=r['topic'],
                     note=flat(r['explanation'])))
-    widget.append(dict(id=id, ref=ref, topic=r['topic'],
+    widget.append(dict(id=id, ref=ref, topic=r['topic'], place=mixed[place(r)],
                        texts={t['id']: card_text(flat(r[t['id']] or r[main])) for t in inside}))
 save(f'{R}/assets/verses.json', out, indent=1)
+for w, i in zip(widget, order):
+    w['turn'] = i
+save(f'{R}/assets/cards.json', {
+    'step': step,
+    # The verse of the day is the next of these. The widgets go through the same list.
+    'widget': [w['id'] for w in sorted(widget, key=lambda w: w['turn'])],
+    'books': {b: {'speakers': [[r['speaker'] for r in c] for c in all_], 'notes': notes[b]} for b, all_ in library.items()},
+}, indent=None, separators=(',', ':'))
 save(f'{R}/ios/VerseWidget/verses.json', widget, indent=1)
 
 # Stand-in text always calls itself a sample, see make_sample_content.py.
 everything = [*credits.values(), *titles.values(), *(v for t in translations for v in t.values()),
-              *(v for r in verses for v in r.values())]
+              *(v for r in verses for v in r.values()),
+              *(r['explanation'] for r in passages)]
 is_sample = any(re.search(r'\bsample (verse|text|title|translation|explanation)\b', v, re.I) for v in everything)
 
 
@@ -256,9 +309,31 @@ def choice(name, title, first, items):
 
 
 first = widget[0]
-block = f'''{choice('TranslationChoice', 'Translation', ['app'], inside)}
+# A choice between translations only makes sense when there is one.
+several = len(translations) > 1
+if several:
+    translation_choice = choice('TranslationChoice', 'Translation', ['app'], inside) + '\n\n'
+    translation_part = '''  @Parameter(title: "Translation", default: .app) var translation: TranslationChoice
+'''
+    translation_rule = 'translation == .app ? shared.translation : translation.rawValue'
+else:
+    translation_choice, translation_part, translation_rule = '', '', 'shared.translation'
+block = f'''{translation_choice}{choice('TopicChoice', 'Topic', ['app', 'all'], topics)}
 
-{choice('TopicChoice', 'Topic', ['app', 'all'], topics)}
+struct VerseWidgetIntent: WidgetConfigurationIntent {{
+  static var title: LocalizedStringResource = "Verse"
+  static var description = IntentDescription("Choose what the verse widget shows.")
+
+{translation_part}  @Parameter(title: "Topic", default: .app) var topic: TopicChoice
+  @Parameter(title: "Color", default: .app) var color: ColorChoice
+  /// Not named `pace` like the choice before it, which widgets already on a
+  /// Home Screen have kept as "once a day".
+  @Parameter(title: "New verse", default: .app) var interval: IntervalChoice
+
+  func translationId(_ shared: SharedChoices) -> String {{
+    {translation_rule}
+  }}
+}}
 
 private let defaultTranslation = {swift(main)}
 private let translationLabels: [String: String] = [
@@ -277,9 +352,9 @@ start, end = '// BEGIN CONTENT (written by tool/build_assets.py)\n', '// END CON
 before, rest = code.split(start)
 open(path, 'w', encoding='utf-8').write(before + start + block + end + rest.split(end)[1])
 
-lengths = [len(c['note'].split()) for c in out]
-print(f'{len(verses)} verses, {len(cards)} cards, {len(books)} books, {len(translations)} translations')
-print(f'Explanations have {min(lengths)} to {max(lengths)} words. 60 to 100 look best.')
+lengths = [len(c['note'].split()) for c in out] + [len(n[3].split()) for b in notes.values() for n in b]
+print(f'{len(verses)} verses, {len(cards)} picked, {len(widget)} for the widgets, {len(passages)} passages, {len(books)} books, {len(translations)} translations')
+print(f'Explanations have {min(lengths)} to {max(lengths)} words. 40 to 100 look best.')
 for t in topics:
     print(f'  {t["name"]}: {sum(c["topic"] == t["id"] for c in cards)}')
 if is_sample:

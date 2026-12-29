@@ -16,11 +16,12 @@ class SettingsScreen extends StatelessWidget {
     return AppPage(
       title: 'Settings',
       children: [
-        const Tile(
-          title: 'Translation',
-          padding: EdgeInsets.fromLTRB(4, 6, 4, 8),
-          child: TranslationList(),
-        ),
+        if (translationCatalog.length > 1)
+          const Tile(
+            title: 'Translation',
+            padding: EdgeInsets.fromLTRB(4, 6, 4, 8),
+            child: TranslationList(),
+          ),
         LinkTile(
           icon: Icons.widgets_rounded,
           label: 'Add the verse widget',

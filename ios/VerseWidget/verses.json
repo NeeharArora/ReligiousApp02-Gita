@@ -1,2702 +1,3002 @@
 [
  {
-  "id": "BG-2-52",
-  "ref": "Gita 2:52",
-  "topic": "karma",
-  "texts": {
-   "one": "“Sample verse for Gita 2:52, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 2:52, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-17-24",
-  "ref": "Gita 17:24",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 17:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 17:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-2-18",
-  "ref": "Gita 2:18",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 2:18, which runs on into the next one…",
-   "two": "Second sample verse for Gita 2:18, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-1-10",
-  "ref": "Gita 1:10",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Gita 1:10, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 1:10, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-12-1",
-  "ref": "Gita 12:1",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 12:1. The real words will stand here.",
-   "two": "Second sample verse for Gita 12:1. The real words will stand here."
-  }
- },
- {
-  "id": "BG-18-70",
-  "ref": "Gita 18:70",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 18:70. The real words will stand here.",
-   "two": "Second sample verse for Gita 18:70. The real words will stand here."
-  }
- },
- {
-  "id": "BG-2-40",
-  "ref": "Gita 2:40",
-  "topic": "detachment",
-  "texts": {
-   "one": "“Sample verse for Gita 2:40, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 2:40, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-2-49",
-  "ref": "Gita 2:49",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 2:49, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 2:49, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-18-6",
-  "ref": "Gita 18:6",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 18:6, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 18:6, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-1-17",
-  "ref": "Gita 1:17",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 1:17, which runs on into the next one…",
-   "two": "Second sample verse for Gita 1:17, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-14-2",
-  "ref": "Gita 14:2",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 14:2, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 14:2, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-5-24",
-  "ref": "Gita 5:24",
+  "id": "BG-2-64",
+  "ref": "Gita 2:64",
   "topic": "peace",
+  "place": 130,
   "texts": {
-   "one": "Sample verse for Gita 5:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 5:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "But the disciplined self, moving among sense-objects with senses free from attraction and repulsion, mastered by the Self, goeth to peace."
+  },
+  "turn": 261
  },
  {
-  "id": "BG-6-4",
-  "ref": "Gita 6:4",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 6:4, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 6:4, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-10-9",
-  "ref": "Gita 10:9",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 10:9, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 10:9, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-11-17",
-  "ref": "Gita 11:17",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 11:17, which runs on into the next one…",
-   "two": "Second sample verse for Gita 11:17, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-6-14",
-  "ref": "Gita 6:14",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 6:14.",
-   "two": "Second sample verse for Gita 6:14."
-  }
- },
- {
-  "id": "BG-17-7",
-  "ref": "Gita 17:7",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 17:7.",
-   "two": "Second sample verse for Gita 17:7."
-  }
- },
- {
-  "id": "BG-5-2",
-  "ref": "Gita 5:2",
+  "id": "BG-2-14",
+  "ref": "Gita 2:14",
   "topic": "detachment",
+  "place": 580,
   "texts": {
-   "one": "Sample verse for Gita 5:2. The real words will stand here.",
-   "two": "Second sample verse for Gita 5:2. The real words will stand here."
-  }
+   "besant": "The contacts of matter, O son of Kuntî, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bhârata."
+  },
+  "turn": 6
  },
  {
-  "id": "BG-9-7",
-  "ref": "Gita 9:7",
-  "topic": "soul",
+  "id": "BG-3-19",
+  "ref": "Gita 3:19",
+  "topic": "karma",
+  "place": 601,
   "texts": {
-   "one": "“Sample verse for Gita 9:7, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 9:7, set as speech. The real words will stand here.”"
-  }
+   "besant": "Therefore, without attachment, constantly perform action which is duty, for, by performing action without attachment, man verily reacheth the Supreme."
+  },
+  "turn": 55
  },
  {
-  "id": "BG-2-35",
-  "ref": "Gita 2:35",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Gita 2:35, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 2:35, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-16-5",
-  "ref": "Gita 16:5",
+  "id": "BG-16-1",
+  "ref": "Gita 16:1",
   "topic": "dharma",
+  "place": 610,
   "texts": {
-   "one": "Sample verse for Gita 16:5, which runs on into the next one…",
-   "two": "Second sample verse for Gita 16:5, which runs on into the next one…"
-  }
+   "besant": "The Blessed Lord said: Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness…"
+  },
+  "turn": 49
  },
  {
-  "id": "BG-4-37",
-  "ref": "Gita 4:37",
-  "topic": "knowledge",
+  "id": "BG-5-21",
+  "ref": "Gita 5:21",
+  "topic": "detachment",
+  "place": 252,
   "texts": {
-   "one": "Sample verse for Gita 4:37.",
-   "two": "Second sample verse for Gita 4:37."
-  }
+   "besant": "He, whose self is unattached to external contacts and findeth joy in the SELF, having the self harmonised with the ETERNAL by yoga, enjoys imperishable bliss."
+  },
+  "turn": 106
  },
  {
-  "id": "BG-7-8",
-  "ref": "Gita 7:8",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 7:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 7:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-4-16",
-  "ref": "Gita 4:16",
+  "id": "BG-6-29",
+  "ref": "Gita 6:29",
   "topic": "soul",
+  "place": 353,
   "texts": {
-   "one": "Sample verse for Gita 4:16, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 4:16, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "The self, harmonised by yoga, seeth the SELF abiding in all beings, all beings in the SELF; everywhere he seeth the same."
+  },
+  "turn": 178
  },
  {
-  "id": "BG-4-42",
-  "ref": "Gita 4:42",
+  "id": "BG-9-2",
+  "ref": "Gita 9:2",
+  "topic": "dharma",
+  "place": 547,
+  "texts": {
+   "besant": "Kingly Science, kingly Secret, supreme Purifier, this; intuitional, according to righteousness, very easy to perform, imperishable."
+  },
+  "turn": 28
+ },
+ {
+  "id": "BG-13-32",
+  "ref": "Gita 13:32",
+  "topic": "soul",
+  "place": 360,
+  "texts": {
+   "besant": "As the omnipresent ether is not affected, by reason of its subtlety, so seated everywhere in the body the SELF is not affected."
+  },
+  "turn": 168
+ },
+ {
+  "id": "BG-2-29",
+  "ref": "Gita 2:29",
+  "topic": "soul",
+  "place": 375,
+  "texts": {
+   "besant": "As marvellous one regardeth him; as marvellous another speaketh thereof; as marvellous another heareth thereof; yet having heard none indeed understandeth."
+  },
+  "turn": 239
+ },
+ {
+  "id": "BG-4-23",
+  "ref": "Gita 4:23",
+  "topic": "karma",
+  "place": 332,
+  "texts": {
+   "besant": "Of one with attachment dead, harmonious, with his thoughts established in wisdom, his works sacrifices, all action melts away."
+  },
+  "turn": 125
+ },
+ {
+  "id": "BG-9-13",
+  "ref": "Gita 9:13",
+  "topic": "devotion",
+  "place": 350,
+  "texts": {
+   "besant": "Verily the Mahâtmâs, O Partha, partaking of My divine nature, worship with unwavering mind, having known Me, the imperishable source of beings."
+  },
+  "turn": 128
+ },
+ {
+  "id": "BG-5-26",
+  "ref": "Gita 5:26",
   "topic": "peace",
+  "place": 417,
   "texts": {
-   "one": "Sample verse for Gita 4:42, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 4:42, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "The Peace of the ETERNAL lies near to those who know themselves, who are disjoined from desire and passion, subdued in nature, of subdued thoughts."
+  },
+  "turn": 87
  },
  {
-  "id": "BG-11-36",
-  "ref": "Gita 11:36",
+  "id": "BG-2-16",
+  "ref": "Gita 2:16",
+  "topic": "knowledge",
+  "place": 226,
+  "texts": {
+   "besant": "The unreal hath no being; the real never ceaseth to be; the truth about both hath been perceived by the seers of the essence of things."
+  },
+  "turn": 88
+ },
+ {
+  "id": "BG-4-36",
+  "ref": "Gita 4:36",
+  "topic": "knowledge",
+  "place": 481,
+  "texts": {
+   "besant": "Even if thou art the most sinful of all sinners, yet shalt thou cross over all sin by the raft of wisdom."
+  },
+  "turn": 159
+ },
+ {
+  "id": "BG-5-11",
+  "ref": "Gita 5:11",
+  "topic": "karma",
+  "place": 622,
+  "texts": {
+   "besant": "Yogis, having abandoned attachment, perform action only by the body, by the mind, by the Reason, and even by the senses, for the purification of the self."
+  },
+  "turn": 179
+ },
+ {
+  "id": "BG-2-13",
+  "ref": "Gita 2:13",
+  "topic": "soul",
+  "place": 407,
+  "texts": {
+   "besant": "As the dweller in the body experienceth in the body childhood, youth, old age, so passeth he on to another body; the steadfast one grieveth not thereat."
+  },
+  "turn": 259
+ },
+ {
+  "id": "BG-6-17",
+  "ref": "Gita 6:17",
+  "topic": "peace",
+  "place": 377,
+  "texts": {
+   "besant": "Yoga killeth out all pain for him who is regulated in eating and amusement, regulated in performing actions, regulated in sleeping and waking."
+  },
+  "turn": 56
+ },
+ {
+  "id": "BG-6-32",
+  "ref": "Gita 6:32",
   "topic": "service",
+  "place": 172,
   "texts": {
-   "one": "Sample verse for Gita 11:36, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 11:36, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "He who, through the likeness of the SELF, O Arjuna, seeth equality in everything, whether pleasant or painful, he is considered a perfect Yogî."
+  },
+  "turn": 127
  },
  {
-  "id": "BG-7-1",
-  "ref": "Gita 7:1",
+  "id": "BG-2-65",
+  "ref": "Gita 2:65",
+  "topic": "peace",
+  "place": 303,
+  "texts": {
+   "besant": "In that Peace the extinction of all pains ariseth for him, for of him whose heart is peaceful the Reason soon attaineth equilibrium."
+  },
+  "turn": 38
+ },
+ {
+  "id": "BG-18-66",
+  "ref": "Gita 18:66",
   "topic": "faith",
+  "place": 551,
   "texts": {
-   "one": "Sample verse for Gita 7:1, which runs on into the next one…",
-   "two": "Second sample verse for Gita 7:1, which runs on into the next one…"
-  }
+   "besant": "Abandoning all duties come unto Me alone for shelter; sorrow not, I will liberate thee from all sins."
+  },
+  "turn": 137
  },
  {
-  "id": "BG-4-35",
-  "ref": "Gita 4:35",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 4:35, which runs on into the next one…",
-   "two": "Second sample verse for Gita 4:35, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-13-19",
-  "ref": "Gita 13:19",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 13:19, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 13:19, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-17-22",
-  "ref": "Gita 17:22",
+  "id": "BG-7-14",
+  "ref": "Gita 7:14",
   "topic": "faith",
+  "place": 289,
   "texts": {
-   "one": "Sample verse for Gita 17:22, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 17:22, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "This divine illusion of Mine, caused by the qualities, is hard to pierce; they who come to Me, they cross over this illusion."
+  },
+  "turn": 195
+ },
+ {
+  "id": "BG-2-59",
+  "ref": "Gita 2:59",
+  "topic": "detachment",
+  "place": 665,
+  "texts": {
+   "besant": "The objects of sense, but not the relish for them, turn away from an abstemious dweller in the body; and even relish turneth away from him after the Supreme is seen."
+  },
+  "turn": 112
+ },
+ {
+  "id": "BG-9-30",
+  "ref": "Gita 9:30",
+  "topic": "courage",
+  "place": 491,
+  "texts": {
+   "besant": "Even if the most sinful worship Me, with undivided heart, he too must be accounted righteous, for he hath rightly resolved…"
+  },
+  "turn": 91
+ },
+ {
+  "id": "BG-2-7",
+  "ref": "Gita 2:7",
+  "topic": "dharma",
+  "place": 69,
+  "texts": {
+   "besant": "My heart is weighed down with the vice of faintness; my mind is confused as to duty. I ask thee which may be the better—that tell me decisively. I am thy disciple, suppliant to Thee; teach me."
+  },
+  "turn": 68
+ },
+ {
+  "id": "BG-2-72",
+  "ref": "Gita 2:72",
+  "topic": "peace",
+  "place": 114,
+  "texts": {
+   "besant": "This is the ETERNAL state, O son of Prithâ. Having attained thereto, none is bewildered. Who, even at the death-hour, is established therein, he goeth to the Nirvâna of the ETERNAL."
+  },
+  "turn": 176
+ },
+ {
+  "id": "BG-4-34",
+  "ref": "Gita 4:34",
+  "topic": "knowledge",
+  "place": 135,
+  "texts": {
+   "besant": "Learn thou this by discipleship, by investigation, and by service. The wise, the seers of the essence of things, will instruct thee in wisdom."
+  },
+  "turn": 14
+ },
+ {
+  "id": "BG-2-71",
+  "ref": "Gita 2:71",
+  "topic": "peace",
+  "place": 641,
+  "texts": {
+   "besant": "Whoso forsaketh all desires and goeth onwards free from yearnings, selfless and without egoism—he goeth to Peace."
+  },
+  "turn": 165
+ },
+ {
+  "id": "BG-7-17",
+  "ref": "Gita 7:17",
+  "topic": "devotion",
+  "place": 108,
+  "texts": {
+   "besant": "Of these the wise, constantly harmonised, worshipping the One, is the best; I am supremely dear to the wise, and he is dear to Me."
+  },
+  "turn": 139
  },
  {
   "id": "BG-18-73",
   "ref": "Gita 18:73",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 18:73, which runs on into the next one…",
-   "two": "Second sample verse for Gita 18:73, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-10-21",
-  "ref": "Gita 10:21",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 10:21, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 10:21, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-13-16",
-  "ref": "Gita 13:16",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 13:16.",
-   "two": "Second sample verse for Gita 13:16."
-  }
- },
- {
-  "id": "BG-4-6",
-  "ref": "Gita 4:6",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 4:6, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 4:6, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-3-8",
-  "ref": "Gita 3:8",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 3:8.",
-   "two": "Second sample verse for Gita 3:8."
-  }
- },
- {
-  "id": "BG-17-19",
-  "ref": "Gita 17:19",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 17:19.",
-   "two": "Second sample verse for Gita 17:19."
-  }
- },
- {
-  "id": "BG-9-5",
-  "ref": "Gita 9:5",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 9:5.",
-   "two": "Second sample verse for Gita 9:5."
-  }
- },
- {
-  "id": "BG-7-5",
-  "ref": "Gita 7:5",
   "topic": "courage",
+  "place": 362,
   "texts": {
-   "one": "“Sample verse for Gita 7:5, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 7:5, set as speech. The real words will stand here.”"
-  }
+   "besant": "Arjuna said: Destroyed is my delusion. I have gained knowledge through Thy grace, O Immutable one. I am firm, my doubts have fled away. I will do according to Thy word."
+  },
+  "turn": 163
  },
  {
-  "id": "BG-3-20",
-  "ref": "Gita 3:20",
-  "topic": "service",
+  "id": "BG-13-33",
+  "ref": "Gita 13:33",
+  "topic": "soul",
+  "place": 533,
   "texts": {
-   "one": "Sample verse for Gita 3:20.",
-   "two": "Second sample verse for Gita 3:20."
-  }
+   "besant": "As the one sun illumineth the whole earth, so the Lord of the Field illumineth the whole Field, O Bhârata."
+  },
+  "turn": 200
  },
  {
-  "id": "BG-11-29",
-  "ref": "Gita 11:29",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 11:29, which runs on into the next one…",
-   "two": "Second sample verse for Gita 11:29, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-13-7",
-  "ref": "Gita 13:7",
+  "id": "BG-7-7",
+  "ref": "Gita 7:7",
   "topic": "faith",
+  "place": 478,
   "texts": {
-   "one": "Sample verse for Gita 13:7, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 13:7, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "There is naught whatsoever higher than I, O Dhananjaya. All this is threaded on Me, as rows of pearls on a string."
+  },
+  "turn": 135
  },
  {
-  "id": "BG-17-12",
-  "ref": "Gita 17:12",
+  "id": "BG-18-20",
+  "ref": "Gita 18:20",
   "topic": "knowledge",
+  "place": 293,
   "texts": {
-   "one": "Sample verse for Gita 17:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 17:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "That by which one indestructible Being is seen in all beings, inseparate in the separated, know thou that knowledge as pure."
+  },
+  "turn": 126
  },
  {
-  "id": "BG-3-37",
-  "ref": "Gita 3:37",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 3:37, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 3:37, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-3-11",
-  "ref": "Gita 3:11",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Gita 3:11, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 3:11, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-4-18",
-  "ref": "Gita 4:18",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 4:18, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 4:18, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-7-29",
-  "ref": "Gita 7:29",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 7:29, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 7:29, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-3-18",
-  "ref": "Gita 3:18",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 3:18, which runs on into the next one…",
-   "two": "Second sample verse for Gita 3:18, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-16-17",
-  "ref": "Gita 16:17",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 16:17, which runs on into the next one…",
-   "two": "Second sample verse for Gita 16:17, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-11-46",
-  "ref": "Gita 11:46",
+  "id": "BG-9-34",
+  "ref": "Gita 9:34",
   "topic": "devotion",
+  "place": 483,
   "texts": {
-   "one": "Sample verse for Gita 11:46, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 11:46, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "On Me fix thy mind, be devoted to Me; sacrifice to Me; prostrate thyself before Me; harmonised thus in the SELF, thou shalt come unto Me, having Me as thy supreme goal."
+  },
+  "turn": 184
  },
  {
-  "id": "BG-13-2",
-  "ref": "Gita 13:2",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 13:2, which runs on into the next one…",
-   "two": "Second sample verse for Gita 13:2, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-3-1",
-  "ref": "Gita 3:1",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 3:1, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 3:1, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-18-10",
-  "ref": "Gita 18:10",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Gita 18:10. The real words will stand here.",
-   "two": "Second sample verse for Gita 18:10. The real words will stand here."
-  }
- },
- {
-  "id": "BG-9-10",
-  "ref": "Gita 9:10",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 9:10, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 9:10, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-10-14",
-  "ref": "Gita 10:14",
+  "id": "BG-18-11",
+  "ref": "Gita 18:11",
   "topic": "karma",
+  "place": 136,
   "texts": {
-   "one": "Sample verse for Gita 10:14. The real words will stand here.",
-   "two": "Second sample verse for Gita 10:14. The real words will stand here."
-  }
+   "besant": "Nor indeed can embodied beings completely relinquish action; verily he who relinquisheth the fruit of action, he is said to be a relinquisher."
+  },
+  "turn": 89
  },
  {
-  "id": "BG-2-6",
-  "ref": "Gita 2:6",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 2:6, which runs on into the next one…",
-   "two": "Second sample verse for Gita 2:6, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-18-41",
-  "ref": "Gita 18:41",
-  "topic": "faith",
-  "texts": {
-   "one": "“Sample verse for Gita 18:41, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 18:41, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-11-8",
-  "ref": "Gita 11:8",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 11:8. The real words will stand here.",
-   "two": "Second sample verse for Gita 11:8. The real words will stand here."
-  }
- },
- {
-  "id": "ISHA-1-4",
-  "ref": "Isha Upanishad 1:4",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Isha Upanishad 1:4. The real words will stand here.",
-   "two": "Second sample verse for Isha Upanishad 1:4. The real words will stand here."
-  }
- },
- {
-  "id": "BG-10-7",
-  "ref": "Gita 10:7",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 10:7.",
-   "two": "Second sample verse for Gita 10:7."
-  }
- },
- {
-  "id": "BG-3-4",
-  "ref": "Gita 3:4",
+  "id": "BG-18-46",
+  "ref": "Gita 18:46",
   "topic": "karma",
+  "place": 591,
   "texts": {
-   "one": "“Sample verse for Gita 3:4, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 3:4, set as speech. The real words will stand here.”"
-  }
+   "besant": "He from whom is the emanation of beings, by Whom all This is pervaded, by worshipping Him in his own duty a man winneth perfection."
+  },
+  "turn": 232
  },
  {
-  "id": "BG-2-66",
-  "ref": "Gita 2:66",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 2:66, which runs on into the next one…",
-   "two": "Second sample verse for Gita 2:66, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-18-37",
-  "ref": "Gita 18:37",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 18:37, which runs on into the next one…",
-   "two": "Second sample verse for Gita 18:37, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-18-13",
-  "ref": "Gita 18:13",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 18:13, which runs on into the next one…",
-   "two": "Second sample verse for Gita 18:13, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-15-3",
-  "ref": "Gita 15:3",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 15:3.",
-   "two": "Second sample verse for Gita 15:3."
-  }
- },
- {
-  "id": "ISHA-1-9",
-  "ref": "Isha Upanishad 1:9",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Isha Upanishad 1:9.",
-   "two": "Second sample verse for Isha Upanishad 1:9."
-  }
- },
- {
-  "id": "BG-10-31",
-  "ref": "Gita 10:31",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 10:31.",
-   "two": "Second sample verse for Gita 10:31."
-  }
- },
- {
-  "id": "BG-10-33",
-  "ref": "Gita 10:33",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 10:33, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 10:33, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-3-35",
-  "ref": "Gita 3:35",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Gita 3:35, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 3:35, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-2-21",
-  "ref": "Gita 2:21",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 2:21. The real words will stand here.",
-   "two": "Second sample verse for Gita 2:21. The real words will stand here."
-  }
- },
- {
-  "id": "BG-9-31",
-  "ref": "Gita 9:31",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 9:31, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 9:31, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-15-8",
-  "ref": "Gita 15:8",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 15:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 15:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-18-25",
-  "ref": "Gita 18:25",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 18:25, which runs on into the next one…",
-   "two": "Second sample verse for Gita 18:25, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-4-40",
-  "ref": "Gita 4:40",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Gita 4:40, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 4:40, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-13-21",
-  "ref": "Gita 13:21",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 13:21, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 13:21, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-1-27",
-  "ref": "Gita 1:27",
-  "topic": "karma",
-  "texts": {
-   "one": "“Sample verse for Gita 1:27, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 1:27, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-9-29",
-  "ref": "Gita 9:29",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 9:29.",
-   "two": "Second sample verse for Gita 9:29."
-  }
- },
- {
-  "id": "BG-6-16",
-  "ref": "Gita 6:16",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 6:16, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 6:16, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-10-19",
-  "ref": "Gita 10:19",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 10:19.",
-   "two": "Second sample verse for Gita 10:19."
-  }
- },
- {
-  "id": "BG-16-24",
-  "ref": "Gita 16:24",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 16:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 16:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-11-39",
-  "ref": "Gita 11:39",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 11:39, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 11:39, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-8-6",
-  "ref": "Gita 8:6",
+  "id": "BG-10-8",
+  "ref": "Gita 10:8",
   "topic": "devotion",
+  "place": 467,
   "texts": {
-   "one": "Sample verse for Gita 8:6, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 8:6, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "I am the Generator of all; all evolves from Me; understanding thus, the wise adore Me in rapt emotion."
+  },
+  "turn": 44
  },
  {
-  "id": "BG-14-21",
-  "ref": "Gita 14:21",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 14:21, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 14:21, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-6-26",
-  "ref": "Gita 6:26",
+  "id": "BG-17-20",
+  "ref": "Gita 17:20",
   "topic": "service",
+  "place": 349,
   "texts": {
-   "one": "Sample verse for Gita 6:26.",
-   "two": "Second sample verse for Gita 6:26."
-  }
- },
- {
-  "id": "BG-1-5",
-  "ref": "Gita 1:5",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 1:5, which runs on into the next one…",
-   "two": "Second sample verse for Gita 1:5, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-3-39",
-  "ref": "Gita 3:39",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 3:39. The real words will stand here.",
-   "two": "Second sample verse for Gita 3:39. The real words will stand here."
-  }
- },
- {
-  "id": "BG-8-2",
-  "ref": "Gita 8:2",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 8:2, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 8:2, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-5-19",
-  "ref": "Gita 5:19",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 5:19.",
-   "two": "Second sample verse for Gita 5:19."
-  }
- },
- {
-  "id": "BG-11-5",
-  "ref": "Gita 11:5",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 11:5, which runs on into the next one…",
-   "two": "Second sample verse for Gita 11:5, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-13-28",
-  "ref": "Gita 13:28",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 13:28.",
-   "two": "Second sample verse for Gita 13:28."
-  }
- },
- {
-  "id": "BG-11-27",
-  "ref": "Gita 11:27",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 11:27, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 11:27, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-15-6",
-  "ref": "Gita 15:6",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 15:6, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 15:6, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "That alms given to one who does nothing in return, believing that a gift ought to be made in a fit place and time to a worthy person, that alms is accounted pure."
+  },
+  "turn": 51
  },
  {
   "id": "BG-18-63",
   "ref": "Gita 18:63",
+  "topic": "knowledge",
+  "place": 32,
+  "texts": {
+   "besant": "Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest."
+  },
+  "turn": 282
+ },
+ {
+  "id": "BG-5-3",
+  "ref": "Gita 5:3",
   "topic": "detachment",
+  "place": 638,
   "texts": {
-   "one": "Sample verse for Gita 18:63.",
-   "two": "Second sample verse for Gita 18:63."
-  }
- },
- {
-  "id": "BG-2-47",
-  "ref": "Gita 2:47",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 2:47, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 2:47, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-8-28",
-  "ref": "Gita 8:28",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 8:28. The real words will stand here.",
-   "two": "Second sample verse for Gita 8:28. The real words will stand here."
-  }
+   "besant": "He should be known as a perpetual ascetic, who neither hateth nor desireth; free from the pairs of opposites, O mighty-armed, he is easily set free from bondage."
+  },
+  "turn": 173
  },
  {
   "id": "BG-3-27",
   "ref": "Gita 3:27",
   "topic": "karma",
+  "place": 585,
   "texts": {
-   "one": "Sample verse for Gita 3:27. The real words will stand here.",
-   "two": "Second sample verse for Gita 3:27. The real words will stand here."
-  }
+   "besant": "All actions are wrought by the qualities of nature only. The self, deluded by egoism, thinketh: “I am the doer.”"
+  },
+  "turn": 121
  },
  {
-  "id": "BG-9-24",
-  "ref": "Gita 9:24",
+  "id": "BG-3-9",
+  "ref": "Gita 3:9",
   "topic": "karma",
+  "place": 271,
   "texts": {
-   "one": "Sample verse for Gita 9:24. The real words will stand here.",
-   "two": "Second sample verse for Gita 9:24. The real words will stand here."
-  }
+   "besant": "The world is bound by action, unless performed for the sake of sacrifice; for that sake, free from attachment, O son of Kuntî, perform thou action."
+  },
+  "turn": 41
  },
  {
-  "id": "BG-16-14",
-  "ref": "Gita 16:14",
-  "topic": "soul",
+  "id": "BG-17-16",
+  "ref": "Gita 17:16",
+  "topic": "peace",
+  "place": 357,
   "texts": {
-   "one": "Sample verse for Gita 16:14. The real words will stand here.",
-   "two": "Second sample verse for Gita 16:14. The real words will stand here."
-  }
+   "besant": "Mental happiness, equilibrium, silence, self-control, purity of nature—these are called the austerity of the mind."
+  },
+  "turn": 24
  },
  {
-  "id": "BG-7-12",
-  "ref": "Gita 7:12",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 7:12, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 7:12, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-7-27",
-  "ref": "Gita 7:27",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 7:27.",
-   "two": "Second sample verse for Gita 7:27."
-  }
- },
- {
-  "id": "BG-18-20",
-  "ref": "Gita 18:20",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 18:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 18:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-6-36",
-  "ref": "Gita 6:36",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 6:36, which runs on into the next one…",
-   "two": "Second sample verse for Gita 6:36, which runs on into the next one…"
-  }
- },
- {
-  "id": "ISHA-1-14",
-  "ref": "Isha Upanishad 1:14",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Isha Upanishad 1:14, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Isha Upanishad 1:14, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-18-65",
-  "ref": "Gita 18:65",
-  "topic": "faith",
-  "texts": {
-   "one": "“Sample verse for Gita 18:65, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 18:65, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-8-23",
-  "ref": "Gita 8:23",
+  "id": "BG-2-3",
+  "ref": "Gita 2:3",
   "topic": "courage",
+  "place": 77,
   "texts": {
-   "one": "“Sample verse for Gita 8:23, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 8:23, set as speech. The real words will stand here.”"
-  }
+   "besant": "Yield not to impotence, O Partha! it doth not befit thee. Shake off this paltry faint-heartedness! Stand up, Parantapa!"
+  },
+  "turn": 186
  },
  {
-  "id": "BG-10-16",
-  "ref": "Gita 10:16",
-  "topic": "devotion",
+  "id": "BG-11-55",
+  "ref": "Gita 11:55",
+  "topic": "service",
+  "place": 464,
   "texts": {
-   "one": "Sample verse for Gita 10:16, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 10:16, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "He who doeth actions for Me, whose supreme good I am, My devotee, freed from attachment without hatred of any being, he cometh unto Me, O Pândava."
+  },
+  "turn": 197
  },
  {
-  "id": "BG-6-43",
-  "ref": "Gita 6:43",
-  "topic": "peace",
+  "id": "BG-3-20",
+  "ref": "Gita 3:20",
+  "topic": "service",
+  "place": 74,
   "texts": {
-   "one": "Sample verse for Gita 6:43, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 6:43, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "Janaka and others indeed attained to perfection by action: then having an eye to the welfare of the world also, thou shouldst perform action."
+  },
+  "turn": 93
  },
  {
-  "id": "BG-12-3",
-  "ref": "Gita 12:3",
-  "topic": "faith",
+  "id": "BG-4-38",
+  "ref": "Gita 4:38",
+  "topic": "knowledge",
+  "place": 127,
   "texts": {
-   "one": "Sample verse for Gita 12:3, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 12:3, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "Verily there is no purifier in this world like wisdom; he that is perfected in yoga finds it in the SELF in due season."
+  },
+  "turn": 274
  },
  {
-  "id": "BG-6-33",
-  "ref": "Gita 6:33",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 6:33. The real words will stand here.",
-   "two": "Second sample verse for Gita 6:33. The real words will stand here."
-  }
- },
- {
-  "id": "BG-17-17",
-  "ref": "Gita 17:17",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 17:17, which runs on into the next one…",
-   "two": "Second sample verse for Gita 17:17, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-1-22",
-  "ref": "Gita 1:22",
+  "id": "BG-5-23",
+  "ref": "Gita 5:23",
   "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 1:22, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 1:22, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-9-22",
-  "ref": "Gita 9:22",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 9:22, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 9:22, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-4-25",
-  "ref": "Gita 4:25",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 4:25.",
-   "two": "Second sample verse for Gita 4:25."
-  }
- },
- {
-  "id": "BG-13-9",
-  "ref": "Gita 13:9",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 13:9, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 13:9, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-1-29",
-  "ref": "Gita 1:29",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 1:29, which runs on into the next one…",
-   "two": "Second sample verse for Gita 1:29, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-18-29",
-  "ref": "Gita 18:29",
-  "topic": "devotion",
-  "texts": {
-   "one": "“Sample verse for Gita 18:29, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 18:29, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-14-4",
-  "ref": "Gita 14:4",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 14:4, which runs on into the next one…",
-   "two": "Second sample verse for Gita 14:4, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-18-51",
-  "ref": "Gita 18:51",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 18:51.",
-   "two": "Second sample verse for Gita 18:51."
-  }
- },
- {
-  "id": "BG-1-1",
-  "ref": "Gita 1:1",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 1:1.",
-   "two": "Second sample verse for Gita 1:1."
-  }
- },
- {
-  "id": "BG-8-18",
-  "ref": "Gita 8:18",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 8:18, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 8:18, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-1-15",
-  "ref": "Gita 1:15",
-  "topic": "detachment",
-  "texts": {
-   "one": "“Sample verse for Gita 1:15, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 1:15, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-16-7",
-  "ref": "Gita 16:7",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 16:7.",
-   "two": "Second sample verse for Gita 16:7."
-  }
- },
- {
-  "id": "BG-11-22",
-  "ref": "Gita 11:22",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 11:22, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 11:22, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-1-34",
-  "ref": "Gita 1:34",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Gita 1:34, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 1:34, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-12-10",
-  "ref": "Gita 12:10",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 12:10, which runs on into the next one…",
-   "two": "Second sample verse for Gita 12:10, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-3-16",
-  "ref": "Gita 3:16",
-  "topic": "detachment",
-  "texts": {
-   "one": "“Sample verse for Gita 3:16, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 3:16, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-8-21",
-  "ref": "Gita 8:21",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 8:21.",
-   "two": "Second sample verse for Gita 8:21."
-  }
- },
- {
-  "id": "BG-1-20",
-  "ref": "Gita 1:20",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 1:20. The real words will stand here.",
-   "two": "Second sample verse for Gita 1:20. The real words will stand here."
-  }
- },
- {
-  "id": "ISHA-1-2",
-  "ref": "Isha Upanishad 1:2",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Isha Upanishad 1:2, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Isha Upanishad 1:2, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-12-13",
-  "ref": "Gita 12:13",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 12:13. The real words will stand here.",
-   "two": "Second sample verse for Gita 12:13. The real words will stand here."
-  }
- },
- {
-  "id": "BG-8-9",
-  "ref": "Gita 8:9",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 8:9.",
-   "two": "Second sample verse for Gita 8:9."
-  }
- },
- {
-  "id": "BG-18-56",
-  "ref": "Gita 18:56",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 18:56, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 18:56, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-2-16",
-  "ref": "Gita 2:16",
-  "topic": "detachment",
-  "texts": {
-   "one": "“Sample verse for Gita 2:16, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 2:16, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-8-14",
-  "ref": "Gita 8:14",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 8:14, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 8:14, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-10-28",
-  "ref": "Gita 10:28",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 10:28, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 10:28, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-11-1",
-  "ref": "Gita 11:1",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 11:1.",
-   "two": "Second sample verse for Gita 11:1."
-  }
- },
- {
-  "id": "BG-10-40",
-  "ref": "Gita 10:40",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 10:40, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 10:40, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-13-5",
-  "ref": "Gita 13:5",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 13:5. The real words will stand here.",
-   "two": "Second sample verse for Gita 13:5. The real words will stand here."
-  }
- },
- {
-  "id": "BG-1-32",
-  "ref": "Gita 1:32",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 1:32. The real words will stand here.",
-   "two": "Second sample verse for Gita 1:32. The real words will stand here."
-  }
- },
- {
-  "id": "BG-15-1",
-  "ref": "Gita 15:1",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 15:1, which runs on into the next one…",
-   "two": "Second sample verse for Gita 15:1, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-18-3",
-  "ref": "Gita 18:3",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 18:3.",
-   "two": "Second sample verse for Gita 18:3."
-  }
- },
- {
-  "id": "BG-4-32",
-  "ref": "Gita 4:32",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 4:32. The real words will stand here.",
-   "two": "Second sample verse for Gita 4:32. The real words will stand here."
-  }
- },
- {
-  "id": "BG-5-21",
-  "ref": "Gita 5:21",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 5:21, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 5:21, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-8-16",
-  "ref": "Gita 8:16",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 8:16. The real words will stand here.",
-   "two": "Second sample verse for Gita 8:16. The real words will stand here."
-  }
- },
- {
-  "id": "BG-14-11",
-  "ref": "Gita 14:11",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 14:11, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 14:11, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "ISHA-1-7",
-  "ref": "Isha Upanishad 1:7",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Isha Upanishad 1:7, which runs on into the next one…",
-   "two": "Second sample verse for Isha Upanishad 1:7, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-1-3",
-  "ref": "Gita 1:3",
-  "topic": "karma",
-  "texts": {
-   "one": "“Sample verse for Gita 1:3, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 1:3, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-18-8",
-  "ref": "Gita 18:8",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 18:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 18:8, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-3-42",
-  "ref": "Gita 3:42",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 3:42, which runs on into the next one…",
-   "two": "Second sample verse for Gita 3:42, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-16-22",
-  "ref": "Gita 16:22",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 16:22, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 16:22, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-7-17",
-  "ref": "Gita 7:17",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 7:17, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 7:17, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-1-8",
-  "ref": "Gita 1:8",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 1:8. The real words will stand here.",
-   "two": "Second sample verse for Gita 1:8. The real words will stand here."
-  }
- },
- {
-  "id": "BG-13-14",
-  "ref": "Gita 13:14",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 13:14, which runs on into the next one…",
-   "two": "Second sample verse for Gita 13:14, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-18-18",
-  "ref": "Gita 18:18",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 18:18, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 18:18, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-11-20",
-  "ref": "Gita 11:20",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 11:20. The real words will stand here.",
-   "two": "Second sample verse for Gita 11:20. The real words will stand here."
-  }
- },
- {
-  "id": "BG-2-61",
-  "ref": "Gita 2:61",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 2:61, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 2:61, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-2-4",
-  "ref": "Gita 2:4",
-  "topic": "karma",
-  "texts": {
-   "one": "“Sample verse for Gita 2:4, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 2:4, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-14-16",
-  "ref": "Gita 14:16",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 14:16, which runs on into the next one…",
-   "two": "Second sample verse for Gita 14:16, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-3-23",
-  "ref": "Gita 3:23",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 3:23, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 3:23, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-5-29",
-  "ref": "Gita 5:29",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 5:29, which runs on into the next one…",
-   "two": "Second sample verse for Gita 5:29, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-5-14",
-  "ref": "Gita 5:14",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 5:14. The real words will stand here.",
-   "two": "Second sample verse for Gita 5:14. The real words will stand here."
-  }
- },
- {
-  "id": "BG-6-21",
-  "ref": "Gita 6:21",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 6:21. The real words will stand here.",
-   "two": "Second sample verse for Gita 6:21. The real words will stand here."
-  }
- },
- {
-  "id": "BG-11-51",
-  "ref": "Gita 11:51",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 11:51, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 11:51, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-10-26",
-  "ref": "Gita 10:26",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 10:26. The real words will stand here.",
-   "two": "Second sample verse for Gita 10:26. The real words will stand here."
-  }
- },
- {
-  "id": "BG-6-31",
-  "ref": "Gita 6:31",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 6:31, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 6:31, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-18-58",
-  "ref": "Gita 18:58",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Gita 18:58. The real words will stand here.",
-   "two": "Second sample verse for Gita 18:58. The real words will stand here."
-  }
- },
- {
-  "id": "BG-4-8",
-  "ref": "Gita 4:8",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 4:8. The real words will stand here.",
-   "two": "Second sample verse for Gita 4:8. The real words will stand here."
-  }
- },
- {
-  "id": "BG-8-26",
-  "ref": "Gita 8:26",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 8:26, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 8:26, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-6-12",
-  "ref": "Gita 6:12",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 6:12, which runs on into the next one…",
-   "two": "Second sample verse for Gita 6:12, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-11-44",
-  "ref": "Gita 11:44",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 11:44. The real words will stand here.",
-   "two": "Second sample verse for Gita 11:44. The real words will stand here."
-  }
- },
- {
-  "id": "BG-14-23",
-  "ref": "Gita 14:23",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 14:23, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 14:23, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-16-12",
-  "ref": "Gita 16:12",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 16:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 16:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-13-26",
-  "ref": "Gita 13:26",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 13:26, which runs on into the next one…",
-   "two": "Second sample verse for Gita 13:26, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-6-7",
-  "ref": "Gita 6:7",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 6:7, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 6:7, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-6-9",
-  "ref": "Gita 6:9",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 6:9. The real words will stand here.",
-   "two": "Second sample verse for Gita 6:9. The real words will stand here."
-  }
- },
- {
-  "id": "BG-17-2",
-  "ref": "Gita 17:2",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 17:2. The real words will stand here.",
-   "two": "Second sample verse for Gita 17:2. The real words will stand here."
-  }
- },
- {
-  "id": "BG-2-32",
-  "ref": "Gita 2:32",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 2:32.",
-   "two": "Second sample verse for Gita 2:32."
-  }
- },
- {
-  "id": "BG-15-11",
-  "ref": "Gita 15:11",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 15:11, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 15:11, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-3-13",
-  "ref": "Gita 3:13",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 3:13, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 3:13, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-12-5",
-  "ref": "Gita 12:5",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 12:5, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 12:5, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-16-3",
-  "ref": "Gita 16:3",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 16:3, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 16:3, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-18-75",
-  "ref": "Gita 18:75",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 18:75.",
-   "two": "Second sample verse for Gita 18:75."
-  }
- },
- {
-  "id": "BG-10-2",
-  "ref": "Gita 10:2",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 10:2. The real words will stand here.",
-   "two": "Second sample verse for Gita 10:2. The real words will stand here."
-  }
- },
- {
-  "id": "BG-2-56",
-  "ref": "Gita 2:56",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 2:56.",
-   "two": "Second sample verse for Gita 2:56."
-  }
- },
- {
-  "id": "BG-5-12",
-  "ref": "Gita 5:12",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 5:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 5:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-7-3",
-  "ref": "Gita 7:3",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 7:3.",
-   "two": "Second sample verse for Gita 7:3."
-  }
- },
- {
-  "id": "BG-1-12",
-  "ref": "Gita 1:12",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 1:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 1:12, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-5-7",
-  "ref": "Gita 5:7",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 5:7.",
-   "two": "Second sample verse for Gita 5:7."
-  }
- },
- {
-  "id": "BG-14-6",
-  "ref": "Gita 14:6",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 14:6.",
-   "two": "Second sample verse for Gita 14:6."
-  }
- },
- {
-  "id": "BG-6-2",
-  "ref": "Gita 6:2",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 6:2.",
-   "two": "Second sample verse for Gita 6:2."
-  }
- },
- {
-  "id": "BG-11-24",
-  "ref": "Gita 11:24",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 11:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 11:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-4-11",
-  "ref": "Gita 4:11",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 4:11, which runs on into the next one…",
-   "two": "Second sample verse for Gita 4:11, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-15-13",
-  "ref": "Gita 15:13",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 15:13, which runs on into the next one…",
-   "two": "Second sample verse for Gita 15:13, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-11-3",
-  "ref": "Gita 11:3",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 11:3, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 11:3, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-16-10",
-  "ref": "Gita 16:10",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 16:10, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 16:10, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "ISHA-1-16",
-  "ref": "Isha Upanishad 1:16",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Isha Upanishad 1:16. The real words will stand here.",
-   "two": "Second sample verse for Isha Upanishad 1:16. The real words will stand here."
-  }
- },
- {
-  "id": "BG-4-28",
-  "ref": "Gita 4:28",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 4:28, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 4:28, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-11-15",
-  "ref": "Gita 11:15",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 11:15, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 11:15, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-18-77",
-  "ref": "Gita 18:77",
-  "topic": "devotion",
-  "texts": {
-   "one": "“Sample verse for Gita 18:77, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 18:77, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-1-36",
-  "ref": "Gita 1:36",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 1:36, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 1:36, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-1-39",
-  "ref": "Gita 1:39",
-  "topic": "detachment",
-  "texts": {
-   "one": "“Sample verse for Gita 1:39, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 1:39, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-10-35",
-  "ref": "Gita 10:35",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 10:35, which runs on into the next one…",
-   "two": "Second sample verse for Gita 10:35, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-16-19",
-  "ref": "Gita 16:19",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 16:19.",
-   "two": "Second sample verse for Gita 16:19."
-  }
- },
- {
-  "id": "BG-7-10",
-  "ref": "Gita 7:10",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 7:10. The real words will stand here.",
-   "two": "Second sample verse for Gita 7:10. The real words will stand here."
-  }
- },
- {
-  "id": "BG-4-4",
-  "ref": "Gita 4:4",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 4:4, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 4:4, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-18-32",
-  "ref": "Gita 18:32",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 18:32, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 18:32, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-1-41",
-  "ref": "Gita 1:41",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 1:41, which runs on into the next one…",
-   "two": "Second sample verse for Gita 1:41, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-17-10",
-  "ref": "Gita 17:10",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 17:10, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 17:10, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+  "place": 598,
+  "texts": {
+   "besant": "He who is able to endure here on earth, ere he be liberated from the body, the force born from desire and passion, he is harmonised, he is a happy man."
+  },
+  "turn": 1
  },
  {
   "id": "BG-12-20",
   "ref": "Gita 12:20",
-  "topic": "soul",
+  "topic": "devotion",
+  "place": 424,
   "texts": {
-   "one": "“Sample verse for Gita 12:20, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 12:20, set as speech. The real words will stand here.”"
-  }
+   "besant": "They verily who partake of this life-giving wisdom as taught herein, endued with faith, I their supreme Object, devotees, they are surpassingly dear to Me."
+  },
+  "turn": 240
  },
  {
-  "id": "BG-18-27",
-  "ref": "Gita 18:27",
-  "topic": "karma",
+  "id": "BG-7-3",
+  "ref": "Gita 7:3",
+  "topic": "knowledge",
+  "place": 486,
   "texts": {
-   "one": "Sample verse for Gita 18:27.",
-   "two": "Second sample verse for Gita 18:27."
-  }
+   "besant": "Among thousands of men scarce one striveth for perfection; of the successful strivers scarce one knoweth Me in essence."
+  },
+  "turn": 82
  },
  {
-  "id": "BG-7-24",
-  "ref": "Gita 7:24",
+  "id": "BG-6-45",
+  "ref": "Gita 6:45",
   "topic": "faith",
+  "place": 321,
   "texts": {
-   "one": "Sample verse for Gita 7:24, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 7:24, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "But the Yogî, labouring with assiduity, purified from sin, fully perfected through manifold births, he reacheth the supreme goal."
+  },
+  "turn": 214
+ },
+ {
+  "id": "BG-9-18",
+  "ref": "Gita 9:18",
+  "topic": "faith",
+  "place": 515,
+  "texts": {
+   "besant": "The Path, Husband, Lord, Witness, Abode, Shelter, Lover, Origin, Dissolution, Foundation, house, Seed imperishable."
+  },
+  "turn": 292
+ },
+ {
+  "id": "BG-16-2",
+  "ref": "Gita 16:2",
+  "topic": "dharma",
+  "place": 83,
+  "texts": {
+   "besant": "Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness…"
+  },
+  "turn": 103
+ },
+ {
+  "id": "BG-6-30",
+  "ref": "Gita 6:30",
+  "topic": "faith",
+  "place": 526,
+  "texts": {
+   "besant": "He who seeth Me everywhere, and seeth everything in Me, of him will I never lose hold, and he shall never lose hold of Me."
+  },
+  "turn": 157
+ },
+ {
+  "id": "BG-18-33",
+  "ref": "Gita 18:33",
+  "topic": "courage",
+  "place": 442,
+  "texts": {
+   "besant": "The unwavering firmness by which, through Yoga, one restraineth the activity of the mind, of the life breaths and of the sense-organs, that firmness, O Pârtha, is pure."
+  },
+  "turn": 283
+ },
+ {
+  "id": "BG-13-2",
+  "ref": "Gita 13:2",
+  "topic": "knowledge",
+  "place": 70,
+  "texts": {
+   "besant": "Understand Me as the Knower of the Field in all Fields, O Bhârata. Wisdom as to the Field and the Knower of the Field, that in My opinion is the wisdom."
+  },
+  "turn": 140
+ },
+ {
+  "id": "BG-5-18",
+  "ref": "Gita 5:18",
+  "topic": "service",
+  "place": 433,
+  "texts": {
+   "besant": "Sages look equally on a Brâhmana adorned with learning and humility, a cow, an elephant, and even a dog and an outcaste."
+  },
+  "turn": 70
+ },
+ {
+  "id": "BG-18-23",
+  "ref": "Gita 18:23",
+  "topic": "karma",
+  "place": 112,
+  "texts": {
+   "besant": "An action which is ordained, done by one undesirous of fruit, devoid of attachment, without love or hate, that is called pure."
+  },
+  "turn": 138
+ },
+ {
+  "id": "BG-4-37",
+  "ref": "Gita 4:37",
+  "topic": "knowledge",
+  "place": 654,
+  "texts": {
+   "besant": "As the burning fire reduces fuel to ashes, O Arjuna, so doth the fire of wisdom reduce all actions to ashes."
+  },
+  "turn": 145
+ },
+ {
+  "id": "BG-4-10",
+  "ref": "Gita 4:10",
+  "topic": "faith",
+  "place": 183,
+  "texts": {
+   "besant": "Freed from passion, fear and anger, filled with Me, taking refuge in Me, purified in the fire of wisdom, many have entered into My Being."
+  },
+  "turn": 122
+ },
+ {
+  "id": "BG-6-25",
+  "ref": "Gita 6:25",
+  "topic": "courage",
+  "place": 361,
+  "texts": {
+   "besant": "Little by little let him gain tranquillity, by means of Reason controlled by steadiness; having made the mind abide in the SELF, let him not think of anything."
+  },
+  "turn": 59
+ },
+ {
+  "id": "BG-14-26",
+  "ref": "Gita 14:26",
+  "topic": "devotion",
+  "place": 304,
+  "texts": {
+   "besant": "And he who serveth Me exclusively by the Yoga of devotion, he, crossing beyond the qualities, he is fit to become the ETERNAL."
+  },
+  "turn": 64
+ },
+ {
+  "id": "BG-6-5",
+  "ref": "Gita 6:5",
+  "topic": "soul",
+  "place": 401,
+  "texts": {
+   "besant": "Let him raise the self by the SELF and not let the self become depressed; for verily is the SELF the friend of the self, and also the SELF the self’s enemy…"
+  },
+  "turn": 90
+ },
+ {
+  "id": "BG-15-5",
+  "ref": "Gita 15:5",
+  "topic": "detachment",
+  "place": 642,
+  "texts": {
+   "besant": "Without pride and delusion, victorious over the vice of attachment, dwelling constantly in the SELF, desire pacified, liberated from the pairs of opposites known as pleasure and pain, they tread, undeluded, that indestructible path."
+  },
+  "turn": 227
+ },
+ {
+  "id": "BG-3-7",
+  "ref": "Gita 3:7",
+  "topic": "karma",
+  "place": 625,
+  "texts": {
+   "besant": "But who, controlling the senses by the mind, O Arjuna, with the organs of action without attachment, performeth yoga by action, he is worthy."
+  },
+  "turn": 264
+ },
+ {
+  "id": "BG-3-43",
+  "ref": "Gita 3:43",
+  "topic": "courage",
+  "place": 553,
+  "texts": {
+   "besant": "Thus understanding Him as greater than the Reason, restraining the self by the SELF, slay thou, O mighty-armed, the enemy in the form of desire, difficult to overcome."
+  },
+  "turn": 218
+ },
+ {
+  "id": "BG-6-6",
+  "ref": "Gita 6:6",
+  "topic": "soul",
+  "place": 574,
+  "texts": {
+   "besant": "The SELF is the friend of the self of him in whom the self by the SELF is vanquished; but to the unsubdued self the SELF verily becometh hostile as an enemy."
+  },
+  "turn": 111
+ },
+ {
+  "id": "BG-13-22",
+  "ref": "Gita 13:22",
+  "topic": "soul",
+  "place": 30,
+  "texts": {
+   "besant": "Supervisor and permitter, supporter, enjoyer, the great Lord, and also the supreme SELF; thus is styled in this body the supreme Spirit."
+  },
+  "turn": 298
+ },
+ {
+  "id": "BG-2-23",
+  "ref": "Gita 2:23",
+  "topic": "soul",
+  "place": 37,
+  "texts": {
+   "besant": "Weapons cleave him not, nor fire burneth him, nor waters wet him, nor wind drieth him away."
+  },
+  "turn": 81
+ },
+ {
+  "id": "BG-6-27",
+  "ref": "Gita 6:27",
+  "topic": "peace",
+  "place": 7,
+  "texts": {
+   "besant": "Supreme joy is for this Yogi whose mind is peaceful, whose passion-nature is calmed, who is sinless and of the nature of the ETERNAL."
+  },
+  "turn": 295
+ },
+ {
+  "id": "BG-4-39",
+  "ref": "Gita 4:39",
+  "topic": "peace",
+  "place": 300,
+  "texts": {
+   "besant": "The man who is full of faith obtaineth wisdom, and he also who hath mastery over his senses; and, having obtained wisdom, he goeth swiftly to the supreme Peace."
+  },
+  "turn": 280
+ },
+ {
+  "id": "BG-3-35",
+  "ref": "Gita 3:35",
+  "topic": "dharma",
+  "place": 569,
+  "texts": {
+   "besant": "Better one’s own duty, though destitute of merit, than the duty of another, well discharged. Better death in the discharge of one’s own duty; the duty of another is full of danger."
+  },
+  "turn": 190
+ },
+ {
+  "id": "BG-17-3",
+  "ref": "Gita 17:3",
+  "topic": "faith",
+  "place": 208,
+  "texts": {
+   "besant": "The faith of each is shaped to his own nature, O Bhârata. The man consists of his faith; that which his faith is, he is even that."
+  },
+  "turn": 223
+ },
+ {
+  "id": "BG-12-11",
+  "ref": "Gita 12:11",
+  "topic": "courage",
+  "place": 267,
+  "texts": {
+   "besant": "If even to do this thou hast not strength, then, taking refuge in union with Me, renounce all fruit of action with the self controlled."
+  },
+  "turn": 136
+ },
+ {
+  "id": "BG-5-24",
+  "ref": "Gita 5:24",
+  "topic": "peace",
+  "place": 71,
+  "texts": {
+   "besant": "He who is happy within, who rejoiceth within, who is illuminated within, that Yogî, becoming the ETERNAL, goeth to the Peace of the ETERNAL."
+  },
+  "turn": 108
+ },
+ {
+  "id": "BG-2-63",
+  "ref": "Gita 2:63",
+  "topic": "detachment",
+  "place": 657,
+  "texts": {
+   "besant": "From anger proceedeth delusion; from delusion confused memory; from confused memory the destruction of Reason; from destruction of Reason he perishes."
+  },
+  "turn": 146
+ },
+ {
+  "id": "BG-10-11",
+  "ref": "Gita 10:11",
+  "topic": "knowledge",
+  "place": 286,
+  "texts": {
+   "besant": "Out of pure compassion for them, dwelling within their SELF, I destroy the ignorance-born darkness by the shining lamp of wisdom."
+  },
+  "turn": 185
+ },
+ {
+  "id": "BG-6-26",
+  "ref": "Gita 6:26",
+  "topic": "courage",
+  "place": 534,
+  "texts": {
+   "besant": "As often as the wavering and unsteady mind goeth forth, so often reining it in, let him bring it under the control of the SELF."
+  },
+  "turn": 206
+ },
+ {
+  "id": "BG-18-48",
+  "ref": "Gita 18:48",
+  "topic": "dharma",
+  "place": 237,
+  "texts": {
+   "besant": "Congenital duty, O son of Kunti, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke."
+  },
+  "turn": 60
+ },
+ {
+  "id": "BG-8-14",
+  "ref": "Gita 8:14",
+  "topic": "devotion",
+  "place": 579,
+  "texts": {
+   "besant": "He who constantly thinketh upon Me, not thinking ever of another, of him I am easily reached, O Pârtha, of this ever-harmonised Yogî."
+  },
+  "turn": 247
+ },
+ {
+  "id": "BG-3-25",
+  "ref": "Gita 3:25",
+  "topic": "service",
+  "place": 239,
+  "texts": {
+   "besant": "As the ignorant act from attachment to action, O Bhârata, so should the wise act without attachment, desiring the welfare of the world."
+  },
+  "turn": 241
+ },
+ {
+  "id": "BG-4-17",
+  "ref": "Gita 4:17",
+  "topic": "dharma",
+  "place": 694,
+  "texts": {
+   "besant": "It is needful to discriminate action, to discriminate unlawful action, and to discriminate inaction; mysterious is the path of action."
+  },
+  "turn": 278
+ },
+ {
+  "id": "BG-2-12",
+  "ref": "Gita 2:12",
+  "topic": "soul",
+  "place": 234,
+  "texts": {
+   "besant": "Nor at any time verily was I not, nor thou, nor these princes of men, nor verily shall we ever cease to be, hereafter."
+  },
+  "turn": 221
+ },
+ {
+  "id": "BG-6-35",
+  "ref": "Gita 6:35",
+  "topic": "courage",
+  "place": 691,
+  "texts": {
+   "besant": "The Blessed Lord said: Without doubt, O mighty-armed, the mind is hard to curb and restless; but it may be curbed by constant practice and by dispassion."
+  },
+  "turn": 244
+ },
+ {
+  "id": "BG-3-34",
+  "ref": "Gita 3:34",
+  "topic": "detachment",
+  "place": 396,
+  "texts": {
+   "besant": "Affection and aversion for the objects of sense abide in the senses; let none come under the dominion of these two; they are obstructors of the path."
+  },
+  "turn": 235
+ },
+ {
+  "id": "BG-9-22",
+  "ref": "Gita 9:22",
+  "topic": "devotion",
+  "place": 507,
+  "texts": {
+   "besant": "To those men who worship Me alone thinking of no other, to those ever harmonious, I bring full security."
+  },
+  "turn": 258
  },
  {
   "id": "BG-9-26",
   "ref": "Gita 9:26",
   "topic": "devotion",
+  "place": 499,
   "texts": {
-   "one": "Sample verse for Gita 9:26, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 9:26, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "He who offereth to Me with devotion a leaf, a flower, a fruit, water, that I accept from the striving self, offered as it is with devotion."
+  },
+  "turn": 226
  },
  {
-  "id": "BG-5-10",
-  "ref": "Gita 5:10",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 5:10, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 5:10, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-11-10",
-  "ref": "Gita 11:10",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 11:10, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 11:10, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-14-18",
-  "ref": "Gita 14:18",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 14:18.",
-   "two": "Second sample verse for Gita 14:18."
-  }
- },
- {
-  "id": "BG-4-30",
-  "ref": "Gita 4:30",
+  "id": "BG-16-21",
+  "ref": "Gita 16:21",
   "topic": "dharma",
+  "place": 570,
   "texts": {
-   "one": "Sample verse for Gita 4:30, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 4:30, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "Triple is the gate of this hell, destructive of the self—lust, wrath, and greed; therefore let man renounce these three."
+  },
+  "turn": 242
  },
  {
-  "id": "BG-13-12",
-  "ref": "Gita 13:12",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 13:12, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 13:12, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "ISHA-1-11",
-  "ref": "Isha Upanishad 1:11",
+  "id": "BG-18-78",
+  "ref": "Gita 18:78",
   "topic": "faith",
+  "place": 527,
   "texts": {
-   "one": "“Sample verse for Isha Upanishad 1:11, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Isha Upanishad 1:11, set as speech. The real words will stand here.”"
-  }
+   "besant": "Wherever is Krishna, Yoga’s Lord, wherever is Pârtha, the archer, assured are there prosperity, victory and happiness. So I think."
+  },
+  "turn": 148
  },
  {
-  "id": "BG-9-12",
-  "ref": "Gita 9:12",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 9:12. The real words will stand here.",
-   "two": "Second sample verse for Gita 9:12. The real words will stand here."
-  }
- },
- {
-  "id": "BG-9-2",
-  "ref": "Gita 9:2",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 9:2, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 9:2, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-11-53",
-  "ref": "Gita 11:53",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 11:53, which runs on into the next one…",
-   "two": "Second sample verse for Gita 11:53, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-18-68",
-  "ref": "Gita 18:68",
+  "id": "BG-3-13",
+  "ref": "Gita 3:13",
   "topic": "service",
+  "place": 263,
   "texts": {
-   "one": "Sample verse for Gita 18:68, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 18:68, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "The righteous, who eat the remains of the sacrifice, are freed from all sins; but the impious, who dress food for their own sakes, they verily eat sin."
+  },
+  "turn": 11
  },
  {
-  "id": "BG-10-38",
-  "ref": "Gita 10:38",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 10:38. The real words will stand here.",
-   "two": "Second sample verse for Gita 10:38. The real words will stand here."
-  }
- },
- {
-  "id": "BG-1-24",
-  "ref": "Gita 1:24",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 1:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 1:24, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-14-26",
-  "ref": "Gita 14:26",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 14:26, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 14:26, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-7-20",
-  "ref": "Gita 7:20",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 7:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 7:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-2-44",
-  "ref": "Gita 2:44",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 2:44.",
-   "two": "Second sample verse for Gita 2:44."
-  }
- },
- {
-  "id": "BG-15-18",
-  "ref": "Gita 15:18",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 15:18, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 15:18, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-11-48",
-  "ref": "Gita 11:48",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 11:48, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 11:48, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-2-54",
-  "ref": "Gita 2:54",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 2:54, which runs on into the next one…",
-   "two": "Second sample verse for Gita 2:54, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-6-24",
-  "ref": "Gita 6:24",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 6:24, which runs on into the next one…",
-   "two": "Second sample verse for Gita 6:24, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-8-4",
-  "ref": "Gita 8:4",
-  "topic": "karma",
-  "texts": {
-   "one": "Sample verse for Gita 8:4. The real words will stand here.",
-   "two": "Second sample verse for Gita 8:4. The real words will stand here."
-  }
- },
- {
-  "id": "BG-18-1",
-  "ref": "Gita 18:1",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 18:1, which runs on into the next one…",
-   "two": "Second sample verse for Gita 18:1, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-1-44",
-  "ref": "Gita 1:44",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 1:44. The real words will stand here.",
-   "two": "Second sample verse for Gita 1:44. The real words will stand here."
-  }
- },
- {
-  "id": "BG-9-33",
-  "ref": "Gita 9:33",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 9:33, which runs on into the next one…",
-   "two": "Second sample verse for Gita 9:33, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-18-22",
-  "ref": "Gita 18:22",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 18:22. The real words will stand here.",
-   "two": "Second sample verse for Gita 18:22. The real words will stand here."
-  }
- },
- {
-  "id": "BG-18-44",
-  "ref": "Gita 18:44",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 18:44, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 18:44, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-11-32",
-  "ref": "Gita 11:32",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 11:32. The real words will stand here.",
-   "two": "Second sample verse for Gita 11:32. The real words will stand here."
-  }
- },
- {
-  "id": "BG-5-5",
-  "ref": "Gita 5:5",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 5:5, which runs on into the next one…",
-   "two": "Second sample verse for Gita 5:5, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-14-14",
-  "ref": "Gita 14:14",
+  "id": "BG-2-17",
+  "ref": "Gita 2:17",
   "topic": "soul",
+  "place": 399,
   "texts": {
-   "one": "“Sample verse for Gita 14:14, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 14:14, set as speech. The real words will stand here.”"
-  }
+   "besant": "Know THAT to be indestructible by whom all this is pervaded. Nor can any work the destruction of that imperishable One."
+  },
+  "turn": 205
  },
  {
-  "id": "BG-7-22",
-  "ref": "Gita 7:22",
-  "topic": "detachment",
+  "id": "BG-7-21",
+  "ref": "Gita 7:21",
+  "topic": "faith",
+  "place": 100,
   "texts": {
-   "one": "Sample verse for Gita 7:22. The real words will stand here.",
-   "two": "Second sample verse for Gita 7:22. The real words will stand here."
-  }
+   "besant": "Any devotee who seeketh to worship with faith any such aspect, I verily bestow the unswerving faith of that man."
+  },
+  "turn": 253
  },
  {
-  "id": "BG-8-11",
-  "ref": "Gita 8:11",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 8:11, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 8:11, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-17-5",
-  "ref": "Gita 17:5",
+  "id": "BG-18-30",
+  "ref": "Gita 18:30",
   "topic": "dharma",
+  "place": 623,
   "texts": {
-   "one": "Sample verse for Gita 17:5, which runs on into the next one…",
-   "two": "Second sample verse for Gita 17:5, which runs on into the next one…"
-  }
+   "besant": "That which knoweth energy and abstinence, what ought to be done and what ought not to be done, fear and fearlessness, bondage and liberation, that Reason is pure, O Pârtha."
+  },
+  "turn": 67
+ },
+ {
+  "id": "BG-6-4",
+  "ref": "Gita 6:4",
+  "topic": "detachment",
+  "place": 228,
+  "texts": {
+   "besant": "When a man feeleth no attachment either for the objects of sense or for actions, renouncing the formative will, then, he is said to be enthroned in yoga."
+  },
+  "turn": 281
+ },
+ {
+  "id": "BG-4-18",
+  "ref": "Gita 4:18",
+  "topic": "karma",
+  "place": 167,
+  "texts": {
+   "besant": "He who seeth inaction in action, and action in inaction, he is wise among men, he is harmonious, even while performing all action."
+  },
+  "turn": 36
+ },
+ {
+  "id": "BG-14-23",
+  "ref": "Gita 14:23",
+  "topic": "courage",
+  "place": 485,
+  "texts": {
+   "besant": "He who, seated as a neutral, is unshaken by the qualities; who, saying, “The qualities revolve,” standeth apart immovable."
+  },
+  "turn": 207
+ },
+ {
+  "id": "BG-14-27",
+  "ref": "Gita 14:27",
+  "topic": "dharma",
+  "place": 477,
+  "texts": {
+   "besant": "For I am the abode of the ETERNAL, and of the indestructible nectar of immortality, of immemorial righteousness, and of unending bliss."
+  },
+  "turn": 183
+ },
+ {
+  "id": "BG-2-20",
+  "ref": "Gita 2:20",
+  "topic": "soul",
+  "place": 218,
+  "texts": {
+   "besant": "He is not born, nor doth he die; nor having been, ceaseth he any more to be; unborn, perpetual, eternal and ancient, he is not slain when the body is slaughtered."
+  },
+  "turn": 252
+ },
+ {
+  "id": "BG-4-15",
+  "ref": "Gita 4:15",
+  "topic": "karma",
+  "place": 348,
+  "texts": {
+   "besant": "Having thus known, our forefathers, ever seeking liberation, performed action; therefore do thou also perform action, as did our forefathers in the olden time."
+  },
+  "turn": 31
+ },
+ {
+  "id": "BG-16-22",
+  "ref": "Gita 16:22",
+  "topic": "dharma",
+  "place": 43,
+  "texts": {
+   "besant": "A man liberated from these three gates of darkness, O son of Kunti, accomplisheth his own welfare, and thus reacheth the highest goal."
+  },
+  "turn": 57
+ },
+ {
+  "id": "BG-10-9",
+  "ref": "Gita 10:9",
+  "topic": "devotion",
+  "place": 640,
+  "texts": {
+   "besant": "Mindful of Me, their life hidden in Me, illumining each other, ever conversing about Me, they are content and joyful."
+  },
+  "turn": 52
+ },
+ {
+  "id": "BG-18-47",
+  "ref": "Gita 18:47",
+  "topic": "dharma",
+  "place": 64,
+  "texts": {
+   "besant": "Better is one’s own duty though destitute of merits than the well-executed duty of another. He who doeth the duty laid down by his own nature incurreth not sin."
+  },
+  "turn": 158
+ },
+ {
+  "id": "BG-3-22",
+  "ref": "Gita 3:22",
+  "topic": "service",
+  "place": 420,
+  "texts": {
+   "besant": "There is nothing in the three worlds, O Pârtha, that should be done by Me, nor anything unattained that might be attained; yet I mingle in action."
+  },
+  "turn": 287
+ },
+ {
+  "id": "BG-6-1",
+  "ref": "Gita 6:1",
+  "topic": "karma",
+  "place": 409,
+  "texts": {
+   "besant": "The Blessed Lord said: He that performeth such action as his duty, independently of the fruit of action, he is an ascetic, he is a Yogî, not he that is without fire, and without rites."
+  },
+  "turn": 170
+ },
+ {
+  "id": "BG-12-16",
+  "ref": "Gita 12:16",
+  "topic": "courage",
+  "place": 432,
+  "texts": {
+   "besant": "He who wants nothing, is pure, expert, passionless, untroubled, renouncing every undertaking, he, My devotee, is dear to Me."
+  },
+  "turn": 169
+ },
+ {
+  "id": "BG-3-17",
+  "ref": "Gita 3:17",
+  "topic": "detachment",
+  "place": 255,
+  "texts": {
+   "besant": "But the man who rejoiceth in the SELF, with the SELF is satisfied, and is content in the SELF, for him verily there is nothing to do…"
+  },
+  "turn": 134
+ },
+ {
+  "id": "BG-6-31",
+  "ref": "Gita 6:31",
+  "topic": "service",
+  "place": 699,
+  "texts": {
+   "besant": "He who, established in unity, worshippeth Me abiding in all beings, that Yogi liveth in Me, whatever his mode of living."
+  },
+  "turn": 133
+ },
+ {
+  "id": "BG-15-15",
+  "ref": "Gita 15:15",
+  "topic": "soul",
+  "place": 272,
+  "texts": {
+   "besant": "And I am seated in the hearts of all, and from Me memory and wisdom and their absence. And that which is to be known in all the Vedas am I; and I indeed the Veda-knower and the author of the Vedanta."
+  },
+  "turn": 35
+ },
+ {
+  "id": "BG-5-7",
+  "ref": "Gita 5:7",
+  "topic": "service",
+  "place": 630,
+  "texts": {
+   "besant": "He who is harmonised by yoga, the self purified, SELF-ruled, the senses subdued, whose SELF is the SELF of all beings, although acting he is not affected."
+  },
+  "turn": 132
+ },
+ {
+  "id": "BG-4-42",
+  "ref": "Gita 4:42",
+  "topic": "courage",
+  "place": 119,
+  "texts": {
+   "besant": "Therefore, with the sword of the wisdom of the SELF cleaving asunder this ignorance-born doubt dwelling in thy heart, be established in yoga. Stand up, O Bhârata."
+  },
+  "turn": 110
+ },
+ {
+  "id": "BG-6-23",
+  "ref": "Gita 6:23",
+  "topic": "courage",
+  "place": 15,
+  "texts": {
+   "besant": "That should be known by the name of yoga, this disconnection from the union with pain. This yoga must be clung to with a firm conviction and with undesponding mind."
+  },
+  "turn": 78
  },
  {
   "id": "BG-9-14",
   "ref": "Gita 9:14",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 9:14, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 9:14, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-2-1",
-  "ref": "Gita 2:1",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 2:1, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 2:1, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-3-30",
-  "ref": "Gita 3:30",
   "topic": "devotion",
+  "place": 523,
   "texts": {
-   "one": "Sample verse for Gita 3:30, which runs on into the next one…",
-   "two": "Second sample verse for Gita 3:30, which runs on into the next one…"
-  }
+   "besant": "Always magnifying Me, strenuous, firm in vows, prostrating themselves before Me, they worship Me with devotion ever harmonised."
+  },
+  "turn": 109
  },
  {
-  "id": "BG-12-8",
-  "ref": "Gita 12:8",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 12:8, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 12:8, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-11-13",
-  "ref": "Gita 11:13",
+  "id": "BG-5-25",
+  "ref": "Gita 5:25",
   "topic": "service",
+  "place": 244,
   "texts": {
-   "one": "Sample verse for Gita 11:13.",
-   "two": "Second sample verse for Gita 11:13."
-  }
+   "besant": "Rishis, their sins destroyed, their duality removed, their selves controlled, intent upon the welfare of all beings, obtain the Peace of the ETERNAL."
+  },
+  "turn": 83
  },
  {
-  "id": "BG-18-53",
-  "ref": "Gita 18:53",
-  "topic": "devotion",
-  "texts": {
-   "one": "“Sample verse for Gita 18:53, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 18:53, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-18-39",
-  "ref": "Gita 18:39",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 18:39.",
-   "two": "Second sample verse for Gita 18:39."
-  }
- },
- {
-  "id": "BG-18-46",
-  "ref": "Gita 18:46",
+  "id": "BG-2-15",
+  "ref": "Gita 2:15",
   "topic": "courage",
+  "place": 53,
   "texts": {
-   "one": "Sample verse for Gita 18:46. The real words will stand here.",
-   "two": "Second sample verse for Gita 18:46. The real words will stand here."
-  }
+   "besant": "The man whom these torment not, O chief of men, balanced in pain and pleasure, steadfast, he is fitted for immortality."
+  },
+  "turn": 71
+ },
+ {
+  "id": "BG-18-62",
+  "ref": "Gita 18:62",
+  "topic": "faith",
+  "place": 559,
+  "texts": {
+   "besant": "Flee unto Him for shelter with all thy being, O Bhârata; by His grace thou shalt obtain supreme peace, the everlasting dwelling-place."
+  },
+  "turn": 129
+ },
+ {
+  "id": "BG-10-5",
+  "ref": "Gita 10:5",
+  "topic": "dharma",
+  "place": 648,
+  "texts": {
+   "besant": "Harmlessness, equanimity, content, austerity, almsgiving, fame and obloquy are the various characteristics of beings issuing from Me."
+  },
+  "turn": 191
+ },
+ {
+  "id": "BG-2-50",
+  "ref": "Gita 2:50",
+  "topic": "karma",
+  "place": 508,
+  "texts": {
+   "besant": "United to the Pure Reason one abandoneth here both good and evil deeds; therefore cleave thou to yoga; yoga is skill in action."
+  },
+  "turn": 16
+ },
+ {
+  "id": "BG-3-21",
+  "ref": "Gita 3:21",
+  "topic": "service",
+  "place": 247,
+  "texts": {
+   "besant": "Whatsoever a great man doeth, that other men also do; the standard he setteth up, by that the people go."
+  },
+  "turn": 8
+ },
+ {
+  "id": "BG-6-22",
+  "ref": "Gita 6:22",
+  "topic": "peace",
+  "place": 542,
+  "texts": {
+   "besant": "Which, having obtained, he thinketh there is no greater gain beyond it; wherein, established, he is not shaken even by heavy sorrow…"
+  },
+  "turn": 92
+ },
+ {
+  "id": "BG-2-55",
+  "ref": "Gita 2:55",
+  "topic": "detachment",
+  "place": 673,
+  "texts": {
+   "besant": "The Blessed Lord said: When a man abandoneth, O Pârtha, all the desires of the heart, and is satisfied in the SELF by the SELF, then is he called stable in mind."
+  },
+  "turn": 118
+ },
+ {
+  "id": "BG-4-8",
+  "ref": "Gita 4:8",
+  "topic": "dharma",
+  "place": 537,
+  "texts": {
+   "besant": "For the protection of the good, for the destruction of evil-doers, for the sake of firmly establishing righteousness, I am born from age to age."
+  },
+  "turn": 220
+ },
+ {
+  "id": "BG-4-33",
+  "ref": "Gita 4:33",
+  "topic": "knowledge",
+  "place": 662,
+  "texts": {
+   "besant": "Better than the sacrifice of any objects is the sacrifice of wisdom, O Parantapa. All actions in their entirety, O Pârtha, culminate in wisdom."
+  },
+  "turn": 171
+ },
+ {
+  "id": "BG-13-11",
+  "ref": "Gita 13:11",
+  "topic": "knowledge",
+  "place": 227,
+  "texts": {
+   "besant": "Constancy in the wisdom of the Self, understanding of the object of essential wisdom; that is declared to be the Wisdom; all against it is ignorance."
+  },
+  "turn": 203
+ },
+ {
+  "id": "BG-18-37",
+  "ref": "Gita 18:37",
+  "topic": "detachment",
+  "place": 434,
+  "texts": {
+   "besant": "Which at first is as venom but in the end is as nectar; that pleasure is said to be pure, born of the blissful knowledge of the SELF."
+  },
+  "turn": 160
+ },
+ {
+  "id": "BG-5-13",
+  "ref": "Gita 5:13",
+  "topic": "soul",
+  "place": 268,
+  "texts": {
+   "besant": "Mentally renouncing all actions, the sovereign dweller in the body resteth serenely in the nine-gated city, neither acting nor causing to act."
+  },
+  "turn": 76
+ },
+ {
+  "id": "BG-13-34",
+  "ref": "Gita 13:34",
+  "topic": "knowledge",
+  "place": 6,
+  "texts": {
+   "besant": "They who by the eyes of Wisdom perceive this difference between the Field and the Knower of the Field, and the liberation of beings from Matter they go to the Supreme."
+  },
+  "turn": 115
+ },
+ {
+  "id": "BG-16-24",
+  "ref": "Gita 16:24",
+  "topic": "dharma",
+  "place": 389,
+  "texts": {
+   "besant": "Therefore let the Scriptures be thy authority, in determining what ought to be done, or what ought not to be done. Knowing what hath been declared by the ordinances of the Scriptures, thou oughtest to work in this world."
+  },
+  "turn": 105
+ },
+ {
+  "id": "BG-18-55",
+  "ref": "Gita 18:55",
+  "topic": "devotion",
+  "place": 48,
+  "texts": {
+   "besant": "By devotion he knoweth Me in essence, who and what I am; having thus known Me in essence he forthwith entereth into the Supreme."
+  },
+  "turn": 162
+ },
+ {
+  "id": "BG-5-29",
+  "ref": "Gita 5:29",
+  "topic": "peace",
+  "place": 236,
+  "texts": {
+   "besant": "Having known Me, as the Enjoyer of sacrifice and of austerity, the mighty Ruler of all the worlds, and the Lover of all beings, he goeth to Peace."
+  },
+  "turn": 224
+ },
+ {
+  "id": "BG-9-27",
+  "ref": "Gita 9:27",
+  "topic": "devotion",
+  "place": 672,
+  "texts": {
+   "besant": "Whatsoever thou doest, whatsoever thou eatest, whatsoever thou offerest, whatsoever thou givest, whatsoever thou doest of austerity, O Kaunteya, do thou that as an offering unto Me."
+  },
+  "turn": 211
+ },
+ {
+  "id": "BG-10-10",
+  "ref": "Gita 10:10",
+  "topic": "devotion",
+  "place": 113,
+  "texts": {
+   "besant": "To these, ever harmonious, worshipping in love, I give the yoga of discrimination by which they come unto Me."
+  },
+  "turn": 61
+ },
+ {
+  "id": "BG-2-52",
+  "ref": "Gita 2:52",
+  "topic": "knowledge",
+  "place": 154,
+  "texts": {
+   "besant": "When thy mind shall escape from this tangle of delusion, then thou shalt rise to indifference as to what has been heard and shall be heard."
+  },
+  "turn": 65
  },
  {
   "id": "BG-4-20",
   "ref": "Gita 4:20",
   "topic": "detachment",
+  "place": 513,
   "texts": {
-   "one": "Sample verse for Gita 4:20. The real words will stand here.",
-   "two": "Second sample verse for Gita 4:20. The real words will stand here."
-  }
+   "besant": "Having abandoned attachment to the fruit of action, always content, nowhere seeking refuge, he is not doing anything, although doing actions."
+  },
+  "turn": 254
  },
  {
-  "id": "BG-18-15",
-  "ref": "Gita 18:15",
+  "id": "BG-13-7",
+  "ref": "Gita 13:7",
+  "topic": "knowledge",
+  "place": 235,
+  "texts": {
+   "besant": "Humility, unpretentiousness, harmlessness, forgiveness, rectitude, service of the teacher, purity, steadfastness, self-control."
+  },
+  "turn": 9
+ },
+ {
+  "id": "BG-4-22",
+  "ref": "Gita 4:22",
   "topic": "detachment",
+  "place": 159,
   "texts": {
-   "one": "Sample verse for Gita 18:15.",
-   "two": "Second sample verse for Gita 18:15."
-  }
+   "besant": "Content with whatsoever he obtaineth without effort, free from the pairs of opposites, without envy, balanced in success and failure, though acting he is not bound."
+  },
+  "turn": 246
  },
  {
-  "id": "BG-6-45",
-  "ref": "Gita 6:45",
+  "id": "BG-5-12",
+  "ref": "Gita 5:12",
+  "topic": "peace",
+  "place": 95,
+  "texts": {
+   "besant": "The harmonised man, having abandoned the fruit of action, attaineth to the eternal Peace; the non-harmonised, impelled by desire, attached to fruit, are bound."
+  },
+  "turn": 26
+ },
+ {
+  "id": "BG-6-9",
+  "ref": "Gita 6:9",
+  "topic": "service",
+  "place": 393,
+  "texts": {
+   "besant": "He who regards impartially lovers, friends, and foes, strangers, neutrals, foreigners and relatives, also the righteous and unrighteous, he excelleth."
+  },
+  "turn": 12
+ },
+ {
+  "id": "BG-7-19",
+  "ref": "Gita 7:19",
+  "topic": "knowledge",
+  "place": 454,
+  "texts": {
+   "besant": "At the close of many births the man full of wisdom cometh unto Me; “Vâsudeva is all.” saith he, the Mahâtmâ, very difficult to find."
+  },
+  "turn": 189
+ },
+ {
+  "id": "BG-8-22",
+  "ref": "Gita 8:22",
+  "topic": "devotion",
+  "place": 563,
+  "texts": {
+   "besant": "He, the highest Spirit, O Pârtha, may be reached by unswerving devotion to Him alone, in whom all beings abide, by whom all This is pervaded."
+  },
+  "turn": 20
+ },
+ {
+  "id": "BG-5-20",
+  "ref": "Gita 5:20",
   "topic": "detachment",
+  "place": 79,
   "texts": {
-   "one": "Sample verse for Gita 6:45. The real words will stand here.",
-   "two": "Second sample verse for Gita 6:45. The real words will stand here."
-  }
+   "besant": "With Reason firm, unperplexed, the knower of the ETERNAL established in the ETERNAL, neither rejoiceth on obtaining what is pleasant, nor sorroweth on obtaining what is unpleasant."
+  },
+  "turn": 152
  },
  {
-  "id": "BG-15-15",
-  "ref": "Gita 15:15",
-  "topic": "detachment",
-  "texts": {
-   "one": "Sample verse for Gita 15:15.",
-   "two": "Second sample verse for Gita 15:15."
-  }
- },
- {
-  "id": "BG-9-19",
-  "ref": "Gita 9:19",
+  "id": "BG-6-43",
+  "ref": "Gita 6:43",
   "topic": "courage",
+  "place": 675,
   "texts": {
-   "one": "“Sample verse for Gita 9:19, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 9:19, set as speech. The real words will stand here.”"
-  }
+   "besant": "There he recovereth the characteristics belonging to this former body, and with these he again laboureth for perfection, O joy of the Kurus."
+  },
+  "turn": 99
  },
  {
-  "id": "BG-15-20",
-  "ref": "Gita 15:20",
+  "id": "BG-10-20",
+  "ref": "Gita 10:20",
+  "topic": "soul",
+  "place": 443,
+  "texts": {
+   "besant": "I, O Gudakesha, am the SELF, seated in the heart of all beings; I am the beginning, the middle, and also the end of all beings."
+  },
+  "turn": 269
+ },
+ {
+  "id": "BG-9-29",
+  "ref": "Gita 9:29",
   "topic": "service",
+  "place": 318,
   "texts": {
-   "one": "Sample verse for Gita 15:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 15:20, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "The same am I to all beings; there is none hateful to Me nor dear. They verily who worship Me with devotion, they are in Me, and I also in them."
+  },
+  "turn": 141
  },
  {
-  "id": "BG-10-11",
-  "ref": "Gita 10:11",
+  "id": "BG-4-7",
+  "ref": "Gita 4:7",
   "topic": "dharma",
+  "place": 364,
   "texts": {
-   "one": "Sample verse for Gita 10:11, which runs on into the next one…",
-   "two": "Second sample verse for Gita 10:11, which runs on into the next one…"
-  }
+   "besant": "Whenever there is decay of righteousness, O Bhârata, and there is exaltation of unrighteousness, then I Myself come forth…"
+  },
+  "turn": 40
  },
  {
-  "id": "BG-13-33",
-  "ref": "Gita 13:33",
-  "topic": "service",
+  "id": "BG-16-3",
+  "ref": "Gita 16:3",
+  "topic": "dharma",
+  "place": 256,
   "texts": {
-   "one": "Sample verse for Gita 13:33, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 13:33, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "Vigour, forgiveness, fortitude, purity, absence of envy and pride—these are his who is born with the divine properties, O Bhârata."
+  },
+  "turn": 198
  },
  {
   "id": "BG-17-14",
   "ref": "Gita 17:14",
-  "topic": "soul",
+  "topic": "dharma",
+  "place": 11,
   "texts": {
-   "one": "Sample verse for Gita 17:14. The real words will stand here.",
-   "two": "Second sample verse for Gita 17:14. The real words will stand here."
-  }
+   "besant": "Worship given to the Gods, to the twice-born, to the teachers and to the wise, purity, straightforwardness, continence and harmlessness, are called the austerity of the body."
+  },
+  "turn": 212
+ },
+ {
+  "id": "BG-2-41",
+  "ref": "Gita 2:41",
+  "topic": "knowledge",
+  "place": 351,
+  "texts": {
+   "besant": "The determinate Reason is but one-pointed, O joy of the Kurus; many-branched and endless are the thoughts of the irresolute."
+  },
+  "turn": 58
+ },
+ {
+  "id": "BG-12-2",
+  "ref": "Gita 12:2",
+  "topic": "devotion",
+  "place": 110,
+  "texts": {
+   "besant": "The Blessed Lord said: They who with mind fixed on Me ever harmonised worship Me, with faith supreme endowed, these, in My opinion, are best in yoga."
+  },
+  "turn": 219
+ },
+ {
+  "id": "BG-18-56",
+  "ref": "Gita 18:56",
+  "topic": "faith",
+  "place": 221,
+  "texts": {
+   "besant": "Though ever performing all actions, taking refuge in Me, by My grace he obtaineth the eternal indestructible abode."
+  },
+  "turn": 39
  },
  {
   "id": "BG-6-19",
   "ref": "Gita 6:19",
   "topic": "peace",
+  "place": 23,
   "texts": {
-   "one": "Sample verse for Gita 6:19, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 6:19, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
+   "besant": "As a lamp in a windless place flickereth not, to such is likened the Yogî of subdued thought, absorbed in the yoga of the SELF."
+  },
+  "turn": 285
+ },
+ {
+  "id": "BG-3-31",
+  "ref": "Gita 3:31",
+  "topic": "faith",
+  "place": 577,
+  "texts": {
+   "besant": "Who abide ever in this teaching of Mine full of faith and free from caviling, they too are released from actions."
+  },
+  "turn": 166
+ },
+ {
+  "id": "BG-13-28",
+  "ref": "Gita 13:28",
+  "topic": "service",
+  "place": 368,
+  "texts": {
+   "besant": "Seeing indeed everywhere the same Lord equally dwelling, he doth not destroy the SELF, and thus treads the highest Path."
+  },
+  "turn": 213
+ },
+ {
+  "id": "BG-12-14",
+  "ref": "Gita 12:14",
+  "topic": "devotion",
+  "place": 86,
+  "texts": {
+   "besant": "Ever content, harmonious, with the self-controlled, resolute, with mind and Reason dedicated to Me, he, My devotee, is dear to Me."
+  },
+  "turn": 177
+ },
+ {
+  "id": "BG-2-62",
+  "ref": "Gita 2:62",
+  "topic": "detachment",
+  "place": 484,
+  "texts": {
+   "besant": "Man, musing on the objects of sense, conceiveth an attachment to these; from attachment ariseth desire; from desire anger cometh forth…"
+  },
+  "turn": 273
+ },
+ {
+  "id": "BG-3-26",
+  "ref": "Gita 3:26",
+  "topic": "service",
+  "place": 412,
+  "texts": {
+   "besant": "Let no wise man unsettle the mind of ignorant people attached to action; but acting in harmony with Me let him render all action attractive."
+  },
+  "turn": 267
+ },
+ {
+  "id": "BG-12-8",
+  "ref": "Gita 12:8",
+  "topic": "devotion",
+  "place": 448,
+  "texts": {
+   "besant": "Place thy mind in me, into Me let thy Reason enter; then without doubt thou shalt abide in Me hereafter."
+  },
+  "turn": 277
+ },
+ {
+  "id": "BG-5-16",
+  "ref": "Gita 5:16",
+  "topic": "knowledge",
+  "place": 87,
+  "texts": {
+   "besant": "Verily, in whom unwisdom is destroyed by the wisdom of the SELF, in them wisdom, shining as the sun, reveals the Supreme."
+  },
+  "turn": 116
+ },
+ {
+  "id": "BG-12-12",
+  "ref": "Gita 12:12",
+  "topic": "peace",
+  "place": 440,
+  "texts": {
+   "besant": "Better indeed is wisdom than constant-practice; than wisdom, meditation is better; than meditation, renunciation of the fruit of action; on renunciation follows peace."
+  },
+  "turn": 290
+ },
+ {
+  "id": "BG-2-66",
+  "ref": "Gita 2:66",
+  "topic": "peace",
+  "place": 476,
+  "texts": {
+   "besant": "There is no Pure Reason for the non-harmonised, nor for the non-harmonised is there concentration; for him without concentration there is no peace, and for the unpeaceful how can there be happiness?"
+  },
+  "turn": 293
+ },
+ {
+  "id": "BG-11-54",
+  "ref": "Gita 11:54",
+  "topic": "devotion",
+  "place": 291,
+  "texts": {
+   "besant": "But by devotion to Me alone I may thus be perceived, Arjuna, and known and seen in essence, and entered, O Parantapa."
+  },
+  "turn": 153
+ },
+ {
+  "id": "BG-3-8",
+  "ref": "Gita 3:8",
+  "topic": "karma",
+  "place": 98,
+  "texts": {
+   "besant": "Perform thou right action, for, action is superior to inaction, and, inactive, even the maintenance of thy body would not be possible."
+  },
+  "turn": 217
+ },
+ {
+  "id": "BG-18-26",
+  "ref": "Gita 18:26",
+  "topic": "karma",
+  "place": 631,
+  "texts": {
+   "besant": "Liberated from attachment, not egoistic, endued with firmness and confidence, unchanged by success or failure, that actor is called pure."
+  },
+  "turn": 62
+ },
+ {
+  "id": "BG-5-10",
+  "ref": "Gita 5:10",
+  "topic": "karma",
+  "place": 449,
+  "texts": {
+   "besant": "He who acteth, placing all actions in the ETERNAL, abandoning attachment, is unaffected by sin as a lotus leaf by the waters."
+  },
+  "turn": 149
+ },
+ {
+  "id": "BG-3-5",
+  "ref": "Gita 3:5",
+  "topic": "karma",
+  "place": 279,
+  "texts": {
+   "besant": "Nor can anyone, even for an instant, remain really actionless; for helplessly is everyone driven to action by the qualities born of nature."
+  },
+  "turn": 182
+ },
+ {
+  "id": "BG-12-7",
+  "ref": "Gita 12:7",
+  "topic": "faith",
+  "place": 275,
+  "texts": {
+   "besant": "These I speedily lift up from the ocean of death and existence, O Pârtha, their minds being fixed on Me."
+  },
+  "turn": 23
+ },
+ {
+  "id": "BG-2-24",
+  "ref": "Gita 2:24",
+  "topic": "soul",
+  "place": 210,
+  "texts": {
+   "besant": "Uncleavable he, incombustible he, and indeed neither to be wetted nor dried away; perpetual, all-pervasive, stable, immovable, ancient."
+  },
+  "turn": 19
+ },
+ {
+  "id": "BG-4-11",
+  "ref": "Gita 4:11",
+  "topic": "faith",
+  "place": 356,
+  "texts": {
+   "besant": "However men approach Me, even so do I welcome them, for the path men take from every side is Mine, O Pârtha."
+  },
+  "turn": 288
+ },
+ {
+  "id": "BG-18-65",
+  "ref": "Gita 18:65",
+  "topic": "devotion",
+  "place": 378,
+  "texts": {
+   "besant": "Merge thy mind in Me, be my devotee, sacrifice to Me, prostrate thyself before Me, thou shalt come even to Me. I pledge thee My troth; thou art dear to Me."
+  },
+  "turn": 192
+ },
+ {
+  "id": "BG-18-71",
+  "ref": "Gita 18:71",
+  "topic": "faith",
+  "place": 16,
+  "texts": {
+   "besant": "The man also who, full of faith, merely heareth it unreviling, even he, freed from evil, obtaineth the radiant worlds of the righteous."
+  },
+  "turn": 75
+ },
+ {
+  "id": "BG-16-5",
+  "ref": "Gita 16:5",
+  "topic": "dharma",
+  "place": 602,
+  "texts": {
+   "besant": "The divine properties are deemed to be for liberation, the demoniacal for bondage. Grieve not, thou art born with divine properties, O Pândava."
+  },
+  "turn": 84
+ },
+ {
+  "id": "BG-12-13",
+  "ref": "Gita 12:13",
+  "topic": "service",
+  "place": 613,
+  "texts": {
+   "besant": "He who beareth no ill-will to any being, friendly and compassionate, without attachment and egoism, balanced in pleasure and pain, and forgiving…"
+  },
+  "turn": 156
+ },
+ {
+  "id": "BG-17-15",
+  "ref": "Gita 17:15",
+  "topic": "dharma",
+  "place": 184,
+  "texts": {
+   "besant": "Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity of speech."
+  },
+  "turn": 209
  },
  {
   "id": "BG-18-49",
   "ref": "Gita 18:49",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 18:49, which runs on into the next one…",
-   "two": "Second sample verse for Gita 18:49, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-2-30",
-  "ref": "Gita 2:30",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 2:30, which runs on into the next one…",
-   "two": "Second sample verse for Gita 2:30, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-2-71",
-  "ref": "Gita 2:71",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 2:71, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 2:71, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-11-41",
-  "ref": "Gita 11:41",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 11:41, which runs on into the next one…",
-   "two": "Second sample verse for Gita 11:41, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-5-26",
-  "ref": "Gita 5:26",
   "topic": "detachment",
+  "place": 410,
   "texts": {
-   "one": "Sample verse for Gita 5:26. The real words will stand here.",
-   "two": "Second sample verse for Gita 5:26. The real words will stand here."
-  }
+   "besant": "He whose Reason is everywhere unattached, the self-subdued, dead to desires, he goeth by renunciation to the supreme perfection of freedom from obligation."
+  },
+  "turn": 66
  },
  {
-  "id": "BG-3-6",
-  "ref": "Gita 3:6",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 3:6, which runs on into the next one…",
-   "two": "Second sample verse for Gita 3:6, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-5-17",
-  "ref": "Gita 5:17",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 5:17, which runs on into the next one…",
-   "two": "Second sample verse for Gita 5:17, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-10-4",
-  "ref": "Gita 10:4",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 10:4, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 10:4, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-3-25",
-  "ref": "Gita 3:25",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 3:25, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 3:25, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-4-13",
-  "ref": "Gita 4:13",
+  "id": "BG-14-11",
+  "ref": "Gita 14:11",
   "topic": "knowledge",
+  "place": 509,
   "texts": {
-   "one": "Sample verse for Gita 4:13.",
-   "two": "Second sample verse for Gita 4:13."
-  }
+   "besant": "When the wisdom-light streameth forth from all the gates of the body, then it may be known that Harmony is increasing."
+  },
+  "turn": 113
  },
  {
-  "id": "BG-18-61",
-  "ref": "Gita 18:61",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 18:61, which runs on into the next one…",
-   "two": "Second sample verse for Gita 18:61, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-9-17",
-  "ref": "Gita 9:17",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 9:17.",
-   "two": "Second sample verse for Gita 9:17."
-  }
- },
- {
-  "id": "BG-4-1",
-  "ref": "Gita 4:1",
-  "topic": "service",
-  "texts": {
-   "one": "Sample verse for Gita 4:1.",
-   "two": "Second sample verse for Gita 4:1."
-  }
- },
- {
-  "id": "BG-2-9",
-  "ref": "Gita 2:9",
+  "id": "BG-14-17",
+  "ref": "Gita 14:17",
   "topic": "knowledge",
+  "place": 147,
   "texts": {
-   "one": "Sample verse for Gita 2:9. The real words will stand here.",
-   "two": "Second sample verse for Gita 2:9. The real words will stand here."
-  }
+   "besant": "From Harmony wisdom is born, and also greed from Motion; heedlessness and delusion are of Inertia and also unwisdom."
+  },
+  "turn": 188
  },
  {
-  "id": "BG-6-38",
-  "ref": "Gita 6:38",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 6:38.",
-   "two": "Second sample verse for Gita 6:38."
-  }
- },
- {
-  "id": "BG-2-13",
-  "ref": "Gita 2:13",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 2:13, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 2:13, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-12-17",
-  "ref": "Gita 12:17",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 12:17, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 12:17, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-2-28",
-  "ref": "Gita 2:28",
+  "id": "BG-4-14",
+  "ref": "Gita 4:14",
   "topic": "karma",
+  "place": 175,
   "texts": {
-   "one": "“Sample verse for Gita 2:28, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 2:28, set as speech. The real words will stand here.”"
-  }
+   "besant": "Nor do actions affect Me, nor is the fruit of action desired by Me. He who thus knoweth Me is not bound by actions."
+  },
+  "turn": 37
+ },
+ {
+  "id": "BG-2-70",
+  "ref": "Gita 2:70",
+  "topic": "peace",
+  "place": 468,
+  "texts": {
+   "besant": "He attaineth Peace, into whom all desires flow as rivers flow into the ocean, which is filled with water, but remaineth unmoved—not he who desireth desires."
+  },
+  "turn": 10
+ },
+ {
+  "id": "BG-12-9",
+  "ref": "Gita 12:9",
+  "topic": "courage",
+  "place": 621,
+  "texts": {
+   "besant": "And if thou art not able firmly to fix thy mind on Me, then by the yoga of practice seek to reach Me, O Dhananjaya."
+  },
+  "turn": 210
+ },
+ {
+  "id": "BG-2-40",
+  "ref": "Gita 2:40",
+  "topic": "courage",
+  "place": 178,
+  "texts": {
+   "besant": "In this there is no loss of effort, nor is there transgression. Even a little of this knowledge protects from great fear."
+  },
+  "turn": 147
  },
  {
   "id": "BG-6-40",
   "ref": "Gita 6:40",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 6:40, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 6:40, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-3-32",
-  "ref": "Gita 3:32",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 3:32.",
-   "two": "Second sample verse for Gita 3:32."
-  }
- },
- {
-  "id": "BG-2-25",
-  "ref": "Gita 2:25",
-  "topic": "dharma",
-  "texts": {
-   "one": "Sample verse for Gita 2:25, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 2:25, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-13-31",
-  "ref": "Gita 13:31",
   "topic": "faith",
+  "place": 156,
   "texts": {
-   "one": "Sample verse for Gita 13:31, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 13:31, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "The Blessed Lord said: O son of Prithâ, neither in this world nor in the life to come is there destruction for him; never doth any who worketh righteousness, O beloved, tread the path of woe."
+  },
+  "turn": 193
  },
  {
-  "id": "BG-2-64",
-  "ref": "Gita 2:64",
-  "topic": "detachment",
-  "texts": {
-   "one": "“Sample verse for Gita 2:64, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 2:64, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-7-15",
-  "ref": "Gita 7:15",
-  "topic": "knowledge",
-  "texts": {
-   "one": "Sample verse for Gita 7:15.",
-   "two": "Second sample verse for Gita 7:15."
-  }
- },
- {
-  "id": "BG-2-37",
-  "ref": "Gita 2:37",
-  "topic": "peace",
-  "texts": {
-   "one": "Sample verse for Gita 2:37, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture.",
-   "two": "Second sample verse for Gita 2:37, as long as the longest ones. These words only fill the page, so that the size of the letters can be judged before the real text is ready. None of it is scripture."
-  }
- },
- {
-  "id": "BG-13-24",
-  "ref": "Gita 13:24",
-  "topic": "soul",
-  "texts": {
-   "one": "“Sample verse for Gita 13:24, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 13:24, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-14-9",
-  "ref": "Gita 14:9",
-  "topic": "devotion",
-  "texts": {
-   "one": "Sample verse for Gita 14:9, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 14:9, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-2-59",
-  "ref": "Gita 2:59",
-  "topic": "soul",
-  "texts": {
-   "one": "Sample verse for Gita 2:59, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 2:59, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-1-46",
-  "ref": "Gita 1:46",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 1:46, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 1:46, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-6-28",
-  "ref": "Gita 6:28",
-  "topic": "courage",
-  "texts": {
-   "one": "“Sample verse for Gita 6:28, set as speech. The real words will stand here.”",
-   "two": "“Second sample verse for Gita 6:28, set as speech. The real words will stand here.”"
-  }
- },
- {
-  "id": "BG-17-26",
-  "ref": "Gita 17:26",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 17:26. The real words will stand here.",
-   "two": "Second sample verse for Gita 17:26. The real words will stand here."
-  }
- },
- {
-  "id": "BG-2-23",
-  "ref": "Gita 2:23",
-  "topic": "courage",
-  "texts": {
-   "one": "Sample verse for Gita 2:23, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 2:23, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-11-34",
-  "ref": "Gita 11:34",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 11:34, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 11:34, of the usual length. The real words will stand here, in as many lines as they need."
-  }
- },
- {
-  "id": "BG-2-68",
-  "ref": "Gita 2:68",
+  "id": "BG-12-4",
+  "ref": "Gita 12:4",
   "topic": "service",
+  "place": 456,
   "texts": {
-   "one": "Sample verse for Gita 2:68.",
-   "two": "Second sample verse for Gita 2:68."
-  }
+   "besant": "Restraining and subduing the senses, regarding everything equally, in the welfare of all rejoicing, these also come unto Me."
+  },
+  "turn": 154
  },
  {
-  "id": "BG-18-34",
-  "ref": "Gita 18:34",
-  "topic": "soul",
+  "id": "BG-2-57",
+  "ref": "Gita 2:57",
+  "topic": "detachment",
+  "place": 319,
   "texts": {
-   "one": "Sample verse for Gita 18:34. The real words will stand here.",
-   "two": "Second sample verse for Gita 18:34. The real words will stand here."
-  }
+   "besant": "He who on every side is without attachments, whatever hap of fair and foul, who neither likes nor dislikes, of such a one the understanding is well poised."
+  },
+  "turn": 268
  },
  {
-  "id": "BG-2-42",
-  "ref": "Gita 2:42",
+  "id": "BG-4-19",
+  "ref": "Gita 4:19",
+  "topic": "detachment",
+  "place": 340,
+  "texts": {
+   "besant": "Whose works are all free from the moulding of desire, whose actions are burned up by the fire of wisdom, him the wise have called a Sage."
+  },
+  "turn": 47
+ },
+ {
+  "id": "BG-2-47",
+  "ref": "Gita 2:47",
+  "topic": "karma",
+  "place": 689,
+  "texts": {
+   "besant": "Thy business is with the action only, never with its fruits; so let not the fruit of action be thy motive, nor be thou to inaction attached."
+  },
+  "turn": 236
+ },
+ {
+  "id": "BG-6-36",
+  "ref": "Gita 6:36",
+  "topic": "courage",
+  "place": 164,
+  "texts": {
+   "besant": "Yoga is hard to attain, methinks, by a self that is uncontrolled; but by the SELF-controlled it is attainable by properly directed energy."
+  },
+  "turn": 5
+ },
+ {
+  "id": "BG-6-47",
+  "ref": "Gita 6:47",
   "topic": "faith",
+  "place": 667,
   "texts": {
-   "one": "Sample verse for Gita 2:42, which runs on into the next one…",
-   "two": "Second sample verse for Gita 2:42, which runs on into the next one…"
-  }
+   "besant": "And among all Yogîs, he who, full of faith, with the inner SELF abiding in Me, adoreth Me, he is considered by Me to be the most completely harmonised."
+  },
+  "turn": 77
  },
  {
-  "id": "BG-2-11",
-  "ref": "Gita 2:11",
-  "topic": "soul",
+  "id": "BG-2-56",
+  "ref": "Gita 2:56",
+  "topic": "peace",
+  "place": 146,
   "texts": {
-   "one": "Sample verse for Gita 2:11, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 2:11, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "He whose mind is free from anxiety amid pains, indifferent amid pleasures, loosed from passion, fear and anger, is called a sage of stable mind."
+  },
+  "turn": 151
+ },
+ {
+  "id": "BG-2-22",
+  "ref": "Gita 2:22",
+  "topic": "soul",
+  "place": 564,
+  "texts": {
+   "besant": "As a man, casting off worn-out garments, taketh new ones, so the dweller in the body, casting off worn-out bodies, entereth into others that are new."
+  },
+  "turn": 222
+ },
+ {
+  "id": "BG-4-9",
+  "ref": "Gita 4:9",
+  "topic": "faith",
+  "place": 10,
+  "texts": {
+   "besant": "He who thus knoweth My divine birth and action, in its essence, having abandoned the body, cometh not to birth again, but cometh unto Me, O Arjuna."
+  },
+  "turn": 297
+ },
+ {
+  "id": "BG-9-31",
+  "ref": "Gita 9:31",
+  "topic": "faith",
+  "place": 664,
+  "texts": {
+   "besant": "Speedily he becometh dutiful and goeth to eternal peace; O Kaunteya, know thou for certain that My devotee perisheth never."
+  },
+  "turn": 271
+ },
+ {
+  "id": "BG-2-30",
+  "ref": "Gita 2:30",
+  "topic": "soul",
+  "place": 548,
+  "texts": {
+   "besant": "This dweller in the body of everyone is ever invulnerable, O Bhârata; therefore thou shouldst not grieve for any creature."
+  },
+  "turn": 215
  },
  {
   "id": "BG-12-15",
   "ref": "Gita 12:15",
-  "topic": "devotion",
+  "topic": "service",
+  "place": 259,
   "texts": {
-   "one": "Sample verse for Gita 12:15, of the usual length. The real words will stand here, in as many lines as they need.",
-   "two": "Second sample verse for Gita 12:15, of the usual length. The real words will stand here, in as many lines as they need."
-  }
+   "besant": "He from whom the world doth not shrink away, who doth not shrink away from the world, freed from the anxieties of joy, anger, and fear, he is dear to me."
+  },
+  "turn": 230
  },
  {
-  "id": "BG-4-23",
-  "ref": "Gita 4:23",
-  "topic": "faith",
-  "texts": {
-   "one": "Sample verse for Gita 4:23, which runs on into the next one…",
-   "two": "Second sample verse for Gita 4:23, which runs on into the next one…"
-  }
- },
- {
-  "id": "BG-10-23",
-  "ref": "Gita 10:23",
+  "id": "BG-6-15",
+  "ref": "Gita 6:15",
   "topic": "peace",
+  "place": 31,
   "texts": {
-   "one": "Sample verse for Gita 10:23, which runs on into the next one…",
-   "two": "Second sample verse for Gita 10:23, which runs on into the next one…"
-  }
+   "besant": "The Yogî ever united thus with the SELF, with the mind controlled, goeth to Peace, to the supreme Bliss that abideth in Me."
+  },
+  "turn": 29
+ },
+ {
+  "id": "BG-2-58",
+  "ref": "Gita 2:58",
+  "topic": "detachment",
+  "place": 492,
+  "texts": {
+   "besant": "When, again, as a tortoise draws in on all sides its limbs, he withdraws his senses from the objects of sense, then is his understanding well poised."
+  },
+  "turn": 291
+ },
+ {
+  "id": "BG-11-49",
+  "ref": "Gita 11:49",
+  "topic": "courage",
+  "place": 126,
+  "texts": {
+   "besant": "Be not bewildered, be thou not afraid, Because thou hast beheld this awful Form; Cast fear away, and let thy heart rejoice; Behold again Mine own familiar shape."
+  },
+  "turn": 164
+ },
+ {
+  "id": "BG-2-48",
+  "ref": "Gita 2:48",
+  "topic": "karma",
+  "place": 162,
+  "texts": {
+   "besant": "Perform action, O Dhananjaya, dwelling in union with the divine, renouncing attachments and balanced evenly in success and failure: equilibrium is called yoga."
+  },
+  "turn": 229
+ },
+ {
+  "id": "BG-2-25",
+  "ref": "Gita 2:25",
+  "topic": "soul",
+  "place": 383,
+  "texts": {
+   "besant": "Unmanifest, unthinkable, immutable, he is called; therefore knowing him as such, thou shouldst not grieve."
+  },
+  "turn": 33
+ },
+ {
+  "id": "BG-15-7",
+  "ref": "Gita 15:7",
+  "topic": "soul",
+  "place": 288,
+  "texts": {
+   "besant": "A portion of Mine own Self, transformed in the world of life into an immortal Spirit, draweth round itself the senses of which the mind is the sixth, veiled in matter."
+  },
+  "turn": 249
+ },
+ {
+  "id": "BG-6-28",
+  "ref": "Gita 6:28",
+  "topic": "peace",
+  "place": 180,
+  "texts": {
+   "besant": "The Yogî who thus, ever harmonising the self, hath put away sin, he easily enjoyeth the infinite bliss of contact with the ETERNAL."
+  },
+  "turn": 187
+ },
+ {
+  "id": "BG-3-11",
+  "ref": "Gita 3:11",
+  "topic": "service",
+  "place": 617,
+  "texts": {
+   "besant": "“With this nourish ye the Shining Ones, and may the Shining Ones nourish you; thus nourishing one another ye shall reap the supremest good.”"
+  },
+  "turn": 201
+ },
+ {
+  "id": "BG-5-22",
+  "ref": "Gita 5:22",
+  "topic": "detachment",
+  "place": 425,
+  "texts": {
+   "besant": "The delights that are contact-born, they are verily wombs of pain, for they have beginning and ending, O Kaunteya; not in them may rejoice the wise."
+  },
+  "turn": 257
+ },
+ {
+  "id": "BG-2-11",
+  "ref": "Gita 2:11",
+  "topic": "",
+  "place": 61,
+  "texts": {
+   "besant": "The Blessed Lord said: Thou grievest for those that should not be grieved for, yet speakest words of wisdom. The wise grieve neither for the living nor for the dead."
+  },
+  "turn": 114
+ },
+ {
+  "id": "BG-2-45",
+  "ref": "Gita 2:45",
+  "topic": "",
+  "place": 343,
+  "texts": {
+   "besant": "The Vedas deal with the three attributes; be thou above these three attributes, O Arjuna; beyond the pairs of opposites, ever steadfast in purity, careless of possessions, full of the SELF."
+  },
+  "turn": 289
+ },
+ {
+  "id": "BG-2-49",
+  "ref": "Gita 2:49",
+  "topic": "",
+  "place": 335,
+  "texts": {
+   "besant": "Far lower than the Yoga of Discrimination is action, O Dhananjaya. Take thou refuge in the Pure Reason; pitiable are they who work for fruit."
+  },
+  "turn": 143
+ },
+ {
+  "id": "BG-2-51",
+  "ref": "Gita 2:51",
+  "topic": "",
+  "place": 681,
+  "texts": {
+   "besant": "The Sages, united to the Pure Reason, renounce the fruit which action yieldeth, and, liberated from the bonds of birth, they go to the blissful seat."
+  },
+  "turn": 174
+ },
+ {
+  "id": "BG-2-53",
+  "ref": "Gita 2:53",
+  "topic": "",
+  "place": 327,
+  "texts": {
+   "besant": "When thy mind, bewildered by the Scriptures, shall stand immovable, fixed in contemplation, then shalt thou attain unto yoga."
+  },
+  "turn": 45
+ },
+ {
+  "id": "BG-2-61",
+  "ref": "Gita 2:61",
+  "topic": "",
+  "place": 311,
+  "texts": {
+   "besant": "Having restrained them all, he should sit harmonised, I his supreme goal; for, whose senses are mastered, of him the understanding is well poised."
+  },
+  "turn": 124
+ },
+ {
+  "id": "BG-2-68",
+  "ref": "Gita 2:68",
+  "topic": "",
+  "place": 122,
+  "texts": {
+   "besant": "Therefore, O mighty-armed, whose senses are all completely restrained from the objects of sense, of him the understanding is well poised."
+  },
+  "turn": 204
+ },
+ {
+  "id": "BG-2-69",
+  "ref": "Gita 2:69",
+  "topic": "",
+  "place": 295,
+  "texts": {
+   "besant": "That which is the night of all beings, for the disciplined man is the time of waking; when other beings are waking, then is it night for the sage who seeth."
+  },
+  "turn": 266
+ },
+ {
+  "id": "BG-3-4",
+  "ref": "Gita 3:4",
+  "topic": "",
+  "place": 106,
+  "texts": {
+   "besant": "Man winneth not freedom from action by abstaining from activity, nor by mere renunciation doth he rise to perfection."
+  },
+  "turn": 272
+ },
+ {
+  "id": "BG-3-14",
+  "ref": "Gita 3:14",
+  "topic": "",
+  "place": 436,
+  "texts": {
+   "besant": "From food creatures become; from rain is the production of food; rain proceedeth from sacrifice; sacrifice ariseth out of action."
+  },
+  "turn": 263
+ },
+ {
+  "id": "BG-3-42",
+  "ref": "Gita 3:42",
+  "topic": "",
+  "place": 380,
+  "texts": {
+   "besant": "It is said that the senses are great; greater than the senses is the mind: greater than the mind is the Reason; but what is greater than the Reason, is He."
+  },
+  "turn": 25
+ },
+ {
+  "id": "BG-4-6",
+  "ref": "Gita 4:6",
+  "topic": "",
+  "place": 191,
+  "texts": {
+   "besant": "Though unborn, the imperishable SELF, and also the Lord of all beings, brooding over nature which is Mine own, yet I am born through My own Power."
+  },
+  "turn": 180
+ },
+ {
+  "id": "BG-4-24",
+  "ref": "Gita 4:24",
+  "topic": "",
+  "place": 505,
+  "texts": {
+   "besant": "The ETERNAL the oblation, the ETERNAL the clarified butter, are offered in the ETERNAL the fire by the ETERNAL; unto the ETERNAL verily shall he go who in his action meditateth wholly upon the ETERNAL."
+  },
+  "turn": 63
+ },
+ {
+  "id": "BG-4-32",
+  "ref": "Gita 4:32",
+  "topic": "",
+  "place": 489,
+  "texts": {
+   "besant": "Many and various sacrifices are thus spread out before the ETERNAL. Know thou that all these are born of action, and thus knowing thou shalt be free."
+  },
+  "turn": 34
+ },
+ {
+  "id": "BG-4-35",
+  "ref": "Gita 4:35",
+  "topic": "",
+  "place": 308,
+  "texts": {
+   "besant": "And having known this, thou shalt not again fall into this confusion, O Pândava; for by this thou wilt see all beings without exception in the SELF, and thus in Me."
+  },
+  "turn": 276
+ },
+ {
+  "id": "BG-4-41",
+  "ref": "Gita 4:41",
+  "topic": "",
+  "place": 646,
+  "texts": {
+   "besant": "He who hath renounced actions by yoga, who hath cloven asunder doubt by wisdom, who is ruled by the SELF, actions do not bind him, O Dhananjaya."
+  },
+  "turn": 194
+ },
+ {
+  "id": "BG-5-2",
+  "ref": "Gita 5:2",
+  "topic": "",
+  "place": 465,
+  "texts": {
+   "besant": "The Blessed Lord said: Renunciation and yoga by action both lead to the highest bliss; of the two, yoga by action is verily better than renunciation of action."
+  },
+  "turn": 104
+ },
+ {
+  "id": "BG-5-4",
+  "ref": "Gita 5:4",
+  "topic": "",
+  "place": 111,
+  "texts": {
+   "besant": "Children, not sages, speak of the Sânkhya and the Yoga as different; he who is duly established in one obtaineth the fruits of both."
+  },
+  "turn": 3
+ },
+ {
+  "id": "BG-5-5",
+  "ref": "Gita 5:5",
+  "topic": "",
+  "place": 284,
+  "texts": {
+   "besant": "That place which is gained by the Sânkhyas is reached by the Yogîs also. He seeth, who seeth that the Sânkhya and the Yoga are one."
+  },
+  "turn": 85
+ },
+ {
+  "id": "BG-5-6",
+  "ref": "Gita 5:6",
+  "topic": "",
+  "place": 457,
+  "texts": {
+   "besant": "But without yoga, O mighty-armed, renunciation is hard to attain to; the yoga-harmonised Muni swiftly goeth to the ETERNAL."
+  },
+  "turn": 79
+ },
+ {
+  "id": "BG-5-17",
+  "ref": "Gita 5:17",
+  "topic": "",
+  "place": 260,
+  "texts": {
+   "besant": "Thinking on THAT, merged in THAT, established in THAT, solely devoted to THAT, they go whence there is no return, their sins dispelled by wisdom."
+  },
+  "turn": 22
+ },
+ {
+  "id": "BG-5-19",
+  "ref": "Gita 5:19",
+  "topic": "",
+  "place": 606,
+  "texts": {
+   "besant": "Even here on earth everything is overcome by those whose mind remains balanced; the ETERNAL is incorruptible and balanced; therefore they are established in the ETERNAL."
+  },
+  "turn": 86
+ },
+ {
+  "id": "BG-6-3",
+  "ref": "Gita 6:3",
+  "topic": "",
+  "place": 55,
+  "texts": {
+   "besant": "For a Sage who is seeking Yoga, action is called the means; for the same Sage, when he is enthroned in yoga, serenity is called the means."
+  },
+  "turn": 69
+ },
+ {
+  "id": "BG-6-7",
+  "ref": "Gita 6:7",
+  "topic": "",
+  "place": 47,
+  "texts": {
+   "besant": "The higher Self of him who is SELF-controlled and peaceful is uniform in cold and heat, pleasure and pain, as well as in honour and dishonour."
+  },
+  "turn": 172
+ },
+ {
+  "id": "BG-6-8",
+  "ref": "Gita 6:8",
+  "topic": "",
+  "place": 220,
+  "texts": {
+   "besant": "The Yogî who is satisfied with wisdom and knowledge, unwavering, whose senses are subdued, to whom a lump of earth, a stone and gold are the same, is said to be harmonised."
+  },
+  "turn": 199
+ },
+ {
+  "id": "BG-6-10",
+  "ref": "Gita 6:10",
+  "topic": "",
+  "place": 566,
+  "texts": {
+   "besant": "Let the Yogî constantly engage himself in yoga, remaining in a secret place by himself, with thought and self subdued, free from hope and greed."
+  },
+  "turn": 50
+ },
+ {
+  "id": "BG-6-16",
+  "ref": "Gita 6:16",
+  "topic": "",
+  "place": 204,
+  "texts": {
+   "besant": "Verily yoga is not for him who eateth too much, nor who abstaineth to excess, nor who is too much addicted to sleep, nor even to wakefulness, O Arjuna."
+  },
+  "turn": 256
+ },
+ {
+  "id": "BG-6-18",
+  "ref": "Gita 6:18",
+  "topic": "",
+  "place": 550,
+  "texts": {
+   "besant": "When his subdued thought is fixed on the SELF, free from longing after all desirable things, then it is said, “he is harmonised.”"
+  },
+  "turn": 250
+ },
+ {
+  "id": "BG-6-34",
+  "ref": "Gita 6:34",
+  "topic": "",
+  "place": 518,
+  "texts": {
+   "besant": "For the mind is verily restless, O Krishna; it is impetuous, strong and difficult to bend. I deem it as hard to curb as the wind."
+  },
+  "turn": 284
+ },
+ {
+  "id": "BG-6-46",
+  "ref": "Gita 6:46",
+  "topic": "",
+  "place": 494,
+  "texts": {
+   "besant": "The Yogî is greater than the ascetics; he is thought to be greater than even the wise; the Yogî is greater than the men of action; therefore become thou a Yogî, O Arjuna!"
+  },
+  "turn": 107
+ },
+ {
+  "id": "BG-7-2",
+  "ref": "Gita 7:2",
+  "topic": "",
+  "place": 313,
+  "texts": {
+   "besant": "I will declare to thee this knowledge and wisdom in its completeness, which, having known, there is nothing more here needeth to be known."
+  },
+  "turn": 101
+ },
+ {
+  "id": "BG-7-4",
+  "ref": "Gita 7:4",
+  "topic": "",
+  "place": 659,
+  "texts": {
+   "besant": "Earth, water, fire, air, ether, Mind, and Reason also and Egoism—these are the eightfold division of My nature."
+  },
+  "turn": 181
+ },
+ {
+  "id": "BG-7-6",
+  "ref": "Gita 7:6",
+  "topic": "",
+  "place": 305,
+  "texts": {
+   "besant": "Know this to be the womb of all beings. I am the source of the forthgoing of the whole universe and likewise the place of its dissolving."
+  },
+  "turn": 96
+ },
+ {
+  "id": "BG-7-10",
+  "ref": "Gita 7:10",
+  "topic": "",
+  "place": 297,
+  "texts": {
+   "besant": "Know Me, O Pârtha! as the eternal seed of all beings. I am the Reason of the Reason-endowed, the splendour of splendid things am I."
+  },
+  "turn": 120
+ },
+ {
+  "id": "BG-7-16",
+  "ref": "Gita 7:16",
+  "topic": "",
+  "place": 635,
+  "texts": {
+   "besant": "Fourfold in division are the righteous ones who worship me, O Arjuna; the suffering, the seeker for knowledge, the self-interested and the wise, O Lord of the Bhâratas."
+  },
+  "turn": 13
+ },
+ {
+  "id": "BG-7-18",
+  "ref": "Gita 7:18",
+  "topic": "",
+  "place": 281,
+  "texts": {
+   "besant": "Noble are all these, but I hold the wise as verily Myself; he, SELF united, is fixed on Me, the highest Path."
+  },
+  "turn": 233
+ },
+ {
+  "id": "BG-7-26",
+  "ref": "Gita 7:26",
+  "topic": "",
+  "place": 265,
+  "texts": {
+   "besant": "I know the beings that are past, that are present, that are to come, O Arjuna, but no one knoweth Me."
+  },
+  "turn": 53
+ },
+ {
+  "id": "BG-7-29",
+  "ref": "Gita 7:29",
+  "topic": "",
+  "place": 84,
+  "texts": {
+   "besant": "They who, refuged in Me, strive for liberation from birth and death, they know the ETERNAL, the whole SELF-knowledge, and all action."
+  },
+  "turn": 54
+ },
+ {
+  "id": "BG-8-6",
+  "ref": "Gita 8:6",
+  "topic": "",
+  "place": 595,
+  "texts": {
+   "besant": "Whosoever at the end abandoneth the body, thinking upon any being, to that being only he goeth, O Kaunteya, ever to that conformed in nature."
+  },
+  "turn": 0
+ },
+ {
+  "id": "BG-8-15",
+  "ref": "Gita 8:15",
+  "topic": "",
+  "place": 52,
+  "texts": {
+   "besant": "Having come to Me, these Mahâtmâs come not again to birth, the place of pain, non-eternal; they have gone to the highest bliss."
+  },
+  "turn": 175
+ },
+ {
+  "id": "BG-8-16",
+  "ref": "Gita 8:16",
+  "topic": "",
+  "place": 225,
+  "texts": {
+   "besant": "The worlds, beginning with the world of Brahmâ, they come and go, O Arjuna; but he who cometh unto Me, O Kaunteya, he knoweth birth no more."
+  },
+  "turn": 245
+ },
+ {
+  "id": "BG-9-4",
+  "ref": "Gita 9:4",
+  "topic": "",
+  "place": 193,
+  "texts": {
+   "besant": "By Me all this world is pervaded in My unmanifested aspect; all beings have root in Me, I am not rooted in them."
+  },
+  "turn": 4
+ },
+ {
+  "id": "BG-9-6",
+  "ref": "Gita 9:6",
+  "topic": "",
+  "place": 539,
+  "texts": {
+   "besant": "As the mighty air everywhere moving is rooted in the Ether, so all beings rest rooted in Me—thus know thou."
+  },
+  "turn": 251
+ },
+ {
+  "id": "BG-9-10",
+  "ref": "Gita 9:10",
+  "topic": "",
+  "place": 531,
+  "texts": {
+   "besant": "Under Me as supervisor, Nature sends forth the moving and unmoving: because of this, O Kaunteya, the universe revolves."
+  },
+  "turn": 98
+ },
+ {
+  "id": "BG-9-15",
+  "ref": "Gita 9:15",
+  "topic": "",
+  "place": 696,
+  "texts": {
+   "besant": "Others also, sacrificing with the sacrifice of wisdom, worship Me as the One and the Manifold everywhere present."
+  },
+  "turn": 74
+ },
+ {
+  "id": "BG-9-23",
+  "ref": "Gita 9:23",
+  "topic": "",
+  "place": 680,
+  "texts": {
+   "besant": "Even the devotees of other Shining Ones, who worship full of faith, they also worship Me, O son of Kuntî, though contrary to the ancient rule."
+  },
+  "turn": 216
+ },
+ {
+  "id": "BG-10-3",
+  "ref": "Gita 10:3",
+  "topic": "",
+  "place": 302,
+  "texts": {
+   "besant": "He who knoweth Me, unborn, beginningless, the great Lord of the world, he among mortals without delusion, is liberated from all sin."
+  },
+  "turn": 248
+ },
+ {
+  "id": "BG-10-15",
+  "ref": "Gita 10:15",
+  "topic": "",
+  "place": 278,
+  "texts": {
+   "besant": "Thyself indeed knowest Thyself by Thyself, O Purushottama; Source of beings, Lord of beings, Shining One of Shining Ones, Ruler of the world!"
+  },
+  "turn": 102
+ },
+ {
+  "id": "BG-10-18",
+  "ref": "Gita 10:18",
+  "topic": "",
+  "place": 97,
+  "texts": {
+   "besant": "In detail tell me again of Thy yoga and glory, O Janardana; for me there is never satiety in hearing thy life-giving words."
+  },
+  "turn": 27
+ },
+ {
+  "id": "BG-10-21",
+  "ref": "Gita 10:21",
+  "topic": "",
+  "place": 616,
+  "texts": {
+   "besant": "Of the Adityas I am Vishnu; of radiances the glorious sun; I am Marîchi of the Maruts; of the asterisms the Moon am I."
+  },
+  "turn": 196
+ },
+ {
+  "id": "BG-10-22",
+  "ref": "Gita 10:22",
+  "topic": "",
+  "place": 89,
+  "texts": {
+   "besant": "Of the Vedas I am the Sâma-Veda; I am Vâsava of the Shining Ones; and of the senses I am the mind; I am of living beings the intelligence."
+  },
+  "turn": 144
+ },
+ {
+  "id": "BG-10-25",
+  "ref": "Gita 10:25",
+  "topic": "",
+  "place": 608,
+  "texts": {
+   "besant": "Of the great Rishis Bhṛigu; of speech I am the one syllable; of sacrifices I am the sacrifice of silent repetitions; of immovable things the Himâlaya."
+  },
+  "turn": 17
+ },
+ {
+  "id": "BG-10-31",
+  "ref": "Gita 10:31",
+  "topic": "",
+  "place": 246,
+  "texts": {
+   "besant": "Of purifiers I am the wind; Rama of warriors I; and I am Makara of fishes; of streams the Gangâ am I."
+  },
+  "turn": 279
+ },
+ {
+  "id": "BG-10-32",
+  "ref": "Gita 10:32",
+  "topic": "",
+  "place": 419,
+  "texts": {
+   "besant": "Of creations the beginning and the ending, and also the middle am I, O Arjuna. Of sciences the science concerning the SELF; the speech of orators I."
+  },
+  "turn": 73
+ },
+ {
+  "id": "BG-10-33",
+  "ref": "Gita 10:33",
+  "topic": "",
+  "place": 592,
+  "texts": {
+   "besant": "Of letters the letter A I am, and the duality of a compound; I also everlasting Time; I the Supporter, whose face turns everywhere."
+  },
+  "turn": 131
+ },
+ {
+  "id": "BG-10-35",
+  "ref": "Gita 10:35",
+  "topic": "",
+  "place": 238,
+  "texts": {
+   "besant": "Of hymns also Brihatsâman; Gâyatrî of metres am I; of months I am Mârgasîrsha; of seasons the flowery."
+  },
+  "turn": 117
+ },
+ {
+  "id": "BG-10-39",
+  "ref": "Gita 10:39",
+  "topic": "",
+  "place": 230,
+  "texts": {
+   "besant": "And whatsoever is the seed of all beings, that am I, O Arjuna; nor is there aught, moving or unmoving, that may exist bereft of Me."
+  },
+  "turn": 161
+ },
+ {
+  "id": "BG-10-40",
+  "ref": "Gita 10:40",
+  "topic": "",
+  "place": 403,
+  "texts": {
+   "besant": "There is no end of My divine powers, O Parantapa. What has been declared is illustrative of My infinite glory."
+  },
+  "turn": 130
+ },
+ {
+  "id": "BG-10-41",
+  "ref": "Gita 10:41",
+  "topic": "",
+  "place": 576,
+  "texts": {
+   "besant": "Whatsoever is glorious, good, beautiful, and mighty, understand thou that to go forth from a fragment of My splendour."
+  },
+  "turn": 42
+ },
+ {
+  "id": "BG-10-42",
+  "ref": "Gita 10:42",
+  "topic": "",
+  "place": 49,
+  "texts": {
+   "besant": "But what is the knowledge of all these details to thee, O Arjuna? Having pervaded this whole universe with one fragment of Myself, I remain."
+  },
+  "turn": 208
+ },
+ {
+  "id": "BG-11-12",
+  "ref": "Gita 11:12",
+  "topic": "",
+  "place": 25,
+  "texts": {
+   "besant": "If the splendour of a thousand suns were to blaze out together in the sky, that might resemble the glory of that Mahâtman."
+  },
+  "turn": 142
+ },
+ {
+  "id": "BG-11-18",
+  "ref": "Gita 11:18",
+  "topic": "",
+  "place": 363,
+  "texts": {
+   "besant": "Lofty beyond all thought, unperishing, Thou treasure-house supreme, all-immanent; Eternal Dharma’s changeless Guardian, Thou; As immemorial Man I think of Thee."
+  },
+  "turn": 234
+ },
+ {
+  "id": "BG-11-38",
+  "ref": "Gita 11:38",
+  "topic": "",
+  "place": 323,
+  "texts": {
+   "besant": "First of the Gods, most ancient Man Thou art. Supreme receptacle of all that lives; Knower and known, the dwelling-place on high; In Thy vast Form the universe is spread."
+  },
+  "turn": 43
+ },
+ {
+  "id": "BG-11-43",
+  "ref": "Gita 11:43",
+  "topic": "",
+  "place": 488,
+  "texts": {
+   "besant": "Father of worlds, of all that moves and stands, Worthier of reverence than the Guru’s self, There is none like to Thee. Who passeth Thee? Pre-eminent Thy power in all the worlds."
+  },
+  "turn": 2
+ },
+ {
+  "id": "BG-12-10",
+  "ref": "Gita 12:10",
+  "topic": "",
+  "place": 94,
+  "texts": {
+   "besant": "If also thou art not equal to constant practice, be intent on My service; performing actions for My sake, thou shalt attain perfection."
+  },
+  "turn": 255
+ },
+ {
+  "id": "BG-12-17",
+  "ref": "Gita 12:17",
+  "topic": "",
+  "place": 605,
+  "texts": {
+   "besant": "He who neither loveth nor hateth, nor grieveth, nor desireth, renouncing good and evil, full of devotion, he is dear to Me."
+  },
+  "turn": 150
+ },
+ {
+  "id": "BG-12-19",
+  "ref": "Gita 12:19",
+  "topic": "",
+  "place": 251,
+  "texts": {
+   "besant": "Taking equally praise and reproach, silent, wholly content with what cometh, homeless, firm in mind, full of devotion, that man is dear to Me."
+  },
+  "turn": 119
+ },
+ {
+  "id": "BG-13-12",
+  "ref": "Gita 13:12",
+  "topic": "",
+  "place": 400,
+  "texts": {
+   "besant": "I will declare that which ought to be known, that which being known immortality is enjoyed—the beginningless supreme ETERNAL, called neither being nor non-being."
+  },
+  "turn": 265
+ },
+ {
+  "id": "BG-13-15",
+  "ref": "Gita 13:15",
+  "topic": "",
+  "place": 219,
+  "texts": {
+   "besant": "Without and within all beings, immovable and also movable; by reason of His subtlety imperceptible; at hand and far away is THAT."
+  },
+  "turn": 100
+ },
+ {
+  "id": "BG-13-17",
+  "ref": "Gita 13:17",
+  "topic": "",
+  "place": 565,
+  "texts": {
+   "besant": "THAT, the Light of all lights, is said to be beyond darkness; Wisdom, the Object of Wisdom, by Wisdom to be reached, seated in the hearts of all."
+  },
+  "turn": 225
+ },
+ {
+  "id": "BG-13-25",
+  "ref": "Gita 13:25",
+  "topic": "",
+  "place": 549,
+  "texts": {
+   "besant": "Others also, ignorant of this, having heard of it from others, worship; and these also cross beyond death, adhering to what they had heard."
+  },
+  "turn": 167
+ },
+ {
+  "id": "BG-13-27",
+  "ref": "Gita 13:27",
+  "topic": "",
+  "place": 195,
+  "texts": {
+   "besant": "Seated equally in all beings, the supreme Lord, unperishing within the perishing—he who thus seeth, he seeth."
+  },
+  "turn": 237
+ },
+ {
+  "id": "BG-13-29",
+  "ref": "Gita 13:29",
+  "topic": "",
+  "place": 541,
+  "texts": {
+   "besant": "He who seeth that Matter verily performeth all actions, and that the SELF is actionless, he seeth."
+  },
+  "turn": 15
+ },
+ {
+  "id": "BG-14-5",
+  "ref": "Gita 14:5",
+  "topic": "",
+  "place": 171,
+  "texts": {
+   "besant": "Harmony, Motion, Inertia, such are the qualities, Matter-born; they bind fast in the body, O great-armed one, the indestructible dweller in the body."
+  },
+  "turn": 123
+ },
+ {
+  "id": "BG-14-6",
+  "ref": "Gita 14:6",
+  "topic": "",
+  "place": 344,
+  "texts": {
+   "besant": "Of these Harmony from its stainlessness, luminous and healthy, bindeth by the attachment to bliss and the attachment to wisdom, O sinless one."
+  },
+  "turn": 294
+ },
+ {
+  "id": "BG-14-16",
+  "ref": "Gita 14:16",
+  "topic": "",
+  "place": 674,
+  "texts": {
+   "besant": "It is said the fruit of a good action is harmonious and spotless; verily the fruit of Motion is pain, and the fruit of Inertia unwisdom."
+  },
+  "turn": 18
+ },
+ {
+  "id": "BG-14-19",
+  "ref": "Gita 14:19",
+  "topic": "",
+  "place": 493,
+  "texts": {
+   "besant": "When the Seer perceiveth no agent other than the qualities, and knoweth THAT which is higher than the qualities, he entereth into My Nature."
+  },
+  "turn": 30
+ },
+ {
+  "id": "BG-14-20",
+  "ref": "Gita 14:20",
+  "topic": "",
+  "place": 666,
+  "texts": {
+   "besant": "When the dweller in the body hath crossed over these three qualities, whence all bodies have been produced, liberated from birth, death, old age and sorrow, he drinketh the nectar of immortality."
+  },
+  "turn": 32
+ },
+ {
+  "id": "BG-14-25",
+  "ref": "Gita 14:25",
+  "topic": "",
+  "place": 131,
+  "texts": {
+   "besant": "The same in honour and ignominy, the same to friend and foe, abandoning all undertakings—he is said to have crossed over the qualities."
+  },
+  "turn": 270
+ },
+ {
+  "id": "BG-15-1",
+  "ref": "Gita 15:1",
+  "topic": "",
+  "place": 650,
+  "texts": {
+   "besant": "The Blessed Lord said: With roots above, branches below, the Asvattha is said to be indestructible; the leaves of it are hymns; he who knoweth it is a Veda-knower."
+  },
+  "turn": 7
+ },
+ {
+  "id": "BG-15-6",
+  "ref": "Gita 15:6",
+  "topic": "",
+  "place": 115,
+  "texts": {
+   "besant": "Nor doth the sun lighten there, nor moon, nor fire; having gone thither they return not; that is My supreme abode."
+  },
+  "turn": 80
+ },
+ {
+  "id": "BG-15-12",
+  "ref": "Gita 15:12",
+  "topic": "",
+  "place": 453,
+  "texts": {
+   "besant": "That splendour issuing from the sun that enlighteneth the whole world, that which is in the moon and in fire, that splendour know as from Me."
+  },
+  "turn": 296
+ },
+ {
+  "id": "BG-15-13",
+  "ref": "Gita 15:13",
+  "topic": "",
+  "place": 626,
+  "texts": {
+   "besant": "Permeating the soil, I support beings by my vital energy, and having become the delicious Soma I nourish all plants."
+  },
+  "turn": 202
+ },
+ {
+  "id": "BG-15-17",
+  "ref": "Gita 15:17",
+  "topic": "",
+  "place": 618,
+  "texts": {
+   "besant": "The highest Energy is verily Another, declared as the Supreme SELF, He who, pervading all, sustaineth the three worlds, the indestructible Lord."
+  },
+  "turn": 21
+ },
+ {
+  "id": "BG-15-19",
+  "ref": "Gita 15:19",
+  "topic": "",
+  "place": 264,
+  "texts": {
+   "besant": "He who undeluded knoweth Me thus as the Supreme Spirit, he, all-knowing, worshippeth Me with his whole being, O Bhârata."
+  },
+  "turn": 275
+ },
+ {
+  "id": "BG-16-23",
+  "ref": "Gita 16:23",
+  "topic": "",
+  "place": 216,
+  "texts": {
+   "besant": "He who, having cast aside the ordinances of the Scriptures, followeth the promptings of desire, attaineth not to perfection, nor happiness, nor the highest goal."
+  },
+  "turn": 46
+ },
+ {
+  "id": "BG-17-8",
+  "ref": "Gita 17:8",
+  "topic": "",
+  "place": 373,
+  "texts": {
+   "besant": "The foods that augment vitality, energy, vigour, health, joy and cheerfulness, delicious, bland, substantial and agreeable, are dear to the pure."
+  },
+  "turn": 72
+ },
+ {
+  "id": "BG-17-11",
+  "ref": "Gita 17:11",
+  "topic": "",
+  "place": 192,
+  "texts": {
+   "besant": "The sacrifice which is offered by men without desire for fruit, as enjoined by the ordinances, under the firm belief that sacrifice is a duty, that is pure."
+  },
+  "turn": 155
+ },
+ {
+  "id": "BG-17-17",
+  "ref": "Gita 17:17",
+  "topic": "",
+  "place": 530,
+  "texts": {
+   "besant": "This threefold austerity, performed by men with the utmost faith, without desire for fruit, harmonised, is said to be pure."
+  },
+  "turn": 228
+ },
+ {
+  "id": "BG-17-26",
+  "ref": "Gita 17:26",
+  "topic": "",
+  "place": 687,
+  "texts": {
+   "besant": "“SAT” is used in the sense of reality and goodness; likewise, O Pârtha, the word “SAT” is used in the sense of a good work."
+  },
+  "turn": 48
+ },
+ {
+  "id": "BG-18-2",
+  "ref": "Gita 18:2",
+  "topic": "",
+  "place": 679,
+  "texts": {
+   "besant": "The Blessed Lord said: Sages have known as renunciation the renouncing of works with desire; the relinquishing of the fruit of all actions is called relinquishment by the wise."
+  },
+  "turn": 95
+ },
+ {
+  "id": "BG-18-5",
+  "ref": "Gita 18:5",
+  "topic": "",
+  "place": 498,
+  "texts": {
+   "besant": "Acts of sacrifice, gift and austerity should not be relinquished, but should be performed; sacrifice, gift and also austerity are the purifiers of the intelligent."
+  },
+  "turn": 243
+ },
+ {
+  "id": "BG-18-6",
+  "ref": "Gita 18:6",
+  "topic": "",
+  "place": 671,
+  "texts": {
+   "besant": "But even these actions should be done leaving aside attachment and fruit, O Pârtha; that is my certain and best belief."
+  },
+  "turn": 262
+ },
+ {
+  "id": "BG-18-9",
+  "ref": "Gita 18:9",
+  "topic": "",
+  "place": 490,
+  "texts": {
+   "besant": "He who performeth a prescribed action, saying, “it ought to be done,” O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure."
+  },
+  "turn": 94
+ },
+ {
+  "id": "BG-18-53",
+  "ref": "Gita 18:53",
+  "topic": "",
+  "place": 402,
+  "texts": {
+   "besant": "Having cast aside egoism, violence, arrogance, desire, wrath, covetousness, selfless and peaceful—he is fit to become the ETERNAL."
+  },
+  "turn": 97
+ },
+ {
+  "id": "BG-18-54",
+  "ref": "Gita 18:54",
+  "topic": "",
+  "place": 575,
+  "texts": {
+   "besant": "Becoming the ETERNAL, serene in the SELF, he neither grieveth nor desireth; the same to all beings, he obtaineth supreme devotion unto Me."
+  },
+  "turn": 260
+ },
+ {
+  "id": "BG-18-57",
+  "ref": "Gita 18:57",
+  "topic": "",
+  "place": 394,
+  "texts": {
+   "besant": "Renouncing mentally all works in Me, intent on Me, resorting to the yoga of discrimination, have thy thought ever on Me."
+  },
+  "turn": 299
+ },
+ {
+  "id": "BG-18-61",
+  "ref": "Gita 18:61",
+  "topic": "",
+  "place": 386,
+  "texts": {
+   "besant": "The Lord dwelleth in the hearts of all beings, O Arjuna, by His illusive Power causing all beings to revolve, as though mounted on a potter’s wheel."
+  },
+  "turn": 238
+ },
+ {
+  "id": "BG-18-70",
+  "ref": "Gita 18:70",
+  "topic": "",
+  "place": 543,
+  "texts": {
+   "besant": "And he who shall study this sacred dialogue of ours, by him I shall be worshipped with the sacrifice of wisdom. Such is My mind."
+  },
+  "turn": 286
+ },
+ {
+  "id": "BG-18-76",
+  "ref": "Gita 18:76",
+  "topic": "",
+  "place": 181,
+  "texts": {
+   "besant": "O King, remembering, remembering this marvellous and holy dialogue between Keshava and Arjuna, I rejoice again and again."
+  },
+  "turn": 231
  }
 ]

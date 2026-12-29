@@ -1,20 +1,20 @@
-﻿book,chapter,title
-BG,1,Sample title of chapter 1
-BG,2,Sample title of chapter 2
-BG,3,Sample title of chapter 3
-BG,4,Sample title of chapter 4
-BG,5,Sample title of chapter 5
-BG,6,Sample title of chapter 6
-BG,7,Sample title of chapter 7
-BG,8,Sample title of chapter 8
-BG,9,Sample title of chapter 9
-BG,10,Sample title of chapter 10
-BG,11,Sample title of chapter 11
-BG,12,Sample title of chapter 12
-BG,13,Sample title of chapter 13
-BG,14,Sample title of chapter 14
-BG,15,Sample title of chapter 15
-BG,16,Sample title of chapter 16
-BG,17,Sample title of chapter 17
-BG,18,Sample title of chapter 18
-ISHA,1,Sample title of chapter 1
+﻿book,chapter,title,opening
+BG,1,The Despondency of Arjuna,
+BG,2,Yoga by the Sankhya,
+BG,3,The Yoga of Action,
+BG,4,The Yoga of Wisdom,
+BG,5,The Yoga of the Renunciation of Action,
+BG,6,The Yoga of Self-subdual,
+BG,7,The Yoga of Discriminative Knowledge,
+BG,8,The Yoga of the Indestructible Supreme Eternal,
+BG,9,The Yoga of the Kingly Science and the Kingly Secret,
+BG,10,The Yoga of Sovereignty,
+BG,11,The Yoga of the Vision of the Universal Form,
+BG,12,The Yoga of Devotion,
+BG,13,The Yoga of the Distinction between the Field and the Knower of the Field,"Arjuna said:
+Matter and Spirit, even the Field and the Knower of the Field, wisdom and that which ought to be known, these I fain would learn, O Keshava."
+BG,14,The Yoga of Separation from the Three Qualities,
+BG,15,The Yoga of Attaining the Supreme Spirit,
+BG,16,The Yoga of Division between the Divine and the Demoniacal,
+BG,17,The Yoga of the Division of Threefold Faith,
+BG,18,The Yoga of Liberation by Renunciation,

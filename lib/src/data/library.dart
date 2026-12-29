@@ -4,17 +4,12 @@
 import 'scripture.dart';
 
 /// Whether some of the text only fills the pages until the real one is ready.
-const usesSampleText = true;
+const usesSampleText = false;
 
 /// The books in order, with the name for a verse's reference and the group
 /// they are listed under.
 const bookNames = <String, ({String name, String short, String group})>{
   'BG': (name: 'Bhagavad Gita', short: 'Gita', group: 'Gita'),
-  'ISHA': (
-    name: 'Isha Upanishad',
-    short: 'Isha Upanishad',
-    group: 'Upanishads',
-  ),
 };
 
 /// Topics a person can filter verses and widgets by.
@@ -31,36 +26,21 @@ const topics = <String, String>{
   'courage': 'Courage',
 };
 
-const defaultTranslationId = 'one';
+const defaultTranslationId = 'besant';
 
 const translationCatalog = <TranslationInfo>[
   TranslationInfo(
-    id: 'one',
-    name: 'Sample translation one',
-    abbreviation: 'S1',
-    description: 'The first translation',
-  ),
-  TranslationInfo(
-    id: 'two',
-    name: 'Sample translation two',
-    abbreviation: 'S2',
-    description: 'The second translation',
-  ),
-  TranslationInfo(
-    id: 'three',
-    name: 'Sample translation three',
-    abbreviation: 'S3',
-    description: 'One to download',
-    downloadSha256:
-        'ad826b5fb6e3f4b1226434014665ad094a74c16950ab5bfcf4f564ee497cdf5e',
-    downloadBytes: 86288,
+    id: 'besant',
+    name: 'Annie Besant, 1922',
+    abbreviation: 'Besant',
+    description: 'Complete, in the English of its time',
   ),
 ];
 
 /// Shown below every explanation.
-const explanationCredit = 'Sample explanation';
+const explanationCredit = 'Our own explanation, in plain English';
 
 const translationSources =
-    'Sample text: the names of the translators and the sources will stand here.';
+    'The Bhagavad-Gita, translated by Annie Besant, fourth edition, G. A. Natesan & Co., Madras, 1922. The translation is in the public domain. The typed copy comes from Wikisource (en.wikisource.org), shared under CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Changed here: one misprint in 9:16, a few missing full stops, and the shape of the quotation marks. In 11:25 a word is missing in the book. Arjuna’s question before 13:1 has no number here, as in most editions with 700 verses.';
 const explanationSources =
-    'Sample text: who wrote the explanations, and what they are based on, will stand here.';
+    'The explanations were written for this app with the help of AI, some for one verse and most for a whole passage. They are a simple introduction, not the word of a teacher, and traditions read some verses differently.';
