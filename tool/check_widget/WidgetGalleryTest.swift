@@ -56,7 +56,7 @@ final class WidgetGalleryTest: XCTestCase {
       picture("added")
     }
     let small = widgets().filter { $0.frame.width < home.frame.width * 0.6 }
-    for (widget, topic) in zip(small, ["Hope", "Peace"]) {
+    for (widget, topic) in zip(small, ["Devotion", "Peace"]) {
       try openChoices(of: widget)
       let row = home.descendants(matching: .any)
         .matching(NSPredicate(format: "label BEGINSWITH 'Topic'")).firstMatch.frame

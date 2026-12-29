@@ -10,11 +10,11 @@ app=$folder/Runner.app
 rm -rf "$app" && cp -R "$root/build/ios/iphonesimulator/Runner.app" "$app"
 
 # Flutter can't build the App Store form for a simulator, but the widget can be:
-# optimized and stripped, because that is where widgets get lost.
+# optimized and stripped, because that is where widgets get lost. For both kinds of Mac.
 # ONLY names one test, and PICTURE_SIZE is the height of the printed pictures. With AS_BUILT the one inside the app is kept.
 if [ -z "${AS_BUILT:-}" ]; then
   xcodebuild -quiet -project "$root/ios/Runner.xcodeproj" -target VerseWidgetExtension -configuration Release \
-    -sdk iphonesimulator -arch arm64 SYMROOT="$folder/build" DEPLOYMENT_POSTPROCESSING=YES || exit 1
+    -sdk iphonesimulator -arch arm64 -arch x86_64 ONLY_ACTIVE_ARCH=NO SYMROOT="$folder/build" DEPLOYMENT_POSTPROCESSING=YES || exit 1
   rm -rf "$app/PlugIns/VerseWidgetExtension.appex"
   cp -R "$folder/build/Release-iphonesimulator/VerseWidgetExtension.appex" "$app/PlugIns/"
   codesign --force --sign - --preserve-metadata=entitlements "$app"
@@ -42,6 +42,8 @@ TEST_RUNNER_PICTURES=$folder/pictures perl -e 'alarm shift; exec @ARGV' 1800 \
   "$which:WidgetCheck/WidgetGalleryTest/${ONLY:-test3StorePictures}" > "$folder/check.log" 2>&1
 result=$?
 grep -E "STEP|SEEN|error:|Test Case|\*\* TEST" "$folder/check.log" | head -500
+# Without a single test, the reason is only in the full log.
+grep -q "Test Case" "$folder/check.log" || tail -60 "$folder/check.log" | cut -c1-400
 
 for f in "$folder"/pictures/*.png; do
   sips -Z ${PICTURE_SIZE:-1300} -s format jpeg -s formatOptions 60 "$f" --out "$folder/p.jpg" > /dev/null
