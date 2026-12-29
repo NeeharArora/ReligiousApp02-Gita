@@ -42,6 +42,8 @@ TEST_RUNNER_PICTURES=$folder/pictures perl -e 'alarm shift; exec @ARGV' 1800 \
   "$which:WidgetCheck/WidgetGalleryTest/${ONLY:-test3StorePictures}" > "$folder/check.log" 2>&1
 result=$?
 grep -E "STEP|SEEN|error:|Test Case|\*\* TEST" "$folder/check.log" | head -500
+# Without a single test, the reason is only in the full log.
+grep -q "Test Case" "$folder/check.log" || tail -60 "$folder/check.log" | cut -c1-400
 
 for f in "$folder"/pictures/*.png; do
   sips -Z ${PICTURE_SIZE:-1300} -s format jpeg -s formatOptions 60 "$f" --out "$folder/p.jpg" > /dev/null
