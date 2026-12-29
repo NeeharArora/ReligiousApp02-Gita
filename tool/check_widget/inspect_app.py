@@ -66,7 +66,7 @@ if metadata.exists():
     intent = data["actions"].get("VerseWidgetIntent", {})
     names = [x["name"] for x in intent.get("parameters", [])]
     # The widget offers a choice of translation only when more than one is built in.
-    texts = Path(__file__).resolve().parents[2] / "content/translations.csv"
+    texts = pathlib.Path(__file__).resolve().parents[2] / "content/translations.csv"
     with open(texts, encoding="utf-8-sig", newline="") as file:
         built_in = [row for row in csv.DictReader(file) if row["where"] == "app"]
     expected = {"color", "interval", "topic"} | ({"translation"} if len(built_in) > 1 else set())
