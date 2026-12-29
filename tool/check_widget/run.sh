@@ -10,11 +10,11 @@ app=$folder/Runner.app
 rm -rf "$app" && cp -R "$root/build/ios/iphonesimulator/Runner.app" "$app"
 
 # Flutter can't build the App Store form for a simulator, but the widget can be:
-# optimized and stripped, because that is where widgets get lost.
+# optimized and stripped, because that is where widgets get lost. For both kinds of Mac.
 # ONLY names one test, and PICTURE_SIZE is the height of the printed pictures. With AS_BUILT the one inside the app is kept.
 if [ -z "${AS_BUILT:-}" ]; then
   xcodebuild -quiet -project "$root/ios/Runner.xcodeproj" -target VerseWidgetExtension -configuration Release \
-    -sdk iphonesimulator -arch arm64 SYMROOT="$folder/build" DEPLOYMENT_POSTPROCESSING=YES || exit 1
+    -sdk iphonesimulator -arch arm64 -arch x86_64 ONLY_ACTIVE_ARCH=NO SYMROOT="$folder/build" DEPLOYMENT_POSTPROCESSING=YES || exit 1
   rm -rf "$app/PlugIns/VerseWidgetExtension.appex"
   cp -R "$folder/build/Release-iphonesimulator/VerseWidgetExtension.appex" "$app/PlugIns/"
   codesign --force --sign - --preserve-metadata=entitlements "$app"
