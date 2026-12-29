@@ -174,14 +174,23 @@ void main() {
     final widget = jsonDecode(
       File('ios/VerseWidget/verses.json').readAsStringSync(),
     ) as List;
-    expect([for (final w in widget) w['id']], [for (final v in verses) v.id]);
+    expect(
+      [
+        for (final w in widget)
+          if (w['topic'] != '') w['id'],
+      ],
+      [for (final v in verses) v.id],
+    );
     // The widget's texts come from tool/card_text.py, the cards' from Dart.
     final app = await makeApp();
     for (final info in translationCatalog.where((t) => t.isBuiltIn)) {
       await app.state.setTranslation(info);
       expect(
         [for (final w in widget) (w['texts'] as Map)[info.id]],
-        [for (final v in verses) app.state.textOf(v).text],
+        [
+          for (final w in widget)
+            app.state.textOf(app.state.whole[w['id'] as String]!).text,
+        ],
       );
     }
     final swift = File('ios/VerseWidget/VerseWidget.swift').readAsStringSync();
@@ -190,7 +199,9 @@ void main() {
       expect(swift, contains('.$id: "$name"'));
     }
     for (final info in translationCatalog.where((t) => t.isBuiltIn)) {
-      expect(swift, contains('.${info.id}: "${info.name}"'));
+      if (translationCatalog.length > 1) {
+        expect(swift, contains('.${info.id}: "${info.name}"'));
+      }
       expect(swift, contains('"${info.id}": "${info.abbreviation}"'));
     }
   });
@@ -201,10 +212,7 @@ void main() {
       await app.state.setWidgetInterval(wholeDay);
       // From here on the widget knows only this. The app isn't opened again.
       final sent = app.widgets.published.last;
-      final carried = jsonDecode(
-        File('ios/VerseWidget/verses.json').readAsStringSync(),
-      ) as List;
-      final rule = _WidgetRule(sent, carried);
+      final rule = _WidgetRule(sent, _carried(sent.usesAllVerses));
       final start = now;
       for (var day = 0; day <= days; day++) {
         now = DateTime(start.year, start.month, start.day + day, 8);
@@ -221,8 +229,10 @@ void main() {
     }
 
     test('shows the verse of the day', () async {
-      final app = await makeApp(saved: {'theme': 'temple'});
-      await compare(app, 320);
+      for (final verses in ['whole', 'picked']) {
+        final app = await makeApp(saved: {'theme': 'temple', 'verses': verses});
+        await compare(app, 320);
+      }
     });
 
     test('forgets a topic chosen in an earlier version', () async {
@@ -232,14 +242,14 @@ void main() {
     });
 
     test('shows all verses before the app was opened', () {
-      final carried = jsonDecode(
-        File('ios/VerseWidget/verses.json').readAsStringSync(),
-      ) as List;
-      final rule = _WidgetRule(null, carried);
-      expect({
-        for (var h = 0; h < carried.length; h++)
-          rule.entry(DateTime.utc(2026, 12, 25, h)).id,
-      }, hasLength(carried.length));
+      for (final all in [true, false]) {
+        final carried = _carried(all);
+        final rule = _WidgetRule(null, carried, usesAll: all);
+        expect({
+          for (var h = 0; h < carried.length; h++)
+            rule.entry(DateTime.utc(2026, 12, 25, h)).id,
+        }, hasLength(carried.length));
+      }
     });
 
     for (final minutes in [1, 5, 15, 30, 60, 95]) {
@@ -248,9 +258,7 @@ void main() {
         await app.state.setWidgetInterval(minutes);
         final sent = app.widgets.published.last;
         expect(sent.interval, minutes);
-        final carried = jsonDecode(
-          File('ios/VerseWidget/verses.json').readAsStringSync(),
-        ) as List;
+        final carried = _carried(sent.usesAllVerses);
         final rule = _WidgetRule(sent, carried);
         // From a moment at which a new verse begins, within one day.
         final day = DateTime.utc(now.year, now.month, now.day);
@@ -294,10 +302,15 @@ void main() {
         'static let usualInterval = $usualInterval',
         'static let wholeDay = $wholeDay',
         'localMinute(date, calendar: calendar) / minutes',
-        'let verse = pool[turnIndex(turns, pool.count)]',
+        'let isWhole = topic == "all" && shared.usesAllVerses',
+        'let verse = isWhole ? whole[turns % whole.count] : pool[turnIndex(turns, pool.count)]',
+        r'static let whole = all.sorted { $0.turn < $1.turn }',
+        r'static let picked = all.filter { !$0.topic.isEmpty }',
+        'let verses = WidgetVerse.picked',
+        'store?.string(forKey: "verses") != "picked"',
         'let pool = matching.isEmpty ? verses : matching',
         'store?.object(forKey: "interval") as? Int ?? VersePicker.usualInterval',
-        r'let position = verses.firstIndex { $0.id == verse.id } ?? 0',
+        r'let position = shared.usesAllVerses ? verse.place : verses.firstIndex { $0.id == verse.id } ?? 0',
       ]) {
         expect(swift, contains(line));
       }
@@ -322,13 +335,128 @@ void main() {
     expect(dailyIndex(DateTime(2026, 12, 25), 300), 20812 * 37 % 300);
   });
 
+  group('all verses', () {
+    test('have a card, each with an explanation', () async {
+      final app = await makeApp();
+      final whole = app.state.whole;
+      final text = app.state.openScripture;
+      expect(
+        [for (final v in whole.verses) v.id],
+        [
+          for (final book in bookNames.keys)
+            for (var c = 1; c <= text.chapterCount(book); c++)
+              for (var v = 1; v <= text.chapter(book, c).length; v++)
+                '$book-$c-$v',
+        ],
+      );
+      for (final v in whole.verses) {
+        expect(v.note.length, greaterThan(100), reason: v.id);
+        expect(v.label, isNotEmpty, reason: v.id);
+        if (v.passage case (final first, final last)) {
+          expect(v.number, inInclusiveRange(first, last), reason: v.id);
+        }
+      }
+      // The picked verses keep their own explanations and topics.
+      for (final v in app.state.verses) {
+        expect(whole[v.id], same(v));
+      }
+    });
+
+    test('the Gita is complete and nothing is a sample', () async {
+      final app = await makeApp();
+      expect(usesSampleText, isFalse);
+      expect(
+        [
+          for (var c = 1; c <= 18; c++)
+            app.state.openScripture.chapter('BG', c).length,
+        ],
+        [
+          47,
+          72,
+          43,
+          42,
+          29,
+          47,
+          30,
+          28,
+          34,
+          42,
+          55,
+          20,
+          34,
+          27,
+          20,
+          24,
+          28,
+          78,
+        ],
+      );
+      expect(app.state.openScripture.chapterOpening('BG', 13), isNotEmpty);
+      expect(app.state.whole['BG-1-1']!.label, 'Dhritarashtra');
+      expect(app.state.whole['BG-1-1']!.passage, (1, 2));
+    });
+
+    test('come once each, over many openings', () async {
+      final app = await makeApp();
+      final state = app.state;
+      final total = state.whole.verses.length;
+      expect(state.feed(allTopics).toSet(), hasLength(total));
+      final seen = <String>{};
+      for (var opening = 0; opening < 5; opening++) {
+        now = now.add(const Duration(days: 1));
+        final feed = state.feed(allTopics);
+        expect(feed.first, state.dailyVerse);
+        for (final v in feed.skip(1).take(10)) {
+          expect(seen.add(v.id), isTrue, reason: v.id);
+          await state.passed(v);
+        }
+      }
+    });
+
+    test('give the widgets whole sentences', () async {
+      final app = await makeApp();
+      final lines = _carried(true);
+      expect([for (final l in lines) l['id']], app.state.whole.widgetIds);
+      expect(lines.length, greaterThan(app.state.verses.length));
+      for (final line in lines) {
+        final verse = app.state.whole[line['id'] as String]!;
+        expect(line['ref'], verse.reference);
+        expect(line['place'], app.state.whole.placeOf(verse));
+        if (verse.topic.isEmpty) {
+          expect(
+            (line['texts'] as Map)[defaultTranslationId],
+            isNot(contains('…')),
+            reason: verse.id,
+          );
+        }
+      }
+    });
+
+    test('can be swapped for the picked ones', () async {
+      final app = await makeApp();
+      await app.state.setUsesAllVerses(false);
+      expect(app.widgets.published.last.usesAllVerses, isFalse);
+      expect(app.state.feed(allTopics), hasLength(app.state.verses.length));
+      expect(app.state.dailyVerse.topic, isNotEmpty);
+    });
+
+    test('remember where the person stopped', () async {
+      final app = await makeApp();
+      final whole = app.state.whole;
+      for (final id in ['BG-1-1', 'BG-3-2']) {
+        await app.state.setBookPlace(whole[id]!);
+      }
+      expect([for (final v in app.state.bookPlaces) v.id], ['BG-3-2']);
+    });
+  });
+
   test('everything is open from the start', () async {
     final app = await makeApp(
       saved: {
         'saved': ['BG-2-47'],
       },
     );
-    expect(app.state.feed(allTopics), hasLength(app.state.verses.length));
+    expect(app.state.feed(allTopics), hasLength(app.state.whole.verses.length));
     expect(app.state.feed(allTopics).first, app.state.dailyVerse);
     expect(app.state.isSaved('BG-2-47'), isTrue);
     final prefs = await SharedPreferences.getInstance();
@@ -371,7 +499,7 @@ void main() {
         );
         expect(
           app.widgets.published.last.downloadedTexts,
-          hasLength(app.state.verses.length),
+          hasLength(app.state.whole.widgetIds.length),
         );
 
         await app.state.removeTranslation(third);
@@ -441,12 +569,10 @@ void main() {
               ];
               for (var i = 1; i < ids.length; i++) {
                 // Here the colors begin again, wherever they were.
-                if (feed[i] == first) continue;
-                expect(
-                  ids[i],
-                  isNot(ids[i - 1]),
-                  reason: '${p.id} $topic ${ids.length}',
-                );
+                if (topic != allTopics && feed[i] == first) continue;
+                if (ids[i] == ids[i - 1]) {
+                  fail('${p.id} $topic ${ids.length}: $i');
+                }
               }
             }
           }
@@ -482,10 +608,25 @@ void main() {
   });
 }
 
+/// The verses inside the widget, in the order it goes through them.
+List<dynamic> _carried(bool all) {
+  final verses = jsonDecode(
+    File('ios/VerseWidget/verses.json').readAsStringSync(),
+  ) as List;
+  return all
+      ? (verses..sort((a, b) => (a['turn'] as int) - (b['turn'] as int)))
+      : [
+          for (final v in verses)
+            if (v['topic'] != '') v,
+        ];
+}
+
 /// `VersePicker` in VerseWidget.swift, line by line, for a widget with the
 /// settings it starts with.
 class _WidgetRule {
-  _WidgetRule(this.shared, this.verses);
+  _WidgetRule(this.shared, this.verses, {bool? usesAll})
+    : usesAll = usesAll ?? shared!.usesAllVerses;
+  final bool usesAll;
   final WidgetSnapshot? shared;
   final List<dynamic> verses;
 
@@ -493,6 +634,10 @@ class _WidgetRule {
     final minutes = shared?.interval ?? usualInterval;
     final turns =
         (dayNumber(date) * wholeDay + date.hour * 60 + date.minute) ~/ minutes;
+    if (usesAll) {
+      final verse = verses[turns % verses.length];
+      return (id: verse['id'] as String, position: verse['place'] as int);
+    }
     final position = (turns * 37) % verses.length;
     return (id: verses[position]['id'] as String, position: position);
   }

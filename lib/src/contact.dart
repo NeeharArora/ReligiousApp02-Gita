@@ -4,8 +4,8 @@ import 'package:url_launcher/url_launcher.dart';
 
 /// The public address that answers people, and the folder with the pages from
 /// tool/build_site.py, ending in "/". The app shows its contact rows once both
-/// are filled in, and an App Store upload is refused without them (rules 1.5
-/// and 5.1.1).
+/// are filled in. TestFlight works without them, the App Store does not (rules
+/// 1.5 and 5.1.1).
 const supportEmail = '';
 const websiteUrl = '';
 

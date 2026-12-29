@@ -56,6 +56,10 @@ class TestApp {
   final Directory directory;
 }
 
+/// Read once, because it is large.
+Future<List<Verse>>? _verses;
+Future<WholeText>? _whole;
+
 DateTime now = DateTime(2026, 12, 25, 9);
 
 Future<TestApp> makeApp({
@@ -70,9 +74,11 @@ Future<TestApp> makeApp({
   addTearDown(() => directory.deleteSync(recursive: true));
   final shop = store ?? TestShop();
   final widgets = FakeWidgets();
+  final verses = await (_verses ??= loadVerses(rootBundle));
   final state = AppState(
     prefs: prefs,
-    verses: await loadVerses(rootBundle),
+    verses: verses,
+    whole: await (_whole ??= loadWholeText(rootBundle, verses)),
     translations: TranslationStore(
       bundle: rootBundle,
       directory: directory,

@@ -93,7 +93,7 @@ void main() {
     await settle();
     await picture('2-next-verse');
     await goToTab('Menu');
-    await tap(find.text('Scriptures'));
+    await tap(find.text('Gita'));
     await picture('3-chapter');
 
     await reopen({

@@ -226,6 +226,14 @@ final class WidgetGalleryTest: XCTestCase {
       XCTFail(problem)
       throw XCTSkip(problem)
     }
+    // iOS 18 first asks which screen to change.
+    let lockChoice = board.cells.matching(
+      NSPredicate(format: "label BEGINSWITH 'Customize Lock Screen'")).firstMatch
+    if board.exists, lockChoice.waitForExistence(timeout: 5), inSight(lockChoice) {
+      tap(lockChoice)
+      sleep(4)
+      picture("lock-editor")
+    }
     // A slow Mac can lose a tap, so the box is tapped until the list is there.
     var row: XCUIElement?
     for _ in 0..<3 where row == nil {

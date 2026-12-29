@@ -1,6 +1,6 @@
 # App Store texts for version 1.0.0
 
-A draft. Check it against the real text before use. The limits count characters.
+A draft. The limits count characters.
 
 ## Name (30)
 
@@ -16,7 +16,7 @@ Everything is free: verses on your Home Screen and Lock Screen, each explained i
 
 ## Keywords (100)
 
-scripture,Hindu,Krishna,Bhagavad,Upanishad,widget,wallpaper,quotes,dharma,karma,yoga,devotional
+scripture,Hindu,Krishna,Bhagavad,Arjuna,widget,wallpaper,quotes,dharma,karma,yoga,devotional
 
 ## Description
 
@@ -25,8 +25,13 @@ Gita verses on your Home Screen, on your Lock Screen and in full view in the app
 WIDGETS
 • Home Screen widgets in three sizes, and Lock Screen widgets in three more
 • A new verse every minute, every hour, once a day or in a time you choose
-• Your own topic, color and translation for each widget
+• Your own topic and color for each widget
 • Tap one to read what the verse means
+
+THE WHOLE GITA
+• All 18 chapters and 700 verses, in Annie Besant's translation of 1922
+• Choose a chapter and swipe through it. The app remembers where you stopped.
+• Or keep to the 200 verses we picked: Menu, then Verses
 
 EVERY VERSE
 • One verse on the whole screen. Swipe up for the next one.

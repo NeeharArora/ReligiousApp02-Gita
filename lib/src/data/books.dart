@@ -22,6 +22,10 @@ class VersePlace {
   String get reference => '${chapterName(book, chapter)}:$verse';
 }
 
+/// What the app calls all of its books together.
+String get libraryName =>
+    bookNames.length == 1 ? bookNames.values.single.short : 'Scriptures';
+
 /// "Gita 2".
 String chapterName(String book, int chapter) =>
     '${bookNames[book]!.short} $chapter';

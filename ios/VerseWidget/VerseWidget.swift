@@ -8,17 +8,6 @@ private let appGroup = "group.com.dailygita4u.app"
 // MARK: - Choices in "Edit Widget"
 
 // BEGIN CONTENT (written by tool/build_assets.py)
-enum TranslationChoice: String, AppEnum {
-  case app, one, two
-
-  static var typeDisplayRepresentation: TypeDisplayRepresentation = "Translation"
-  static var caseDisplayRepresentations: [TranslationChoice: DisplayRepresentation] = [
-    .app: "Same as the app",
-    .one: "Sample translation one",
-    .two: "Sample translation two",
-  ]
-}
-
 enum TopicChoice: String, AppEnum {
   case app, all, dharma, karma, devotion, knowledge, soul, peace, detachment, faith, service, courage
 
@@ -39,16 +28,30 @@ enum TopicChoice: String, AppEnum {
   ]
 }
 
-private let defaultTranslation = "one"
+struct VerseWidgetIntent: WidgetConfigurationIntent {
+  static var title: LocalizedStringResource = "Verse"
+  static var description = IntentDescription("Choose what the verse widget shows.")
+
+  @Parameter(title: "Topic", default: .app) var topic: TopicChoice
+  @Parameter(title: "Color", default: .app) var color: ColorChoice
+  /// Not named `pace` like the choice before it, which widgets already on a
+  /// Home Screen have kept as "once a day".
+  @Parameter(title: "New verse", default: .app) var interval: IntervalChoice
+
+  func translationId(_ shared: SharedChoices) -> String {
+    shared.translation
+  }
+}
+
+private let defaultTranslation = "besant"
 private let translationLabels: [String: String] = [
-  "one": "S1",
-  "two": "S2",
+  "besant": "Besant",
 ]
 
 /// Shown for a moment, before the widget has read its verses.
 private let sampleVerse = (
-  id: "BG-2-52", reference: "Gita 2:52",
-  text: "“Sample verse for Gita 2:52, set as speech. The real words will stand here.”"
+  id: "BG-2-64", reference: "Gita 2:64",
+  text: "But the disciplined self, moving among sense-objects with senses free from attraction and repulsion, mastered by the Self, goeth to peace."
 )
 // END CONTENT
 
@@ -105,24 +108,17 @@ enum IntervalChoice: String, AppEnum {
   }
 }
 
-struct VerseWidgetIntent: WidgetConfigurationIntent {
-  static var title: LocalizedStringResource = "Verse"
-  static var description = IntentDescription("Choose what the verse widget shows.")
-
-  @Parameter(title: "Translation", default: .app) var translation: TranslationChoice
-  @Parameter(title: "Topic", default: .app) var topic: TopicChoice
-  @Parameter(title: "Color", default: .app) var color: ColorChoice
-  /// Not named `pace` like the choice before it, which widgets already on a
-  /// Home Screen have kept as "once a day".
-  @Parameter(title: "New verse", default: .app) var interval: IntervalChoice
-}
-
 // MARK: - Content
 
 struct WidgetVerse: Decodable {
   let id: String
   let ref: String
+  /// Empty for a verse that is not one of the picked ones.
   let topic: String
+  /// Where it stands in the app's "For you" with all verses, for its color.
+  let place: Int
+  /// Its turn among all verses that make sense by themselves.
+  let turn: Int
   /// The text in each translation that is built in, by its id.
   let texts: [String: String]
 
@@ -133,6 +129,10 @@ struct WidgetVerse: Decodable {
     else { return [] }
     return verses
   }()
+
+  static let picked = all.filter { !$0.topic.isEmpty }
+  /// The same order as `WholeText.daily` in content.dart.
+  static let whole = all.sorted { $0.turn < $1.turn }
 }
 
 /// What the app shares with the widget.
@@ -143,6 +143,8 @@ struct SharedChoices {
   let theme: String
   /// How many minutes each verse stays, as chosen in the app.
   let interval: Int
+  /// Whether "All topics" means all verses or only the picked ones.
+  let usesAllVerses: Bool
   /// Texts by verse id, when the app uses a downloaded translation.
   let texts: [String: String]
 
@@ -156,6 +158,7 @@ struct SharedChoices {
       topic: store?.string(forKey: "topic") ?? "all",
       theme: store?.string(forKey: "theme") ?? "mixed",
       interval: max(1, store?.object(forKey: "interval") as? Int ?? VersePicker.usualInterval),
+      usesAllVerses: store?.string(forKey: "verses") != "picked",
       texts: texts ?? [:])
   }
 }
@@ -205,7 +208,7 @@ enum VersePicker {
   static func entry(
     at date: Date, intent: VerseWidgetIntent, shared: SharedChoices, calendar: Calendar = .current
   ) -> VerseEntry {
-    let verses = WidgetVerse.all
+    let verses = WidgetVerse.picked
     guard !verses.isEmpty else { return .sample }
     let color = intent.color == .app ? shared.theme : intent.color.rawValue
 
@@ -215,12 +218,13 @@ enum VersePicker {
     let topic = intent.topic == .app ? shared.topic : intent.topic.rawValue
     let matching = topic == "all" ? [] : verses.filter { $0.topic == topic }
     let pool = matching.isEmpty ? verses : matching
-    let verse = pool[turnIndex(turns, pool.count)]
+    let whole = WidgetVerse.whole
+    let isWhole = topic == "all" && shared.usesAllVerses
+    let verse = isWhole ? whole[turns % whole.count] : pool[turnIndex(turns, pool.count)]
     // The color it has under "For you", which a tap on the widget opens.
-    let position = verses.firstIndex { $0.id == verse.id } ?? 0
+    let position = shared.usesAllVerses ? verse.place : verses.firstIndex { $0.id == verse.id } ?? 0
 
-    let translation =
-      intent.translation == .app ? shared.translation : intent.translation.rawValue
+    let translation = intent.translationId(shared)
     let text: String
     let label: String
     if let own = verse.texts[translation] {

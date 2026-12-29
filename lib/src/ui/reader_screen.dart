@@ -91,6 +91,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
     final open = state.openScripture;
     final verses = open.chapter(_book, _chapter);
     final title = open.chapterTitle(_book, _chapter);
+    final opening = open.chapterOpening(_book, _chapter);
     final before = _step(open, -1);
     final after = _step(open, 1);
     return Scaffold(
@@ -117,18 +118,19 @@ class _ReaderScreenState extends State<ReaderScreen> {
       body: SafeArea(
         child: Column(
           children: [
-            Align(
-              alignment: Alignment.centerLeft,
-              child: Pills(
-                padding: const EdgeInsets.fromLTRB(20, 0, 12, 10),
-                options: {
-                  for (final b in translationCatalog)
-                    if (state.translations.isInstalled(b)) b.id: b.name,
-                },
-                chosen: state.translation.id,
-                onChosen: (id) => state.setTranslation(translationInfo(id)),
+            if (translationCatalog.length > 1)
+              Align(
+                alignment: Alignment.centerLeft,
+                child: Pills(
+                  padding: const EdgeInsets.fromLTRB(20, 0, 12, 10),
+                  options: {
+                    for (final b in translationCatalog)
+                      if (state.translations.isInstalled(b)) b.id: b.name,
+                  },
+                  chosen: state.translation.id,
+                  onChosen: (id) => state.setTranslation(translationInfo(id)),
+                ),
               ),
-            ),
             Expanded(
               child: SingleChildScrollView(
                 controller: _scroll,
@@ -140,6 +142,17 @@ class _ReaderScreenState extends State<ReaderScreen> {
                       Padding(
                         padding: const EdgeInsets.fromLTRB(12, 4, 12, 10),
                         child: Text(title, style: text.bodyMedium),
+                      ),
+                    if (opening != null)
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(12, 0, 12, 6),
+                        child: Text(
+                          opening,
+                          style: text.bodyLarge?.copyWith(
+                            fontSize: 19,
+                            height: 1.5,
+                          ),
+                        ),
                       ),
                     for (final (i, words) in verses.indexed)
                       _VerseLine(

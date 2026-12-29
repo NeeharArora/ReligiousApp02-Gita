@@ -30,7 +30,11 @@ The price comes from the App Store. Check your internet connection and tap Try a
 
 ## How do I move through the verses?
 
-Swipe up for the next verse and down to go back, or tap the small arrow above the bar at the bottom. Swipe left or right to change the topic.
+Swipe up for the next verse and down to go back, or tap the small arrow above the bar at the bottom. Swipe left or right to change the topic. In the tab Chapters you can choose a chapter and swipe through it, verse by verse.
+
+## Can I see only the picked verses?
+
+Yes. Open Menu, tap Verses and choose Picked verses. Your widgets, wallpapers and "For you" then use the 200 verses we chose.
 
 ## Can I get a refund?
 
@@ -42,4 +46,4 @@ They are kept only on your iPhone. If you delete the app, they are deleted too.
 
 ## Which translations are included?
 
-Sample text: the names of the translations will stand here. They work without internet.
+The Bhagavad Gita in Annie Besant's English translation, 1922. All 700 verses work without internet.

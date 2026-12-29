@@ -3,7 +3,8 @@
 A Flutter app for iPhone, made like Daily Bible 4u: full-screen verses with an explanation to swipe
 through, the full chapters they come from, Home Screen and Lock Screen widgets, and wallpapers.
 
-**The verses and explanations are sample text.** `content/README.md` says how to replace them.
+The text is the whole Bhagavad Gita in Annie Besant's translation of 1922. The explanations are our own,
+written with the help of AI. `content/README.md` says how to change them.
 
 Everything is free. The only purchase is an optional tip, `gita_coffee`, which unlocks nothing
 (`lib/src/services/coffee.dart`).
@@ -24,10 +25,15 @@ Everything is free. The only purchase is an optional tip, `gita_coffee`, which u
 
 ## Before the first upload
 
-1. Replace the sample text.
-2. Fill in the contact address and website in `lib/src/contact.dart`. The app hides "Help and contact" until then. `tool/build_site.py` makes the pages.
-3. In the Apple account, make the app `com.dailygita4u.app`, its widget `com.dailygita4u.app.VerseWidget`, the App Group `group.com.dailygita4u.app` for both, and the consumable purchase `gita_coffee`.
-4. Add the secrets `APPLE_TEAM_ID`, `ASC_KEY_ID`, `ASC_ISSUER_ID` and `ASC_KEY_P8` to this repository.
-5. Start "Send to App Store Connect". The App Store texts are in `docs/app-store-texts.md`.
+1. In the Apple account, make the app `com.dailygita4u.app`, its widget `com.dailygita4u.app.VerseWidget`, the App Group `group.com.dailygita4u.app` for both, and the consumable purchase `gita_coffee`.
+2. Add the secrets `APPLE_TEAM_ID`, `ASC_KEY_ID`, `ASC_ISSUER_ID` and `ASC_KEY_P8` to this repository.
+3. Start "Send to App Store Connect". That is enough for TestFlight.
+
+## Before the App Store
+
+1. Have a person read the explanations.
+2. Settle the rights to the typed verse text. The translation is from 1922, but the typing is from Wikisource (CC BY-SA 4.0).
+3. Fill in the contact address and website in `lib/src/contact.dart`. The app hides "Help and contact" until then. `tool/build_site.py` makes the pages.
+4. Use the texts in `docs/app-store-texts.md`.
 
 The app's code and design may be read here, but no license to reuse them is given.

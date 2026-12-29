@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../app.dart';
 import '../app_state.dart';
+import '../data/books.dart';
 import '../data/library.dart';
 import 'reader_screen.dart';
 import 'card_theme.dart';
@@ -12,6 +13,7 @@ import 'colors_screen.dart';
 import 'modules.dart';
 import 'saved_screen.dart';
 import 'settings_screen.dart';
+import 'verses_screen.dart';
 import 'wallpaper_screen.dart';
 import 'widget_guide_screen.dart';
 import 'widget_interval_screen.dart';
@@ -69,7 +71,7 @@ class MenuPage extends StatelessWidget {
               ? 2
               : 3,
           children: [
-            _Way(Icons.auto_stories_outlined, 'Scriptures', () {
+            _Way(Icons.auto_stories_outlined, libraryName, () {
               final (:book, :chapter) = state.readingPlace;
               open(ReaderScreen(book: book, chapter: chapter));
             }),
@@ -99,6 +101,7 @@ class MenuPage extends StatelessWidget {
           padding: EdgeInsets.only(top: 10),
           child: WidgetIntervalTile(),
         ),
+        const Padding(padding: EdgeInsets.only(top: 10), child: VersesTile()),
         const Padding(padding: EdgeInsets.only(top: 10), child: CoffeeTile()),
         heading('Saved verses'),
         if (saved.isEmpty)
