@@ -4,6 +4,7 @@
 Usage: inspect_app.py Runner.app [--signed]. With --signed, also checks what the
 App Store signature allows. Prints no team id and no certificate.
 """
+import csv
 import json
 import pathlib
 import plistlib
@@ -64,7 +65,12 @@ if metadata.exists():
     data = json.loads(metadata.read_text())
     intent = data["actions"].get("VerseWidgetIntent", {})
     names = [x["name"] for x in intent.get("parameters", [])]
-    check(sorted(names) == ["color", "interval", "topic", "translation"], f"choices {names}")
+    # The widget offers a choice of translation only when more than one is built in.
+    texts = Path(__file__).resolve().parents[2] / "content/translations.csv"
+    with open(texts, encoding="utf-8-sig", newline="") as file:
+        built_in = [row for row in csv.DictReader(file) if row["where"] == "app"]
+    expected = {"color", "interval", "topic"} | ({"translation"} if len(built_in) > 1 else set())
+    check(set(names) == expected, f"choices {names}")
 check((part / "verses.json").exists(), "verses")
 
 if signed:
