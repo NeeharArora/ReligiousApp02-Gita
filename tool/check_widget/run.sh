@@ -45,6 +45,16 @@ grep -E "STEP|SEEN|error:|Test Case|\*\* TEST" "$folder/check.log" | head -500
 # Without a single test, the reason is only in the full log.
 grep -q "Test Case" "$folder/check.log" || tail -60 "$folder/check.log" | cut -c1-400
 
+# For the App Store: the Home Screen without the icon of the check itself.
+if [ "${ONLY:-}" = test3StorePictures ]; then
+  xcrun simctl uninstall "$device" com.dailygita4u.widgetcheck.xctrunner
+  xcrun simctl status_bar "$device" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
+  for i in 1 2 3 4 5; do
+    sleep 60
+    xcrun simctl io "$device" screenshot "$folder/pictures/store-clean-$i.png"
+  done
+fi
+
 for f in "$folder"/pictures/*.png; do
   sips -Z ${PICTURE_SIZE:-1300} -s format jpeg -s formatOptions 60 "$f" --out "$folder/p.jpg" > /dev/null
   base64 -i "$folder/p.jpg" | tr -d '\n' | fold -w 60000 | sed "s/^/DATA widget-$(basename "$f" .png) /"

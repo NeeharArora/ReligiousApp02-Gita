@@ -41,6 +41,6 @@ const translationCatalog = <TranslationInfo>[
 const explanationCredit = 'Our own explanation, in plain English';
 
 const translationSources =
-    'The Bhagavad-Gita, translated by Annie Besant, fourth edition, G. A. Natesan & Co., Madras, 1922. The translation is in the public domain. The typed copy comes from Wikisource (en.wikisource.org), shared under CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Changed here: one misprint in 9:16, a few missing full stops, and the shape of the quotation marks. In 11:25 a word is missing in the book. Arjuna’s question before 13:1 has no number here, as in most editions with 700 verses.';
+    'The Bhagavad-Gita, translated by Annie Besant, fourth edition, G. A. Natesan & Co., Madras, 1922. The translation is in the public domain. The typed copy comes from Wikisource (en.wikisource.org), which adds no rights of its own to a text in the public domain. Changed here: one misprint in 9:16, a few missing full stops, and the shape of the quotation marks. In 11:25 a word is missing in the book. Arjuna’s question before 13:1 has no number here, as in most editions with 700 verses.';
 const explanationSources =
     'The explanations were written for this app with the help of AI, some for one verse and most for a whole passage. They are a simple introduction, not the word of a teacher, and traditions read some verses differently.';

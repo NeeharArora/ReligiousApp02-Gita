@@ -31,9 +31,9 @@ Everything is free. The only purchase is an optional tip, `gita_coffee`, which u
 
 ## Before the App Store
 
-1. Have a person read the explanations.
-2. Settle the rights to the typed verse text. The translation is from 1922, but the typing is from Wikisource (CC BY-SA 4.0).
-3. Fill in the contact address and website in `lib/src/contact.dart`. The app hides "Help and contact" until then. `tool/build_site.py` makes the pages.
-4. Use the texts in `docs/app-store-texts.md`.
+1. The explanations are written with AI. Neehar approved launching with them on December 30, 2026.
+2. The verse text may be used freely: the translation is from 1922, its author died in 1933, and Wikisource states that its typing adds no copyright (https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content, read on December 29, 2026).
+3. The contact address and website are in `lib/src/contact.dart`. `tool/build_site.py` makes the pages, which are in the repository `neehararora.github.io`.
+4. Start "Fill in the App Store page". It sends the texts in `docs/app-store-texts.md` and the pictures in `docs/store` to Apple, but never sends the app to review.
 
 The app's code and design may be read here, but no license to reuse them is given.

@@ -171,7 +171,7 @@ jobs:
       - name: Find, add and tap the widget
         run: tool/check_widget/run.sh "$DEVICE" out/widget
         env:
-          WIDGET_LOG: ${{ !inputs.store_pictures && 1 || '' }}
+          WIDGET_LOG: 1
           AS_BUILT: 1
           ONLY: ${{ inputs.lock_only && 'test2WidgetCanBeAddedToTheLockScreen' || inputs.store_pictures && 'test3StorePictures' || '' }}
           PICTURE_SIZE: ${{ inputs.store_pictures && 2868 || 1300 }}

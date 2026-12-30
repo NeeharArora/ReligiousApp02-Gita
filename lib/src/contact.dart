@@ -4,10 +4,10 @@ import 'package:url_launcher/url_launcher.dart';
 
 /// The public address that answers people, and the folder with the pages from
 /// tool/build_site.py, ending in "/". The app shows its contact rows once both
-/// are filled in. TestFlight works without them, the App Store does not (rules
+/// are filled in, and the App Store does not take an app without them (rules
 /// 1.5 and 5.1.1).
-const supportEmail = '';
-const websiteUrl = '';
+const supportEmail = 'religion4u2833@gmail.com';
+const websiteUrl = 'https://neehararora.github.io/daily-gita-4u/';
 
 /// Opens a page or an email. If the phone can't, the address is copied.
 Future<void> openAddress(BuildContext context, String address) async {
