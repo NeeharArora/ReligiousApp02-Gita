@@ -71,13 +71,27 @@ final class WidgetGalleryTest: XCTestCase {
       choice.tap()
       sleep(3)
       picture("topic-\(topic.lowercased())")
-      XCUIDevice.shared.press(.home)
-      sleep(3)
+      // Closed as a person does, by touching beside the choices. The Home
+      // button closed them too, but the widget then kept its old topic.
+      home.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.92)).tap()
+      sleep(5)
     }
-    for _ in 0..<6 {
+    // Small widgets with a topic each may not show the same as the wide one.
+    var differs = false
+    for _ in 0..<3 {
       picture("store-home")
+      let labels = widgets().map(\.label)
+      for label in labels { print("SEEN", label.prefix(200)) }
+      differs = differs || Set(labels).count > 1
       sleep(60)
     }
+    for widget in widgets().filter({ $0.frame.width < home.frame.width * 0.6 }) {
+      try openChoices(of: widget)
+      picture("kept-topic")
+      home.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.92)).tap()
+      sleep(3)
+    }
+    print("SEEN widgets differ:", differs)
   }
 
   /// From the Home Screen to the app's page in the list of widgets. [heights]
