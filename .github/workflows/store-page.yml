@@ -1,0 +1,39 @@
+name: Fill in the App Store page
+
+# Fills in the draft of the App Store page. Started by hand, and never sends anything to review.
+on:
+  workflow_dispatch:
+    inputs:
+      steps:
+        description: What to fill in, such as "answers coffee pictures version". "look" only shows what Apple has.
+        required: true
+        default: look
+      version:
+        description: For the step "version", the version shown in the App Store
+        default: 1.0.0
+      build:
+        description: For the step "version", the number of the uploaded build
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          BUNDLE_ID: com.dailygita4u.app
+          STEPS: ${{ inputs.steps }}
+          VERSION: ${{ inputs.version }}
+          BUILD: ${{ inputs.build }}
+        run: |
+          python3 tool/check_apple_key.py "$RUNNER_TEMP/key.p8"
+          for step in $STEPS; do python3 tool/fill_store_page.py "$RUNNER_TEMP/key.p8" "$step"; done
+      - if: always()
+        run: rm -f "$RUNNER_TEMP/key.p8"
